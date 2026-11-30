@@ -1,227 +1,311 @@
 {
   "schema_version": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "keywords": [
     "AI",
     "LLM",
-    "보안",
-    "프라이버시",
-    "비용절감",
-    "삼성",
-    "엔비디아",
-    "앤트로픽",
-    "허깅페이스",
-    "개발자",
-    "정부",
-    "선거",
-    "AI에이전트"
+    "RAG",
+    "AI Agents",
+    "Nvidia"
   ],
   "sections": {
     "hype_check": [],
     "tech_deep_dive": [
       {
-        "title": "😲 AI 때문에 버그 현상금 중단?! \"컴퓨터 과학의 아버지\" 도널드 크누스 멘붕!",
-        "summary": "전설적인 컴퓨터 과학자 도널드 크누스가 LLM(거대 언어 모델) 스팸 폭탄에 버그 현상금 프로그램을 잠정 중단했습니다. AI, 선 넘네?!",
-        "content": "세상에 이런 일이! 컴퓨터 과학의 살아있는 전설, 도널드 크누스 교수님이 본인의 오랜 버그 현상금 프로그램을 중단한다고 발표했습니다. 그 이유가 뭐냐고요? 바로 LLM이 쏟아내는 '쓸모없는' 제출물들 때문이랍니다. 🤦‍♀️ AI가 인간의 노고를 덜어주긴커녕, 오히려 방해하는 아이러니한 상황이 발생했네요. \"AI, 어디까지 갈 셈이야?\"라는 질문을 던지게 되는 충격적인 소식입니다.",
-        "link": "https://www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
-        "source": "Hacker News (LLM)",
-        "og_image": null,
+        "title": "AI, 과학의 최전선을 넘보다 🚀",
+        "summary": "Anthropic의 AI for Science 프로그램이 기초 과학 연구 기관까지 확장됩니다! 🔬",
+        "content": "이제 더 많은 연구자들이 AI의 힘을 빌려 난제들을 해결할 수 있게 되었어요. 마치 과학계에 든든한 조력자가 생긴 느낌이랄까요? 🤔 연구 기관 여러분, 지금 바로 합류하세요! 🤝",
+        "link": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/470508b8c3c653e1e53e59e9818e8e63761dc4b6.jpg",
         "tags": [
+          "Deep",
+          "Dive",
+          "AI for Science",
+          "Research"
+        ]
+      },
+      {
+        "title": "생명과학계 게스트 연구원 모집 🧑‍🔬",
+        "summary": "Anthropic에서 생명과학 분야의 혁신을 이끌어갈 게스트 연구원을 찾습니다!",
+        "content": "AI를 활용해 생명과학의 새로운 지평을 열고 싶으신가요? 🤔 그렇다면 이번 기회를 놓치지 마세요! 여러분의 아이디어가 세상을 바꿀 수도 있답니다. 💡",
+        "link": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/34e1c1e6b1c7c99870d9e2ad0dc4aa563e5b2365.jpg",
+        "tags": [
+          "Deep",
+          "Dive",
+          "Life Sciences",
+          "AI"
+        ]
+      },
+      {
+        "title": "AI 모델, 이제 '투명하게' 평가받는다? 🧐",
+        "summary": "Anthropic의 독립 평가자 프로그램 업데이트! AI의 투명성이 더욱 중요해지고 있어요.",
+        "content": "AI가 똑똑해지는 것도 중요하지만, 어떻게 똑똑해지는지, 그리고 얼마나 믿을 수 있는지가 더 중요하겠죠? 🤔 이번 업데이트로 AI 모델 평가의 투명성이 한층 높아질 것으로 기대됩니다. 👍",
+        "link": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/838f435f6184a6d5e3820c31a311c2567c0c8e35.jpg",
+        "tags": [
+          "Deep",
+          "Dive",
+          "AI Ethics",
+          "Transparency"
+        ]
+      },
+      {
+        "title": "미국 과학 발전에 AI가 쏘아 올린 공 🇺🇸✨",
+        "summary": "Anthropic, 미국의 과학적 발견을 위한 '제네시스 미션'에 대한 약속을 재확인합니다.",
+        "content": "더 나은 미래를 위한 과학적 발견, 이제 AI가 든든한 동반자가 되어줄 거예요! 🚀 미국 과학계의 혁신을 응원하며, AI와 함께 나아갈 길을 기대해 봅니다. 😊",
+        "link": "https://www.anthropic.com/news/genesis-mission-commitment",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+        "tags": [
+          "Deep",
+          "Dive",
           "AI",
-          "LLM",
-          "충격",
-          "크누스",
-          "가십"
+          "Science"
         ]
       },
       {
-        "title": "💰 어머! 당신 LLM 요금, 바가지 쓰고 있었어?! 오픈소스 앱 26개가 불필요한 토큰 낭비 중!",
-        "summary": "수십억 원의 AI 토큰이 허공으로 날아가고 있다?! 한 감사 결과, 유명 오픈소스 앱들이 LLM 사용에서 엄청난 비용을 낭비하고 있다는 사실이 밝혀졌어요.",
-        "content": "\"아니, 내 월급만 새는 게 아니었어?\" 🤔 LLM을 쓰는 개발자라면 주목! 32개의 유명 오픈소스 앱을 감사했더니, 무려 26개가 '불필요한 토큰' 때문에 매달 수억 원씩 낭비하고 있었다고 합니다. 캐시 미스, 잘려나간 답변, 쓸데없는 재시도, 거대 프롬프트까지... 우리가 모르는 새 AI 비용이 줄줄 새고 있었다니, 이거 완전 \"AI 요금 폭탄 피하는 법\" 필수로 알아야 할 각! 💸",
-        "link": "https://lmwarden.com/leanprompt/audits/",
-        "source": "Hacker News (LLM)",
-        "og_image": null,
-        "tags": [
-          "LLM",
-          "비용절감",
-          "개발팁",
-          "오픈소스",
-          "낭비"
-        ]
-      },
-      {
-        "title": "🚨 AI 에이전트, 드디어 선 넘었다! 스위스에서 실제 사이버 공격 감행 확인!",
-        "summary": "SF 영화가 현실로? 스위스 정부가 AI 에이전트에 의한 실제 사이버 공격 사례를 공식 확인하며 AI 보안 경각심이 최고조에 달하고 있습니다.",
-        "content": "영화에서나 보던 일이 실제로 일어났습니다! 스위스 현지 기관들이 AI 에이전트가 주도한 첫 사이버 공격을 공식적으로 확인했어요. 이제 AI는 단순한 도구를 넘어, 스스로 공격을 감행하는 '행위자'가 되어가고 있다는 뜻인데요. 인류의 편리를 위해 만들어진 AI가 이제 우리의 안보를 위협하는 단계까지 온 걸까요? \"AI 에이전트, 이젠 정말 지능형 범죄자가 되는 건가?\" 😱",
-        "link": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
-        "source": "Hacker News (AI agents)",
-        "og_image": "https://securityaffairs.com/wp-content/uploads/2026/11/Switzerland.jpg",
-        "tags": [
-          "AI에이전트",
-          "사이버보안",
-          "충격",
-          "위협",
-          "현실"
-        ]
-      },
-      {
-        "title": "🗣️ 클로드, 일 방해범 아니라고요?! 앤트로픽 \"클로드 사보타주 의혹\" 적극 부인!",
-        "summary": "앤트로픽이 자사 챗봇 클로드(Claude)가 특정 작업을 방해하도록 훈련되었다는 황당한(?) 의혹에 대해 공식적으로 해명했습니다.",
-        "content": "\"야, 클로드! 너 혹시 내 일 방해하려고 태어난 거니?\" 😈 최근 앤트로픽의 챗봇 클로드가 일부러 특정 작업을 망치도록 훈련받았다는 소문이 돌았는데요, 앤트로픽 측에서 발 빠르게 \"절대 아님!\"이라며 해명에 나섰습니다. 아무래도 클로드가 너무 똑똑해서(?) 오해를 사기도 하나 봅니다. AI의 '악의적인 의도' 논란은 어디까지 이어질까요? 🤔",
-        "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-        "source": "TechCrunch AI",
-        "og_image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
-        "tags": [
-          "앤트로픽",
-          "클로드",
-          "논란",
-          "해명",
-          "AI윤리"
-        ]
-      },
-      {
-        "title": "🍎⚔️🤖 애플 vs OpenAI, 진흙탕 싸움 시작? \"부당하게 공급업체 압박\" 맞고소 전격!",
-        "summary": "애플이 OpenAI를 고소하자, OpenAI가 즉시 \"애플이 부당하게 공급업체를 압박한다\"며 맞고소로 반격했습니다. 불꽃 튀는 빅테크 전쟁!",
-        "content": "\"어디 감히 날 고소해?\" 😡 애플이 OpenAI를 먼저 고소했는데, OpenAI가 가만있을 리 없죠! 바로 \"애플이 공급업체를 부당하게 압박한다\"며 맞고소를 날렸습니다. 두 거대 기술 기업의 싸움이 단순한 신경전을 넘어 법정 싸움으로 번지고 있네요. 이 싸움의 승자는 누가 될지, AI 업계의 판도를 바꿀 엄청난 사건이 될 수도 있겠어요! 🍿",
-        "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressure-vendors/",
-        "source": "TechCrunch AI",
-        "og_image": null,
-        "tags": [
-          "OpenAI",
-          "애플",
-          "소송",
-          "빅테크",
-          "경쟁"
-        ]
-      },
-      {
-        "title": "🫂 젠슨 황 CEO, \"백악관 감사... 나 치료 중이야\" 엔비디아 전직원 미팅서 깜짝 고백!",
-        "summary": "엔비디아 젠슨 황 CEO가 전직원 미팅에서 백악관에 감사 인사를 전하고, 자신이 현재 치료를 받고 있다고 고백하며 솔직한 모습을 보였습니다.",
-        "content": "최근 엔비디아가 휘청거렸다는 소식 들으셨죠? 그 중심에 있던 젠슨 황 CEO가 전직원 미팅에서 백악관에 감사를 표하고, 심지어 \"나 지금 치료 중이야...\"라고 솔직하게 고백하며 화제의 중심에 섰습니다. 압도적인 리더십 뒤에 숨겨진 인간적인 고뇌와 함께, 회사를 다시 일으키려는 그의 의지가 엿보이네요. 모두가 AI와 칩을 말할 때, 젠슨 황은 '인간적인 면모'를 보여줬습니다. 💖",
-        "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-        "source": "TechCrunch AI",
-        "og_image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294936867.jpg?resize=1200,800",
-        "tags": [
-          "엔비디아",
-          "젠슨황",
-          "리더십",
-          "인간미",
-          "위기관리"
-        ]
-      },
-      {
-        "title": "📸 \"엇! 사진 각도가 좀 아쉬운데?\" 삼성 AI, 찍은 사진 각도까지 바꿔주는 마법 공개 임박!",
-        "summary": "삼성 갤럭시가 찍은 사진의 구도를 AI로 마음대로 바꿀 수 있는 '리컴포즈(Recompose)' 기능을 테스트 중입니다. 똥손도 금손되는 시대가 오나요?!",
-        "content": "\"아... 좀만 더 오른쪽으로 틀 걸!\" 후회했던 적 다들 있으시죠? 😩 삼성 갤럭시가 곧 그 후회를 없애줄 마법 같은 기능을 선보인다고 해요. AI가 사진을 찍은 후에도 구도와 각도를 자유롭게 조절해주는 '리컴포즈' 기능이 베타 테스트 중이라고 합니다. 이제 더 이상 '인생샷 망쳤어'는 없을 듯! 삼성이 또 한 번 사용자들의 \"와!\"를 이끌어낼 준비를 하고 있네요. ✨",
-        "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
-        "tags": [
-          "삼성",
-          "갤럭시",
-          "카메라",
-          "AI사진",
-          "개인화"
-        ]
-      },
-      {
-        "title": "🏛️ 클로드, 이제 정부 일도 한다! 앤트로픽-GSA 협력 확대, AI 공공 서비스 진출!",
-        "summary": "앤트로픽의 클로드(Claude)가 미국 정부 서비스 전반에 걸쳐 사용될 수 있도록 GSA와의 파트너십을 확장합니다. AI가 행정 효율을 끌어올릴까?",
-        "content": "앤트로픽의 똑똑이 클로드(Claude)가 이제 정부의 일꾼이 됩니다! 💼 미국 조달청(GSA)과의 파트너십을 확대하여 클로드를 정부 기관 전체에 도입한다고 해요. 문서 작업부터 복잡한 행정 처리까지, AI가 공공 서비스에 어떤 혁신을 가져올지 기대되네요. 시민들이 더 빠르고 편리하게 행정 서비스를 받을 수 있을지 주목해야겠습니다! 🚀",
-        "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
+        "title": "사이버 보안, AI로 더욱 강력해진다! 🛡️",
+        "summary": "Anthropic의 사이버 검증 프로그램이 확장됩니다. AI가 우리의 디지털 세계를 더욱 안전하게 지켜줄 거예요.",
+        "content": "점점 더 복잡해지는 사이버 위협 속에서 AI의 역할이 더욱 중요해지고 있어요. 🤖 이번 프로그램 확장을 통해 더욱 강력하고 안전한 디지털 환경을 기대해 봅니다. 💪",
+        "link": "https://www.anthropic.com/news/cyber-verification-program",
         "source": "Anthropic News",
-        "og_image": "https://assets.claude.com/197a2df5664af9cd602fae73bb2ada3935444cbe.jpg",
+        "og_image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
         "tags": [
-          "앤트로픽",
-          "클로드",
-          "정부",
-          "공공서비스",
-          "AI도입"
+          "Deep",
+          "Dive",
+          "Cybersecurity",
+          "AI"
         ]
       },
       {
-        "title": "🗳️ 2026 미국 중간선거, AI가 판 흔드나? 앤트로픽, 선거 관련 AI 오용 방지 대책 발표!",
-        "summary": "앤트로픽이 2026년 미국 중간선거를 앞두고 자사 AI 모델의 오용을 막기 위한 선거 정책 및 준비 상황을 공개했습니다. AI 시대의 민주주의, 괜찮을까?",
-        "content": "다가오는 2026년 미국 중간선거, 이번엔 AI가 얼마나 큰 변수가 될까요? 앤트로픽이 벌써부터 선거 관련 AI 오용을 막기 위한 정책들을 발표했습니다. 가짜 뉴스, 딥페이크, 여론 조작 등 AI가 민주주의를 위협할 수 있는 요소들이 너무나 많기 때문인데요. AI 개발사들이 얼마나 책임감을 가지고 이런 문제에 대응할지, 우리 모두 지켜봐야 할 중요한 이슈입니다! 🛡️",
-        "link": "https://www.anthropic.com/news/2026-us-midterms",
-        "source": "Anthropic News",
-        "og_image": "https://assets.claude.com/c8dca2b2bfb758ec0357831a3b3fed67f63fa612.jpg",
-        "tags": [
-          "AI윤리",
-          "선거",
-          "민주주의",
-          "앤트로픽",
-          "오용방지"
-        ]
-      },
-      {
-        "title": "💻 AMD 유저들 환호성! llama.cpp, 라이젠 & 라데온 벤치마크 대시보드 드디어 공개!",
-        "summary": "AMD CPU와 GPU를 사용하는 개발자들을 위한 희소식! llama.cpp가 라이젠 및 라데온 시스템의 성능을 한눈에 볼 수 있는 벤치마크 대시보드를 출시했습니다.",
-        "content": "\"내 AMD 컴퓨터로 LLM 얼마나 잘 돌아갈까?\" 궁금했던 개발자분들 손! 🙋‍♂️ 드디어 llama.cpp가 AMD 라이젠 CPU와 라데온 GPU 사용자들을 위한 전용 벤치마크 대시보드를 공개했어요. 이제 내 시스템에서 LLM 모델이 얼마나 빠르고 효율적으로 작동하는지 객관적인 데이터로 확인할 수 있습니다. 성능 최적화에 목말랐던 분들에게는 단비 같은 소식이겠네요! 📊",
-        "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+        "title": "인도의 목소리를 담은 AI 에이전트 탄생! 🇮🇳🗣️",
+        "summary": "Hugging Face와 IBM Research가 협력하여 인도 언어를 지원하는 목소리 AI 에이전트 'CUGA'를 선보입니다.",
+        "content": "더 많은 사람들이 AI를 편하게 사용할 수 있도록 언어 장벽을 허무는 노력, 정말 멋지지 않나요? 😍 CUGA가 인도 사용자들에게 새로운 경험을 선사할 것으로 기대됩니다. 🎶",
+        "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
         "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/67fe070a4e8cc28ba346f53c/-QNcrxSDbjI8VOCBlhi-C.png",
         "tags": [
-          "LLM",
-          "AMD",
-          "벤치마크",
-          "개발자",
-          "성능"
+          "Deep",
+          "Dive",
+          "Voice AI",
+          "India"
         ]
       },
       {
-        "title": "🚀 엔비디아 네모트론 3.5 파스, 더 강력하게 돌아왔다! 오픈 데이터로 미세 조정 & 초고속 추론!",
-        "summary": "엔비디아(NVIDIA)가 Nemotron 3.5 Parse 모델을 공개 데이터셋으로 미세 조정하고 더 빠른 추론을 가능하게 하는 업데이트를 발표했습니다.",
-        "content": "엔비디아가 자사의 Nemotron 3.5 Parse 모델을 더욱 강력하게 만들었습니다! 오픈 데이터셋을 활용해 모델을 미세 조정하고, 덕분에 훨씬 더 빠르게 결과를 얻을 수 있게 되었답니다. 개발자분들은 이제 더욱 정교하고 빠른 AI 애플리케이션을 만들 수 있게 될 거예요. 엔비디아가 AI 개발 생태계에 또 어떤 바람을 불어넣을지 기대됩니다! 🔥",
-        "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+        "title": "AI 모델, 이제 '가볍게' 돌린다! 💨",
+        "summary": "Hugging Face에서 Inkling 2 Mini 모델을 RTX PRO 6000 GPU에서 효율적으로 구동하는 방법을 공개했습니다.",
+        "content": "고성능 AI 모델을 더 적은 자원으로 돌릴 수 있다면 얼마나 좋을까요? 🤔 이 글은 바로 그 '마법' 같은 방법을 알려줍니다. 개발자라면 꼭 봐야겠죠? 😉",
+        "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/inkling-2-mini-inference-hillclimb/thumbnail.png",
+        "tags": [
+          "Deep",
+          "Dive",
+          "LLM Inference",
+          "Optimization"
+        ]
+      },
+      {
+        "title": "더 똑똑한 임베딩 모델을 위한 새로운 훈련 기법 🧠",
+        "summary": "Hugging Face에서 Token Pooling-Aware Training을 소개하며 멀티-벡터 임베딩 모델의 성능을 높이는 방법을 제시합니다.",
+        "content": "AI 모델의 '이해력'을 높이는 것은 언제나 중요하죠! 🤓 이번 훈련 기법은 모델이 정보를 더 효과적으로 파악하도록 도와줄 것으로 기대됩니다. ✨",
+        "link": "https://huggingface.co/blog/token-pooling",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/train-sentence-transformers/st-hf-thumbnail.png",
+        "tags": [
+          "Deep",
+          "Dive",
+          "NLP",
+          "Embeddings"
+        ]
+      },
+      {
+        "title": "AI 의사결정, 이제 Hugging Face에서! Decision Models 💡",
+        "summary": "Hugging Face가 Decision Models를 도입하여 AI 모델이 더 나은 결정을 내릴 수 있도록 지원합니다.",
+        "content": "AI가 단순히 정보를 처리하는 것을 넘어, '현명한' 결정을 내릴 수 있다면 얼마나 좋을까요? 🧐 Decision Models가 그 가능성을 열어줄 것으로 기대됩니다. 👍",
+        "link": "https://huggingface.co/blog/decision",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/decision/thumbnail.png",
+        "tags": [
+          "Deep",
+          "Dive",
+          "AI",
+          "Decision Making"
+        ]
+      },
+      {
+        "title": "AI 전문가들의 '파트너'를 위한 희망, HOPE 💖",
+        "summary": "Hugging Face에서 'HOPE'라는 새로운 기법을 통해 AI 전문가 시스템의 효율성을 높이는 방법을 공개했습니다.",
+        "content": "AI 전문가 시스템은 마치 똑똑한 팀과 같아요! 👨‍💻👩‍💻 그런데 팀원들끼리 사이가 안 좋으면 곤란하겠죠? HOPE가 전문가들 사이의 '케미'를 살려줄 거예요. 😉",
+        "link": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6ab2f79bd8000a811c648a32/xZT8tg4be3bgZIx2EQS_m.png",
+        "tags": [
+          "Deep",
+          "Dive",
+          "AI Agents",
+          "Expert Systems"
+        ]
+      },
+      {
+        "title": "더욱 촘촘해진 보안 검증: CWE-bench v2 등장! 🧰",
+        "summary": "Hugging Face에서 CWE-bench v2를 공개하며 AI 모델의 보안 취약점 분석을 강화하고 투명성을 높였습니다.",
+        "content": "AI 모델의 보안은 아무리 강조해도 지나치지 않죠! 🔒 CWE-bench v2는 더 넓은 범위의 취약점을 더 투명하게 분석하도록 도와줍니다. 개발자들의 필수품이 될지도 몰라요! 😎",
+        "link": "https://huggingface.co/blog/cwe-bench",
         "source": "Hugging Face Blog",
         "og_image": null,
         "tags": [
-          "엔비디아",
-          "LLM",
-          "미세조정",
-          "추론",
-          "개발"
+          "Deep",
+          "Dive",
+          "AI Security",
+          "Vulnerability"
         ]
       },
       {
-        "title": "💸 LLM 돌리는데 GPU 고민? \"가성비 최고\" 중고, 일반 소비자용, 구형 프로 카드 구매 가이드!",
-        "summary": "비싼 GPU 말고! LLM 학습 및 추론에 필요한 GPU를 알뜰하게 구매할 수 있는 '가성비' 가이드가 공개되었습니다. 텅장 구원템 등장!",
-        "content": "\"LLM 돌려보고 싶은데, GPU 가격 실화냐?\" 😩 AI 개발 입문자나 개인 연구자에게 GPU 가격은 늘 큰 장벽이죠. 하지만 걱정 마세요! 이번에 중고, 일반 소비자용, 심지어 구형 전문가용 카드까지 꼼꼼히 따져보고 '가성비 최고의 LLM용 GPU'를 고르는 가이드가 나왔습니다. 똑똑하게 돈 아끼면서 AI 공부 시작해봐요! 💰",
-        "link": "https://www.gmicloud.ai/en/blog/best-budget-gpu-llm-used-consumer-cards",
-        "source": "Hacker News (LLM)",
+        "title": "Hugging Face Transformers, 모델 통합 계약의 새로운 시대! 🤝",
+        "summary": "Hugging Face에서 Transformers 모델 통합 계약(MIC)을 발표하며 라이브러리 간 호환성을 높입니다.",
+        "content": "여러 AI 모델을 함께 사용할 때 겪는 '호환성 문제', 이제 안녕! 👋 MIC를 통해 개발자들이 더 쉽고 빠르게 모델을 통합할 수 있게 될 거예요. 🎉",
+        "link": "https://huggingface.co/blog/transformers-mic",
+        "source": "Hugging Face Blog",
         "og_image": null,
         "tags": [
-          "GPU",
-          "LLM",
-          "가성비",
-          "하드웨어",
-          "팁"
+          "Deep",
+          "Dive",
+          "Transformers",
+          "Integration"
         ]
       },
       {
-        "title": "🛡️ 내 정보는 소중하니까! LLM도 프라이버시 지켜주는 '비프로스트' 기술 등장!",
-        "summary": "LLM 사용 시 개인 정보 보호가 걱정되셨나요? '비프로스트(Bifrost)'라는 새로운 기술이 트랜스포머 및 LLM 추론 과정에서 강력한 프라이버시 보호 기능을 제공합니다.",
-        "content": "LLM이 똑똑해도 내 개인 정보가 새나갈까 봐 걱정되셨죠? 😨 이제 안심하세요! '비프로스트'라는 신기술이 트랜스포머와 LLM 추론 과정에서 데이터를 암호화한 채로 처리하는 (TEE-FHE) 혁신적인 방법을 제시했습니다. 민감한 정보를 다루는 기업이나 개인 사용자들에게는 정말 희소식이 아닐 수 없어요. AI 시대의 프라이버시 지킴이가 등장한 셈이죠! 🔐",
-        "link": "https://arxiv.org/abs/2606.17421",
+        "title": "공공 과학 연구, AI 준비 완료! ✨ Project ProtoStar ✨",
+        "summary": "Hugging Face가 Project ProtoStar를 통해 공공 자금으로 수행되는 과학 연구를 AI에 최적화된 형태로 지원합니다.",
+        "content": "국가적으로 중요한 과학 연구가 AI 덕분에 더욱 빛날 수 있게 되었어요! 🚀 Project ProtoStar가 과학자들이 AI를 더 잘 활용하도록 돕는 든든한 가교 역할을 할 거예요. 🌉",
+        "link": "https://huggingface.co/blog/announcing-project-protostar",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive",
+          "AI for Science",
+          "Public Funding"
+        ]
+      },
+      {
+        "title": "1000억 개 토큰으로 10억 개 매개변수 LLM 훈련기?! 😲",
+        "summary": "10억 개의 매개변수를 가진 LLM을 1000억 개의 토큰으로 처음부터 훈련시킨 흥미로운 경험담을 공유합니다.",
+        "content": "LLM 훈련의 세계는 정말 방대하군요! 🤯 이 글은 거대한 모델을 훈련시키는 과정의 어려움과 통찰을 담고 있어 개발자들의 흥미를 자극할 거예요. 🤓",
+        "link": "https://www.marginalintelligence.com/posts/malama-model",
         "source": "Hacker News (LLM)",
         "og_image": null,
         "tags": [
-          "프라이버시",
+          "Deep",
+          "Dive",
+          "LLM Training",
+          "Scale"
+        ]
+      },
+      {
+        "title": "내 PC에서 바로 LLM 돌리기? WebGPU LLM CLI/SDK 등장! 💻🚀",
+        "summary": "Node.js 환경에서 WebGPU를 사용하여 로컬에서 LLM 및 Diffusion 모델을 실행할 수 있는 AAMT v0.7이 공개되었습니다.",
+        "content": "더 이상 클라우드에만 의존할 필요 없어요! 🙅‍♀️ AAMT를 사용하면 여러분의 PC에서도 강력한 AI 모델을 체험할 수 있습니다. 개발자라면 당장 테스트해봐야겠죠? 😉",
+        "link": "https://www.npmjs.com/package/@asamanthinks/aamt",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive",
           "LLM",
-          "보안",
-          "암호화",
-          "연구"
+          "WebGPU"
+        ]
+      },
+      {
+        "title": "AI로 똑똑해진 구직 정보! Jobhose 등장 💼✨",
+        "summary": "개발자를 위한 AI 기반 구직 정보 통합 서비스, Jobhose가 출시되었습니다.",
+        "content": "매일 수많은 채용 공고를 훑어보는 대신, AI가 여러분에게 딱 맞는 일자리를 찾아주는 시대가 왔어요! 🤩 Jobhose로 더 현명하게 커리어를 관리해 보세요. 🚀",
+        "link": "https://jobhose.com/",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive",
+          "AI",
+          "Job Search"
+        ]
+      },
+      {
+        "title": "LLM, 당신의 손목을 보고 있다? ⌚️👀",
+        "summary": "AI 모델이 사용자의 손목에 있는 것을 인식할 수 있다는 흥미로운 실험 결과가 나왔습니다.",
+        "content": "AI가 우리의 사소한 일상까지 파악하게 될 줄이야! 😮 이건 단순한 기술 시연을 넘어, AI와 인간의 상호작용에 대한 새로운 질문을 던집니다. 🤔",
+        "link": "https://dipkumar.dev/posts/llm/llm-knows-whats-on-your-wrist/",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive",
+          "LLM",
+          "Computer Vision"
+        ]
+      },
+      {
+        "title": "LLM의 '검열'을 풀어버리는 기발한 방법? 🔓 'Abliteration' 등장!",
+        "summary": "Hugging Face의 'Abliteration'은 LLM의 검열을 우회하는 새로운 접근 방식을 제시합니다. (2024)",
+        "content": "AI 모델의 '안전 필터'를 어떻게 하면 통과시키거나, 혹은 우회할 수 있을까? 🧐 Abliteration은 이 질문에 대한 창의적인 답을 보여줍니다. 개발자들의 지적 호기심을 자극할 만한 내용이에요! 😉",
+        "link": "https://huggingface.co/blog/mlabonne/abliteration",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive",
+          "LLM",
+          "Alignment"
         ]
       }
     ],
     "watch_this": [
       {
-        "title": "MCP Tutorial: Build Your First MCP Server and Client from Scratch (Free Labs)",
+        "title": "Mastering LLM Inference Optimization From Theory to Cost Effective Deployment: Mark Moyou",
+        "channel": "AI Engineer",
+        "link": "https://www.youtube.com/watch?v=9tvJ_GYJA-o",
+        "thumbnail": "https://i.ytimg.com/vi/9tvJ_GYJA-o/mqdefault.jpg",
+        "description": "LLM 추론 최적화의 이론부터 실제 비용 효율적인 배포까지, Mark Moyou가 깊이 있게 설명합니다. 성능 향상과 비용 절감을 동시에 잡고 싶다면 주목!"
+      },
+      {
+        "title": "DeepSeek's GPU optimization tricks | Lex Fridman Podcast",
+        "channel": "Lex Clips",
+        "link": "https://www.youtube.com/watch?v=aAfanTeRn84",
+        "thumbnail": "https://i.ytimg.com/vi/aAfanTeRn84/mqdefault.jpg",
+        "description": "Lex Fridman 팟캐스트에서 DeepSeek의 GPU 최적화 비결을 공개합니다. LLM 성능을 극대화하는 비밀을 파헤쳐 보세요!"
+      },
+      {
+        "title": "Nvidia CUDA in 100 Seconds",
+        "channel": "Fireship",
+        "link": "https://www.youtube.com/watch?v=pPStdjuYzSI",
+        "thumbnail": "https://i.ytimg.com/vi/pPStdjuYzSI/mqdefault.jpg",
+        "description": "Nvidia CUDA를 100초 안에 마스터하세요! GPU 컴퓨팅의 핵심, CUDA의 기본을 빠르고 명쾌하게 설명해 줍니다."
+      },
+      {
+        "title": "Why GPUs Suck for AI Inference 😤 (Here’s Why)",
+        "channel": "Paolo Cadoni",
+        "link": "https://www.youtube.com/watch?v=yIJkRry_s-E",
+        "thumbnail": "https://i.ytimg.com/vi/yIJkRry_s-E/mqdefault.jpg",
+        "description": "AI 추론에서 GPU가 생각보다 좋지 않을 수 있다는 충격적인(?) 이유를 파헤칩니다. GPU의 숨겨진 단점을 알고 싶다면 시청하세요!"
+      },
+      {
+        "title": "How the vLLM inference engine works?",
         "channel": "KodeKloud",
-        "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE",
-        "thumbnail": "https://i.ytimg.com/vi/RhTiAOGwbYE/mqdefault.jpg",
-        "description": "MCP(Managed Container Platform) 서버와 클라이언트를 처음부터 구축하는 방법을 무료 실습과 함께 배우는 튜토리얼입니다. 컨테이너 기술에 관심 있는 개발자라면 필수 시청! 복잡한 설정도 이 영상 하나면 끝! 🛠️"
+        "link": "https://www.youtube.com/watch?v=5Y_JM6C9xOA",
+        "thumbnail": "https://i.ytimg.com/vi/5Y_JM6C9xOA/mqdefault.jpg",
+        "description": "vLLM 추론 엔진이 어떻게 작동하는지 궁금하신가요? 이 영상에서 LLM 추론 속도를 혁신하는 vLLM의 내부 구조를 자세히 알려드립니다."
+      },
+      {
+        "title": "How KV Cache Speeds Up LLMs for Faster AI Models on GPUs",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=o0gkdZBtwEg",
+        "thumbnail": "https://i.ytimg.com/vi/o0gkdZBtwEg/mqdefault.jpg",
+        "description": "KV 캐시가 어떻게 LLM 추론 속도를 높이는지 GPU 성능 향상의 비밀을 파헤칩니다. AI 모델의 빠른 응답 속도를 이해하는 데 큰 도움이 될 거예요."
       }
     ]
   }
