@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "keywords": [
+    "AI 에이전트",
+    "LLM",
+    "AI 안전",
+    "데이터 보안",
+    "오픈소스",
+    "기업 AI",
+    "AI 반도체",
+    "개발자 도구",
+    "AI 윤리",
+    "AI 활용"
+  ],
+  "sections": {
+    "hype_check": [],
+    "tech_deep_dive": [
+      {
+        "title": "💥🍎 충격! OpenAI, Apple에 맞불 소송 터졌다! 애플이 우리 비밀 훔쳤다고?!",
+        "summary": "\"애플이 OpenAI의 기밀 정보를 훔쳤다!\" OpenAI가 애플을 상대로 역대급 맞불 소송을 제기하며 기술 업계에 초유의 대전이 펼쳐졌어요.",
+        "content": "몇 달 전 애플이 OpenAI를 고소했던 것에 대한 반격! OpenAI는 애플이 전 직원을 통해 기밀 정보를 빼내고, 경쟁을 방해하며, 직원 이탈을 막았다고 주장했어요. 이 빅테크들의 치킨 게임, 과연 승자는 누가 될까요? 🍿",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "🎮💔 인디 게임 박람회 취소?! AI 슬롭 때문에 게임판이 망하고 있다고?!",
+        "summary": "밸브가 2027년 2월 '스팀 넥스트 페스트'를 취소했어요. AI가 만든 저품질 게임 콘텐츠가 너무 쏟아져서 심사 프로세스가 마비됐대요!",
+        "content": "인디 게임 개발자들의 꿈의 무대였던 스팀 넥스트 페스트가 AI '슬롭' (저품질 콘텐츠)의 폭주 때문에 무산될 위기에 처했어요. 게임업계에 AI의 역효과가 제대로 터진 건데요, 양질의 콘텐츠를 가려내는 것이 점점 더 중요해지는 시대가 오고 있네요. 🚨",
+        "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "🎓🚨 SAT 응시자 정보 유출? 알고 보니 AI가 해킹 도왔다고?!",
+        "summary": "SAT를 주관하는 칼리지 보드에서 수험생 이름과 이메일 주소가 유출되는 데이터 침해 사고가 발생했는데, 범인이 \"고도화된 AI 툴\"을 사용했다고 밝혔어요.",
+        "content": "AI가 단순히 이미지 만들고 글 쓰는 걸 넘어, 이제는 해킹까지 돕는다고요? 🤯 칼리지 보드는 시험 점수 리포지토리는 안전하다고 하지만, 계정 생성과 재정 지원 신청 시스템에 AI가 활용된 건 충격이에요. 개인 정보 보호에 더욱 신경 써야 할 때! ",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "🔒😨 AI, 암호화 뚫었다는 소문? Anthropic이 \"아직은 아니야!\" 진화 나서!",
+        "summary": "\"AI가 현재 암호화 표준을 깼다\"는 소문이 돌자, Anthropic 소프트웨어 엔지니어가 긴급 진화에 나섰어요. 아직은 걱정할 필요 없다는 메시지!",
+        "content": "새벽에 X에 올라온 의미심장한 메시지 하나로 암호화폐 커뮤니티가 발칵 뒤집혔죠! 😱 스탠포드, MIT 등 전문가들이 모인 그룹이 '암호화 돌파'에 대한 성명을 준비 중이라는 내용이었는데, Anthropic이 \"우리 AI는 그런 적 없다\"고 밝히며 일단락되었답니다. 휴, 한숨 돌리세요! ",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "🚦 느려! 느려! Anthropic CEO, AI 개발 \"속도 제한\" 또 외쳤다!",
+        "summary": "Anthropic CEO 다리오 아모데이(Dario Amodei)가 또다시 AI 개발 속도 조절을 촉구했어요. \"재귀적 자기 개선\" 같은 미래 위험에 대비해야 한대요!",
+        "content": "최첨단 AI 모델을 꾸준히 내놓으면서도 AI의 위험성을 경고하는 아모데이 CEO. AI 모델이 인간 개입 없이 스스로 다음 세대 모델을 만드는 '재귀적 자기 개선'을 막기 위해 60~90일 대기 기간을 제안했어요. 과연 이 브레이크가 먹힐까요? 🤔",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "🤝 인간이 AI 미래의 운전대 잡아야죠! OpenAI, AI 안전 표준 제시!",
+        "summary": "OpenAI가 AI가 더욱 강력해짐에 따라 인간이 통제권을 유지할 수 있도록, AI 안전 표준의 시작점을 제안했어요.",
+        "content": "샘 알트만(Sam Altman)과 그렉 브록만(Greg Brockman)이 앤스로픽(Anthropic)의 \"AI 속도 조절\" 요청에 동조하며, 초지능 AI에 대한 제한의 필요성을 강조했어요. 물론 구체적인 정부 역할이나 시행 방안은 제시하지 않았지만, AI 개발자들의 자율 규제에 대한 고민이 깊어지고 있다는 반증이죠! 💡",
+        "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "🕵️‍♂️✨ OpenAI 모델, 1808년 미스터리 풀다! 과거 해독 능력에 미래 경고!",
+        "summary": "OpenAI의 최신 모델이 1808년 익명 스케치북의 주인을 밝혀냈어요. 역사적 미스터리 해결 능력, 놀랍지만 동시에 미래에 대한 경고로도 해석돼요.",
+        "content": "구글과 Molecule.one이 AI를 활용해 상업적으로 중요한 화학 반응을 발견하면서, 자동화된 연구실이 의약품 개발부터 신소재 과학까지 모든 것을 뒤집을 잠재력을 보여줬어요. AI가 인간의 탐구 영역을 어디까지 넓혀줄지, 정말 기대되네요! 🧪",
+        "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "source": "TechCrunch AI",
+        "og_image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "🚀 기업용 AI 에이전트 시대 개막! Netomi, OpenAI 기술로 웹 경험 혁신!",
+        "summary": "Netomi의 에이전트 기반 디지털 경험 스튜디오가 OpenAI의 최첨단 AI를 활용해 각 고객의 탐색에 따라 브랜드의 디지털 세계를 맞춤형으로 구현해요.",
+        "content": "단순 챗봇을 넘어, AI 에이전트가 고객의 경험을 실시간으로 설계한다니 놀랍죠? 🤖 기업들이 고객 맞춤형 웹 환경을 제공하며, 각 고객에게 최적화된 디지털 여정을 선사할 수 있게 될 거예요. 이것이 바로 AI가 바꾸는 기업의 미래!",
+        "link": "https://openai.com/business/customer-stories/netomi-2026",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "🛠️ AI 에이전트, 툴이 많아도 안 헷갈려! 3개 vs 15개 실험 결과 \"괜찮아!\"",
+        "summary": "LLM 에이전트에게 3개 대신 15개의 도구를 줘도 성능이 떨어지지 않았다는 충격적인 실험 결과! 에이전트의 멀티태스킹 능력이 생각보다 훨씬 좋다고 합니다.",
+        "content": "도구가 많아지면 오히려 효율이 떨어질 것 같았는데, AI 에이전트는 달랐어요! 120회 실험 결과, 도구 개수에 상관없이 안정적인 성능을 보여줬어요. 🤩 이제 AI 에이전트는 더 많은 도구를 활용해 복잡한 작업을 척척 해낼 수 있겠네요! ",
+        "link": "https://github.com/ai-agenticlife/canary",
+        "source": "Hacker News (LLM)",
+        "og_image": "https://opengraph.githubassets.com/09fb17e5e9f3c78f45080e33d00489fa3c76d2bc08c0c5152282d09c42f789a8/ai-agenticlife/canary",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "🧠💡 LLM의 기억력 증진 비법! TesseraKV로 긴 문맥도 척척!",
+        "summary": "LLM의 긴 문맥 처리 능력을 획기적으로 개선하는 TesseraKV가 나왔어요. KV 캐시의 메모리 병목 현상을 해결하며, 특히 에이전트 작업에서 성공률을 크게 높였습니다!",
+        "content": "AI 에이전트가 더 많은 정보를 기억하고 활용하게 해주는 기술이에요. 기존 방식은 휴리스틱에 의존했지만, TesseraKV는 함께 검색될 가능성이 있는 키들을 묶어 캐시를 효율적으로 관리해요. 이를 통해 LLM은 마치 '기억력 향상 보조제'를 먹은 듯 복잡한 장문 작업도 거뜬히 해낸답니다. 🚀",
+        "link": "https://arxiv.org/abs/2611.38220",
+        "source": "arXiv cs.AI",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "💸 그래픽카드 하나로 LLM 돌린다?! Bifrost / Heimdall의 KV 캐시 혁신!",
+        "summary": "단일 16GB GPU로 LLM의 KV 캐시를 줄이고 학습할 수 있는 Bifrost / Heimdall이 등장했어요. 이제 고성능 GPU가 없어도 LLM 개발이 가능해질지도!",
+        "content": "비싼 GPU 없이도 LLM을 연구하고 싶었던 개발자들에게 희소식! 🥳 이 기술은 KV 캐시를 효율적으로 관리해서, 마치 작은 컴퓨터로 거대한 작업을 처리하는 마법 같아요. LLM 개발의 진입 장벽이 확 낮아질 예정이네요! ",
+        "link": "https://github.com/ValeroisAI/Heimdall2",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "👋 안녕, 르총크! 미스트랄 라지 4가 허깅 페이스에 상륙했다!",
+        "summary": "미스트랄의 새로운 대형 모델, 'Mistral Large 4'가 드디어 Hugging Face에 등장했어요! 이제 오픈소스 커뮤니티에서 더 강력한 LLM을 만날 수 있겠네요.",
+        "content": "\"르총크\"라는 귀여운(?) 이름으로 불리는 Mistral Large 4! 🐻‍❄️ 이름은 귀엽지만 성능은 절대 귀엽지 않을 거예요. 허깅 페이스 덕분에 더 많은 개발자들이 이 강력한 모델을 가지고 재미있는 프로젝트를 만들 수 있겠어요! 기대된다!",
+        "link": "https://huggingface.co/blog/mistral-large4",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "💻📈 AI 코딩 에이전트, 이제는 '실제 라이브러리'를 만든다?! NL2Repo-Pro 벤치마크 공개!",
+        "summary": "AI 코딩 에이전트가 단일 함수를 넘어 실제 프로덕션 수준의 다국어 라이브러리를 개발하는 능력을 측정하는 새로운 벤치마크, NL2Repo-Pro가 등장했어요.",
+        "content": "\"AI가 코딩을 얼마나 잘할까?\" 이 질문에 답하기 위해 등장한 끝판왕 벤치마크! 무려 7만 4천 라인 이상의 코드로 구성된 라이브러리 개발 능력을 평가해요. 😮 현재 Claude Opus 5.5가 가장 강력하지만, 완벽한 라이브러리 개발은 아직 AI에게도 '오픈 챌린지'라고 하네요! ",
+        "link": "https://arxiv.org/abs/2611.38050",
+        "source": "arXiv cs.CL",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "☁️⚔️ 오피스 전쟁, AI로 불붙었다! 아마존, MS-구글에 도전장!",
+        "summary": "아마존이 마이크로소프트 365와 구글 워크스페이스에 대항하기 위해 AI 기반의 문서, 스프레드시트, 슬라이드 앱 'AWS 퀵(Quick)'을 출시했어요.",
+        "content": "아마존이 클라우드 기반의 AI 네이티브 오피스 스위트를 내놓으며 MS와 구글의 아성에 도전장을 던졌어요. 💼 기존 앱들의 \"덧붙여진 경험\"과 달리, 처음부터 AI 에이전트와의 협업에 최적화된 설계라고 하니, 사무실 풍경이 또 어떻게 바뀔지 궁금하네요!",
+        "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+        "source": "The Verge AI",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "👽✨ AI가 '외계 과학'의 문을 열었다! 새로운 화학 반응 발견!",
+        "summary": "구글과 Molecule.one이 AI를 활용해 상업적으로 중요한 화학 반응을 발견했어요. 이는 자동화된 연구실이 의약품 및 신소재 과학을 혁신할 잠재력을 보여줍니다.",
+        "content": "AI가 단순히 데이터를 분석하는 것을 넘어, 이제는 새로운 과학적 발견까지 해낸다고요! 🤯 마치 외계에서 온 기술처럼 신기하죠? 이 발견은 드럭 디스커버리부터 재료 과학까지, 우리의 과학 연구 방식 자체를 완전히 바꿀 수 있는 게임 체인저가 될 거예요.",
+        "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "source": "TechCrunch AI",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "🛡️ 엔비디아 젠슨 황, AI 칩 수출 통제 \"더 엄격하게\" 선언!",
+        "summary": "엔비디아 CEO 젠슨 황이 자사의 첨단 AI 칩 수출 통제 규정 준수 프로세스를 '강화'할 계획이라고 발표했어요.",
+        "content": "AI 칩 시장의 왕좌 엔비디아가 '글로벌 AI 칩 전쟁' 속에서 수출 통제에 대한 입장을 더욱 단호히 했어요. 🚫 3개의 새로운 고위직을 신설하며 컴플라이언스와 보안을 강화하겠다고 하는데, 지정학적 리스크 속에서 AI 칩의 향방이 더욱 주목됩니다!",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+        "source": "The Verge AI",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "🗣️🍎 시리 똑똑해진다! 애플, 언론사들과 손잡고 AI 답변 강화!",
+        "summary": "애플이 시리(Siri) AI의 답변 정확도와 최신 정보를 개선하기 위해 여러 뉴스 퍼블리셔들과 \"상업적 파트너십\"을 발표했어요.",
+        "content": "메타, 앤스로픽, OpenAI에 이어 애플도 AI 정보 전쟁에 뛰어들었어요! 쟁쟁한 언론사들과의 협력을 통해 시리가 '정확하고 최신' 정보를 제공하게 될 거라는데요, 이제 시리한테 뉴스 물어봐도 엉뚱한 소리 안 하겠죠? 😜",
+        "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+        "source": "The Verge AI",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "💸💡 가성비 끝판왕! AWX가 AI 모델의 '파레토 프론티어'를 재정의하다!",
+        "summary": "AWX(Agent Weaver eXtreme)가 비용 효율적인 멀티-티어 지능으로 최첨단 LLM에 버금가는 정확도를 달성하며, AI 시스템의 새로운 파레토 프론티어를 제시했어요.",
+        "content": "비싼 모델은 좋지만 비싸고, 싼 모델은 예측 불가능하게 실패한다? 😩 AWX는 이런 '비용-품질 딜레마'를 해결했어요! 여러 LLM을 벌떼 지능처럼 조율해서 최고급 모델만큼 정확하면서도 비용은 훨씬 저렴하게 만드는 마법! 이제 똑똑한 AI를 더 저렴하게 쓸 수 있겠네요.",
+        "link": "https://arxiv.org/abs/2611.37962",
+        "source": "arXiv cs.LG",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      }
+    ],
+    "watch_this": [
+      {
+        "title": "AI Agents, Clearly Explained",
+        "channel": "Jeff Su",
+        "link": "https://www.youtube.com/watch?v=FwOTs4UxQS4",
+        "thumbnail": "https://i.ytimg.com/vi/FwOTs4UxQS4/mqdefault.jpg",
+        "description": "AI 에이전트, 대체 뭔데 이렇게 뜨거워? 🔥 복잡한 개념을 Jeff Su가 명쾌하게 설명해줍니다! 초보자도 쉽게 이해할 수 있는 필수 가이드!"
+      },
+      {
+        "title": "AI Agents Explained: A Comprehensive Guide for Beginners",
+        "channel": "AI Alfie",
+        "link": "https://www.youtube.com/watch?v=hLJTcVHW8_I",
+        "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/mqdefault.jpg",
+        "description": "AI 에이전트, 어디서부터 시작해야 할지 모르겠다면? AI Alfie의 이 가이드 하나면 끝! 🚀 초보자를 위한 종합적인 설명으로 에이전트 세계에 입문하세요!"
+      },
+      {
+        "title": "AI Agent vs. ChatBot vs. LLM : What's the difference ? | Simply Explained",
+        "channel": "Apna College",
+        "link": "https://www.youtube.com/watch?v=yWW7ZqnRWpo",
+        "thumbnail": "https://i.ytimg.com/vi/yWW7ZqnRWpo/mqdefault.jpg",
+        "description": "AI 에이전트, 챗봇, LLM... 뭐가 뭔지 헷갈린다고요? 🤔 이 영상 하나로 모든 궁금증이 해결됩니다! 쉽고 명확하게 차이점을 알려줄게요!"
+      },
+      {
+        "title": "Give Your AI Agent a Brain That Updates Itself",
+        "channel": "Tech With Tim",
+        "link": "https://www.youtube.com/watch?v=dZ-Uj4bZBsY",
+        "thumbnail": "https://i.ytimg.com/vi/dZ-Uj4bZBsY/mqdefault.jpg",
+        "description": "똑똑한 AI 에이전트를 만들고 싶다면? 스스로 학습하고 업데이트하는 '두뇌'를 심어주는 방법을 알려드립니다. 🧠✨ 에이전트 지능 업그레이드!"
+      },
+      {
+        "title": "From Zero to Your First AI Agent in 25 Minutes (No Coding)",
+        "channel": "Futurepedia",
+        "link": "https://www.youtube.com/watch?v=EH5jx5qPabU",
+        "thumbnail": "https://i.ytimg.com/vi/EH5jx5qPabU/mqdefault.jpg",
+        "description": "코딩 없이 25분 만에 나만의 AI 에이전트를 만든다고?! 🤩 Futurepedia가 마법 같은 방법을 공개합니다. AI 에이전트 만들기, 이렇게 쉬웠다고?"
+      },
+      {
+        "title": "Don't learn AI Agents without Learning these Fundamentals",
+        "channel": "KodeKloud",
+        "link": "https://www.youtube.com/watch?v=ZaPbP9DwBOE",
+        "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/mqdefault.jpg",
+        "description": "AI 에이전트를 제대로 이해하려면 기본기가 필수! 🛠️ KodeKloud가 알려주는 핵심 원리를 놓치지 마세요. 튼튼한 기초가 멋진 에이전트를 만듭니다!"
+      },
+      {
+        "title": "AI Agents Explained - What Is an AI Agent and how to build one? (Real Examples, Not Hype)",
+        "channel": "Tech With Tim",
+        "link": "https://www.youtube.com/watch?v=ZvDkJsKE80k",
+        "thumbnail": "https://i.ytimg.com/vi/ZvDkJsKE80k/mqdefault.jpg",
+        "description": "진짜배기 AI 에이전트는 이런 것! 🧐 Tech With Tim이 과장 없는 실제 예시와 함께 AI 에이전트의 정의와 구축 방법을 자세히 설명해줍니다."
+      },
+      {
+        "title": "Turn Local LLM into AI Agent with Python",
+        "channel": "Python Simplified",
+        "link": "https://www.youtube.com/watch?v=rYElE9GZudA",
+        "thumbnail": "https://i.ytimg.com/vi/rYElE9GZudA/mqdefault.jpg",
+        "description": "파이썬으로 내 로컬 LLM을 AI 에이전트로 변신시켜 볼까요? 🐍💻 Python Simplified가 알려주는 단계별 튜토리얼로 직접 만들어보세요!"
+      }
+    ]
+  }
+}
