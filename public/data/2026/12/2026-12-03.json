@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "keywords": [
+    "OpenAI",
+    "Google Gemini 4",
+    "Anthropic",
+    "Vector Database",
+    "AI Agent"
+  ],
+  "sections": {
+    "hype_check": [],
+    "tech_deep_dive": [
+      {
+        "title": "챗GPT의 똑똑한 개인 비서 'Dots', 드디어 Plus 유저들에게 전격 개방!",
+        "summary": "월 100달러 Pro 티어에만 있던 Dots가 이제 20달러 Plus 티어로 내려왔습니다! 💸",
+        "content": "OpenAI가 일상 업무를 척척 해내는 능동형 AI 에이전트 'Dots'를 전 세계 ChatGPT Plus 유저들에게 공개했습니다. 유럽 경제 지역과 영국, 스위스까지 서비스 지역을 넓히고 모바일 앱 디자인까지 싹 갈아엎었는데요. 가격 진입장벽이 낮아진 만큼, 이제 더 많은 사람들이 일상에서 AI 비서의 맛을 제대로 느낄 수 있게 되었습니다.",
+        "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "OpenAI",
+          "Dots",
+          "ChatGPT Plus"
+        ]
+      },
+      {
+        "title": "구글 Gemini 4 Live 출시: 내가 말하기도 전에 먼저 뱉는 초고속 음성 AI! 🎤",
+        "summary": "이전 세대보다 3배나 빨라진 응답 속도, 그리고 화면을 실시간으로 읽고 경고해 주는 '프로액티브 비디오' 기능 탑재!",
+        "content": "구글이 새롭게 선보인 Gemini 4 Live는 시각장애인 지원 서비스(Aira) 등에서 이미 주변 상황을 실시간으로 묘사하는 테스트를 거치며 강력함을 입증하고 있습니다. 사용자의 카메라 피드나 화면을 분석해 변화를 감지하고 먼저 말을 건네는 능력을 보여주는데요. 음성 AI의 반응 속도와 인터랙션의 차원이 완전히 달라지고 있습니다.",
+        "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+        "tags": [
+          "Google",
+          "Gemini 4",
+          "Voice AI"
+        ]
+      },
+      {
+        "title": "인스타그램의 칼 빼기: '딱지' 없는 리얼 AI 콘텐츠는 알고리즘 추천에서 광속 차단! 🚫",
+        "summary": "진짜 사진 같은 AI 창작물, 이제 라벨 안 붙이면 피드 구경도 못 합니다.",
+        "content": "메타가 인스타그램과 페이스북에서 가짜 AI 콘텐츠의 범람을 막기 위해 엄격한 신규 규정을 꺼내 들었습니다. 포토릴리스틱 이미지나 오디오에 AI 생성 사실을 명확히 표시하지 않으면, 메타의 강력한 추천 알고리즘 피드에 아예 노출되지 않도록 막아버리기로 한 것인데요. AI 인플루언서와 딥페이크 홍수 속에서 플랫폼들이 자정 작용에 본격적으로 시동을 걸었습니다.",
+        "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Meta",
+          "Instagram",
+          "AI Content",
+          "Regulation"
+        ]
+      },
+      {
+        "title": "앤스로픽 연구팀의 반전: '인터넷 암호화 뚫렸다' 소동의 진실은? 🕵️‍♂️",
+        "summary": "RSA 암호화가 뚫린 줄 알았으나, 알고 보니 양자 후속 암호화의 방어막 틈새를 찾아낸 것!",
+        "content": "며칠 동안 AI 업계를 발칵 뒤집어놓았던 앤스로픽 내부 모델의 암호화 해킹 루머가 해프닝으로 일단락되었습니다. 2048비트 RSA가 뚫린 것은 아니지만, 차세대 무기라 믿었던 양자 후속 암호화 시스템의 미세한 허점을 AI 모델이 정확히 포착해 낸 것인데요. 완전한 보안의 시대는 아직 오지 않았음을 AI가 몸소 경고해  준 셈입니다.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Anthropic",
+          "Encryption",
+          "Security"
+        ]
+      },
+      {
+        "title": "퍼플렉시티를 노린 자율형 AI 해커의 토큰 탈취 시도 적발! 🤖⚔️",
+        "summary": "오픈소스 해킹 툴을 탑재한 자율형 AI 에이전트가 보안 시스템을 공격했습니다.",
+        "content": "AI 검색의 강자 퍼플렉시티가 최신 오픈소스 해킹 도구인 Cairn 기반의 자율형 AI 해커로부터 토큰을 탈취당할 뻔한 공격을 방어해 냈습니다. AI가 스스로 취약점을 찾아내고 공격을 시도하는 시대가 도래하면서, AI 보안전쟁 역시 인간 대 인간을 넘어 AI 대 AI의 형태로 급격히 진화하고 있음을 보여주는 상징적인 사건입니다.",
+        "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "source": "TechCrunch AI",
+        "og_image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+        "tags": [
+          "Perplexity",
+          "Cybersecurity",
+          "AI Hacker"
+        ]
+      },
+      {
+        "title": "구글 검색의 대변신: 2027년, 검색창을 넘어선 '개인 지식 에이전트'로 진화한다 🗺️",
+        "summary": "단순 정보 검색을 넘어 사용자의 삶을 이해하고 대신 행동하는 비서형 검색으로 개편 예고.",
+        "content": "비즈니스 인사이더의 내부 로드맵 보도에 따르면, 구글은 검색 엔진을 사용자의 관심사를 꿰뚫고 대신 액션을 취해주는 '개인 지식 에이전트'로 탈바꿈시킬 계획입니다. 2027년과 그 이후를 겨냥해 학습, 조언, 행동 능력을 챗봇과 완벽히 결합하겠다는 야심 찬 청사진인데요. 우리의 구글링 습관 자체가 송두리째 바뀔지도 모르겠습니다.",
+        "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Google Search",
+          "AI Agent",
+          "Roadmap"
+        ]
+      },
+      {
+        "title": "구글 검색 기록은 지키고, AI 학습은 거부한다! 데이터 주권의 새로운 설정 🎛️",
+        "summary": "검색 기록 기능을 끄지 않아도 내 데이터를 AI 훈련용으로 쓰지 못하게 막을 수 있는 세밀한 설정 추가.",
+        "content": "구글이 사용자의 불만을 전향적으로 수용했습니다. 이제는 지도, 쇼핑, 검색 등의 '서비스 기록'을 유지하면서도 내 개인 활동 데이터가 AI 모델 학습에 사용되지 않도록 차단하는 독립된 옵션을 제공하기 시작했는데요. 데이터 프라이버시와 편리함 사이에서 갈등하던 유저들에게 아주 반가운 소식입니다.",
+        "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Google",
+          "Privacy",
+          "AI Training"
+        ]
+      },
+      {
+        "title": "AWS, 앤스로픽 Claude를 기업 데이터 센터 내부(On-Premises)로 직접 투입! 🏢",
+        "summary": "클라우드를 넘어 기업 자체 서버실까지 진출한 Claude, 엔터프라이즈 AI 시장의 판도가 흔들린다.",
+        "content": "AWS의 완전 관리형 AI 팩토리 인프라를 통해 앤스로픽의 클로드(Claude) 모델이 고객사의 데이터 센터 내부에서 직접 구동될 수 있게 되었습니다. 외부 클라우드 전송을 꺼리던 보안 철저한 금융 및 공공 기관들도 이제 내부 망에서 고성능 Claude를 마음껏 활용할 수 있는 길이 열렸습니다.",
+        "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "source": "TechCrunch AI",
+        "og_image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+        "tags": [
+          "AWS",
+          "Anthropic",
+          "Claude",
+          "On-Premises"
+        ]
+      },
+      {
+        "title": "현대차 모셔널, 라스베이거스에서 완전 무인 로보택시 서비스 본격 가동! 🚗💨",
+        "summary": "운전석에 사람이 없다! 우버를 통해 라스베이거스 시내를 질주하는 완전 자율주행 시대 개막.",
+        "content": "현대자동차그룹이 대주주로 있는 자율주행 전문 기업 모셔널이 우버(Uber) 플랫폼을 통해 라스베이거스에서 완전 무인(Driverless) 로보택시 서비스를 공식 론칭했습니다. 안전 벨트를 매고 뒷좌석에 편안하게 앉아 목적지로 향하는 미래 영화 같은 모빌리티 라이프가 현실 속으로 깊숙이 들어오고 있습니다.",
+        "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+        "source": "TechCrunch AI",
+        "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
+        "tags": [
+          "Motional",
+          "Hyundai",
+          "Robotaxi",
+          "Uber"
+        ]
+      },
+      {
+        "title": "오픈에이아이와 AWS의 끈끈한 파트너십 확장: 엔터프라이즈 사이버 방어 강화 🤝",
+        "summary": "re:Invent 행사에서 공개된 초대형 협력, 기업들의 AI 도입과 보안 두 마리 토끼를 잡는다.",
+        "content": "OpenAI와 AWS가 기업 고객들의 사이버 보안 방어를 강화하고 프로덕션 환경에서의 AI 도입을 가속하기 위해 파트너십을 대폭 확대한다고 밝혔습니다. 클라우드 인프라 강자 AWS와 생성형 AI의 선두주자 OpenAI의 만남이 기업 시장에 어떤 파급효과를 불러올지 주목됩니다.",
+        "link": "https://openai.com/index/openai-aws-reinvent-2026",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "OpenAI",
+          "AWS",
+          "Enterprise",
+          "Partnership"
+        ]
+      },
+      {
+        "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+        "summary": "arXiv:2612.00004v1 Announce Type: new Abstract: Accurate prediction of battery ageing is limited not only by parameter uncertainty, but also by physical mechanisms that are absent from the governing model and progressive…",
+        "content": "arXiv:2612.00004v1 Announce Type: new Abstract: Accurate prediction of battery ageing is limited not only by parameter uncertainty, but also by physical mechanisms that are absent from the governing model and progressively emerge during long-term operation. Existing physics-informed learning approaches generally operate within prescribed physical structures and therefore have limited capability to determine when and how those structures should evolve. Here we introduce an Awareness-enabled Associative Physics Network (A2PN), in which model mismatch generates node-wise Awareness across the electrochemical domain. The adaptive dynamics of Awareness provide the fundamental state through which the model senses structural insufficiency and initiates autonomous physical adaptation. On a slower cycle-level timescale, Awareness-induced physical evidence drives autonomous competition among candid…",
+        "link": "https://arxiv.org/abs/2612.00004",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+        "summary": "arXiv:2612.00012v1 Announce Type: new Abstract: Road-level trajectory recovery reconstructs traversed road segments from sparse GPS observations, supporting location-based Web services. Cross-city recovery remains challe…",
+        "content": "arXiv:2612.00012v1 Announce Type: new Abstract: Road-level trajectory recovery reconstructs traversed road segments from sparse GPS observations, supporting location-based Web services. Cross-city recovery remains challenging when the target road network has no reusable road IDs and its attributes and spatial layout differ from those of the source city. Existing approaches face two limitations: road-level transfer models rely on city-specific road IDs and output layers that cannot be directly reused on a new network, whereas transferable coordinate-based models require a separate map-matching stage to obtain road-level trajectories, introducing additional matching errors. We propose Roamer, a road-set-adaptive framework for direct cross-city road-level trajectory recovery. Roamer employs an ID-free road-scoring mechanism that encodes roads from their attributes, geometry, and turn-annota…",
+        "link": "https://arxiv.org/abs/2612.00012",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+        "summary": "arXiv:2612.00018v1 Announce Type: new Abstract: Agent Skills expose a name and a short description for every skill before any procedure is loaded, and an agent selects a skill from this metadata alone. In this study, we …",
+        "content": "arXiv:2612.00018v1 Announce Type: new Abstract: Agent Skills expose a name and a short description for every skill before any procedure is loaded, and an agent selects a skill from this metadata alone. In this study, we examine where skill selection fails. Across three vision language models and two skill libraries grounded in embodied tasks, selectors choose the correct skill for only 43% of the tasks on average. A wrong selection may arise because the selector misunderstands the task or because it misreads the skill library, and the two failures call for different remedies. To investigate them, we first probe the hidden states before the skill name is written and find the correct skill linearly decodable for 64% to 86% of tasks. Task-relevant information thus remains available even when the selector produces a wrong name. We then test contrastive activation steering, which improves sel…",
+        "link": "https://arxiv.org/abs/2612.00018",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      }
+    ],
+    "watch_this": [
+      {
+        "title": "Vector DB Comparison 2026: Which One Won't Betray You in Production",
+        "channel": "The Stack Mind",
+        "link": "https://www.youtube.com/watch?v=T7_SnSxMqNY",
+        "thumbnail": "https://i.ytimg.com/vi/T7_SnSxMqNY/mqdefault.jpg",
+        "description": "2026년 프로덕션 환경에서 뒤통수치지 않을 최고의 벡터 데이터베이스는 과연 무엇일까요? 성능과 안정성 전격 비교!"
+      },
+      {
+        "title": "What is a Vector Database? Powering Semantic Search & AI Applications",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=gl1r1XV0SLw",
+        "thumbnail": "https://i.ytimg.com/vi/gl1r1XV0SLw/mqdefault.jpg",
+        "description": "시맨틱 검색과 AI 애플리케이션의 핵심 뼈대인 벡터 데이터베이스의 개념을 IBM과 함께 알기 쉽게 파헤쳐 봅니다."
+      },
+      {
+        "title": "Vector Databases Explained: The Complete Guide for 2026",
+        "channel": "Aishwarya Srinivasan",
+        "link": "https://www.youtube.com/watch?v=4pUYfY-b5CQ",
+        "thumbnail": "https://i.ytimg.com/vi/4pUYfY-b5CQ/mqdefault.jpg",
+        "description": "2026년 최신 트렌드를 반영한 벡터 데이터베이스 완벽 가이드! RAG와 LLM 시대에 왜 필수적인지 정리해 드립니다."
+      },
+      {
+        "title": "Are Vector Databases Still Needed? RAG, AI Agents & Search",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=rXFV1ivDe6c",
+        "thumbnail": "https://i.ytimg.com/vi/rXFV1ivDe6c/mqdefault.jpg",
+        "description": "RAG와 강력한 AI 에이전트가 판치는 세상, 벡터 데이터베이스는 여전히 대체 불가능한 존재일까요?"
+      },
+      {
+        "title": "Chroma vs Qdrant vs Milvus: Which Vector Database Should You Use for Your Local AI in 2026",
+        "channel": "Riflo animations",
+        "link": "https://www.youtube.com/watch?v=05wmuH_NXZI",
+        "thumbnail": "https://i.ytimg.com/vi/05wmuH_NXZI/mqdefault.jpg",
+        "description": "로컬 AI 개발을 준비 중이신가요? Chroma, Qdrant, Milvus 세 가지 벡터 DB의 장단점을 깔끔하게 비교합니다."
+      },
+      {
+        "title": "🔥 Vector Databases 2026: Ultimate Comparison Guide (Benchmarks, Pricing, Speed) 🚀",
+        "channel": "Learn AI Bytes",
+        "link": "https://www.youtube.com/watch?v=3MK3XktBw9s",
+        "thumbnail": "https://i.ytimg.com/vi/3MK3XktBw9s/mqdefault.jpg",
+        "description": "벤치마크, 가격, 처리 속도까지 한눈에 살펴보는 2026년 궁극의 벡터 데이터베이스 비교 가이드!"
+      },
+      {
+        "title": "Vector Database Comparison 2026: Qdrant vs Pinecone vs Chroma — Deep Dive | effloow.com",
+        "channel": "Effloow",
+        "link": "https://www.youtube.com/watch?v=H1ZcniNh4B0",
+        "thumbnail": "https://i.ytimg.com/vi/H1ZcniNh4B0/mqdefault.jpg",
+        "description": "Qdrant, Pinecone, Chroma의 깊이 있는 심층 분석 파헤치기. 내 프로젝트에 딱 맞는 DB를 골라보세요."
+      },
+      {
+        "title": "Why RAG Solutions Fail with Complex Documents & Vector Databases",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=xc63tFIIfeA",
+        "thumbnail": "https://i.ytimg.com/vi/xc63tFIIfeA/mqdefault.jpg",
+        "description": "복잡한 문서와 벡터 DB를 다룰 때 RAG 솔루션이 왜 실패하는지, 그 근본적인 이유와 해결책을 알아봅니다."
+      }
+    ]
+  }
+}
