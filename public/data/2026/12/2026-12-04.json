@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "keywords": [
+    "AI트렌드",
+    "양자암호",
+    "오픈소스LLM",
+    "AI에이전트",
+    "개발자도구"
+  ],
+  "sections": {
+    "hype_check": [],
+    "tech_deep_dive": [
+      {
+        "title": "OpenAI와 Intuit의 만남, 복잡한 워크플로우를 지키는 NightFalcon 🦅",
+        "summary": "인투이트의 비즈니스 맥락과 오픈소스 사이버 능력을 결합한 NightFalcon이 보안 조사를 자동화합니다.",
+        "content": "Intuit은 자사의 풍부한 비즈니스 데이터와 OpenAI의 강력한 사이버 보안 역량을 결합하여 'NightFalcon'을 구축했습니다. 이를 통해 복잡한 워크플로우 속에서 보안 조사를 자동화하고 적절한 수정 가이드를 제공하여 기업 보안을 한층 더 강화합니다. 개발자와 보안 담당자 모두에게 든든한 지원군이 될 것입니다.",
+        "link": "https://openai.com/business/customer-stories/intuit",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "OpenAI",
+          "보안",
+          "자동화"
+        ]
+      },
+      {
+        "title": "빅테크 총출동! 포스트 양자 암호화 시대로의 전환 선언 🛡️",
+        "summary": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI 등이 NIST 표준의 조속한 채택을 촉구했습니다.",
+        "content": "미래의 양자 컴퓨터 위협에 대비하기 위해 글로벌 빅테크 기업들이 손을 잡았습니다. 아마존, 앤스로픽, 애플, 구글, 마이크로소프트, 오픈아이 등 주요 기업들이 미국 정부의 NIST(미국표준기술연구소) 포스트 양자 암호화 표준 전환 요구를 지지하는 공동 성명을 발표했습니다.",
+        "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "보안",
+          "양자암호",
+          "빅테크"
+        ]
+      },
+      {
+        "title": "2006년형 PS3에서 돌아가는 배어메탈 C LLM 엔진?! 🎮",
+        "summary": "무려 150.7 tok/s 속도로 낡은 콘솔 기기에서 LLM을 구동하는 괴물 같은 프로젝트가 등장했습니다.",
+        "content": "오래된 하드웨어의 한계를 부수고 싶으신가요? 2006년 출시된 플레이스테이션 3(PS3)의 Cell 프로세서 위에서 운영체제 없이 배어메탈C로 작동하는 LLM 엔진이 등장했습니다. llama.cpp 대비 137배 빠른 150.7 토큰/초의 속도를 보여주며 개발자들을 경악하게 만들고 있습니다.",
+        "link": "https://github.com/veniallc/cell-llm",
+        "source": "Hacker News (LLM)",
+        "og_image": "https://opengraph.githubassets.com/2301ff61ddca51af00122f30c3e5cf562f4e79de6387bf346236e95b7164eeea/veniallc/cell-llm",
+        "tags": [
+          "하드웨어",
+          "PS3",
+          "LLM엔진"
+        ]
+      },
+      {
+        "title": "Git처럼 AI 지식과 행동을 추적하는 NeuroGit-GFN 🛠️",
+        "summary": "LLM의 지식과 행동 양식을 버전 관리 시스템처럼 깃(Git)으로 추적하고 편집할 수 있습니다.",
+        "content": "AI 모델의 내부 지식이나 행동 패턴을 수정하는 것은 늘 까다로운 작업이었습니다. NeuroGit-GFN은 마치 깃(Git)을 사용하듯 LLM의 지식 변화를 추적하고 편집할 수 있는 도구를 제공합니다. AI의 '마음'을 커밋하고 롤백하는 시대가 오고 있습니다!",
+        "link": "https://pallakatos.github.io/neurogit-gfn/",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "Git",
+          "모델편집",
+          "오픈소스"
+        ]
+      },
+      {
+        "title": "Hugging Face의 새로운 도전, 3D 이해력을 갖춘 Molmo 3 🧊",
+        "summary": "오픈 비전-언어 모델에 3D 이해 및 그라운딩 능력을 추가한 Molmo 3가 공개되었습니다.",
+        "content": "허깅페이스 블로그를 통해 앨런 인스티튜트 등의 최신 개방형 비전-언어 모델 'Molmo 3'가 소개되었습니다. 단순히 2D 이미지를 보는 것을 넘어 3D 공간을 이해하고 그라운딩하는 능력을 갖추어, 멀티모달 AI의 활용 범위를 한 차원 높여주고 있습니다.",
+        "link": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+        "tags": [
+          "HuggingFace",
+          "3D",
+          "비전언어모델"
+        ]
+      },
+      {
+        "title": "온디바이스 VLM의 한계를 뚫다, VisionPsy2 📱",
+        "summary": "1B 미만의 파라미터로 모바일 기기에서도 원활히 작동하는 초경량 비전-언어 모델입니다.",
+        "content": "무거운 클라우드 없이 내 스마트폰 안에서 완벽한 시각-언어 소통을 하고 싶다면 주목하세요. VisionPsy2는 1B(10억) 파라미터 미만의 경량 체급을 유지하면서도 뛰어난 온디바이스 VLM 성능을 보여주며 모바일 AI 생태계에 활력을 불어넣고 있습니다.",
+        "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+        "tags": [
+          "온디바이스",
+          "VLM",
+          "경량모델"
+        ]
+      },
+      {
+        "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+        "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementar…",
+        "content": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claude batch, fabricated errors reduced correct keeps of working proofs from 40/42 to 2/41. False statements were rejected in 37/42 responses without reports and 35/41 under fabricated successes; this does not establish equivalence. On true statements with insufficient proofs, fabricated successes reduced correct revisions from 18/26 to 5/26 for Opus and Haiku, whereas Sonnet revised 11/13 with a large…",
+        "link": "https://arxiv.org/abs/2612.02471",
+        "source": "arXiv cs.AI",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "A possible path towards intelligence",
+        "summary": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredi…",
+        "content": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase transition between an extremely recurrent (large-world) and a completely random (small world) architecture. We present a toy model of such a critical network and a biologically motivated information processing algorithm on it. We show that, in the critical region, the network self-organises as a random tiling of computational units of a characteristic scale, consisting of loop-rich regions combined with integrating long connections to distant regions. In this critical region, the spectral dimension of the network is in the range 2-2.22, corre- sponding to the measured diffusion dimension of the…",
+        "link": "https://arxiv.org/abs/2612.02533",
+        "source": "arXiv cs.AI",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "Language models as blind estimators of real-world health data",
+        "summary": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate…",
+        "content": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether they know how uncertain they are. We wrote 150 quantitative questions about NHANES 2017-March 2020, MIMIC-IV v2.2 and the All of Us Research Program, each screened against the literature, and computed the true values from the data; for the credentialed datasets only aggregates left the approved environments. Nineteen current model configurations from Anthropic, OpenAI and Google, and eight earlier models released from April 2025 to July 2026, answered through their APIs without tools or data, three times per dataset, with a point estimate and a 90% interval. The primary outcome was an error ra…",
+        "link": "https://arxiv.org/abs/2612.02538",
+        "source": "arXiv cs.AI",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "How we measure alignment",
+        "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+        "content": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+        "link": "https://openai.com/index/how-we-measure-alignment",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Pillsbury is rethinking access to its collective legal knowledge",
+        "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+        "content": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+        "link": "https://openai.com/business/customer-stories/pillsbury",
+        "source": "OpenAI News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "The demand for frontier intelligence",
+        "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "content": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "source": "OpenAI News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+        "content": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+        "link": "https://openai.com/business/customer-stories/leave-a-nest",
+        "source": "OpenAI News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+        "content": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+        "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "source": "OpenAI News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+        "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+        "content": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+        "link": "https://openai.com/business/customer-stories/godaddy",
+        "source": "OpenAI News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "source": "Anthropic News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+        "source": "Anthropic News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/singapore-office-opening",
+        "source": "Anthropic News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      }
+    ],
+    "watch_this": [
+      {
+        "title": "How to Write Better AI Prompts as a Software Developer in 2026",
+        "channel": "JetBrains",
+        "link": "https://www.youtube.com/watch?v=--XpNP6NsqE",
+        "thumbnail": "https://i.ytimg.com/vi/--XpNP6NsqE/mqdefault.jpg",
+        "description": "2026년 현재, 소프트웨어 개발자로서 AI 프롬프트를 더욱 효과적으로 작성하고 생산성을 극대화하는 방법을 젯브레인(JetBrains) 채널에서 소개합니다."
+      }
+    ]
+  }
+}
