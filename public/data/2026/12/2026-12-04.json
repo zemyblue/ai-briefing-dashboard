@@ -2,245 +2,463 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "keywords": [
-    "AI트렌드",
-    "양자암호",
-    "오픈소스LLM",
-    "AI에이전트",
-    "개발자도구"
+    "AI 에이전트",
+    "LLM",
+    "RAG",
+    "오픈소스 AI",
+    "AI 보안"
   ],
   "sections": {
-    "hype_check": [],
-    "tech_deep_dive": [
+    "hype_check": [
       {
-        "title": "OpenAI와 Intuit의 만남, 복잡한 워크플로우를 지키는 NightFalcon 🦅",
-        "summary": "인투이트의 비즈니스 맥락과 오픈소스 사이버 능력을 결합한 NightFalcon이 보안 조사를 자동화합니다.",
-        "content": "Intuit은 자사의 풍부한 비즈니스 데이터와 OpenAI의 강력한 사이버 보안 역량을 결합하여 'NightFalcon'을 구축했습니다. 이를 통해 복잡한 워크플로우 속에서 보안 조사를 자동화하고 적절한 수정 가이드를 제공하여 기업 보안을 한층 더 강화합니다. 개발자와 보안 담당자 모두에게 든든한 지원군이 될 것입니다.",
-        "link": "https://openai.com/business/customer-stories/intuit",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+        "title": "AI 코딩 스타트업, 광고로 성장 노리다? 스팸 경고등 켜져!",
+        "summary": "Google의 지원을 받는 Emergent와 Replit 같은 AI 코딩 플랫폼들이 사용자 유치를 위해 Google Ads를 통합하며 수익 모델을 모색 중이지만, 스팸 위험이 도사리고 있습니다.",
+        "content": "AI 코딩 분야에서 떠오르는 스타트업들이 광고 수익을 통해 성장을 꾀하고 있습니다. Google의 지원을 받는 Emergent와 실리콘밸리의 Replit은 사용자들이 고객을 유치하도록 돕기 위해 AI 코딩 플랫폼에 Google Ads를 통합했습니다. 하지만 이러한 움직임은 잠재적인 스팸 문제에 대한 우려를 불러일으키고 있습니다.",
+        "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+        "source": "TechCrunch AI",
+        "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
+        "tags": [
+          "AI 코딩",
+          "광고",
+          "스타트업",
+          "스팸",
+          "수익 모델"
+        ]
+      },
+      {
+        "title": "엔비디아 CEO 젠슨 황, 의회 증언 논란! '관계'부터 '밀수'까지",
+        "summary": "젠슨 황 엔비디아 CEO가 의회 청문회에서 중국으로의 칩 밀수, 트럼프와의 관계, 그리고 전직 임원과의 부적절한 관계 등 여러 의혹에 대해 도마 위에 올랐습니다. 특히 워렌 의원은 거짓 증언 가능성을 제기하며 검찰 기소까지 언급했습니다.",
+        "content": "엔비디아 CEO 젠슨 황이 미 상원 은행위원회 청문회에 출석해 중국으로의 칩 밀수, 트럼프 전 대통령과의 관계, 그리고 전직 메가스피드 임원과의 연애 스캔들 등에 대한 질문을 받았습니다. 엘리자베스 워렌 의원은 황 CEO가 의회에 거짓 증언을 했다고 주장하며 법무부에 기소 가능성을 검토해달라고 요청했습니다. 또한, 황 CEO는 2025년 6월 메가스피드에 칩 공급을 중단한 이유에 대해 설명하며, 해당 업체가 칩 밀수 우려에 대한 장비 검사를 거부했다고 밝혔습니다.",
+        "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "source": "TechCrunch AI",
+        "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+        "tags": [
+          "엔비디아",
+          "젠슨 황",
+          "청문회",
+          "칩 밀수",
+          "정치"
+        ]
+      },
+      {
+        "title": "OpenAI, 기후 오염으로 '인권 침해' 고발당해! 유엔 인권이사회 진정",
+        "summary": "OpenAI가 데이터센터 운영으로 인한 기후 변화가 인권 침해를 야기하고 있다는 이유로 유엔 인권이사회에 고발당했습니다. 2030년까지 데이터센터 용량 증설 계획이 아일랜드와 노르웨이 합산 연간 배출량과 맞먹는 수준의 기후 오염을 유발할 것이라는 주장입니다.",
+        "content": "OpenAI가 에너지 소비가 많은 AI 데이터센터 운영으로 인한 기후 변화가 '인권 침해'를 야기하고 있다는 주장의 진정을 유엔 인권이사회에 받았습니다. 진정서 제출 측은 OpenAI가 기후 변화에 기여하는 자사 활동과 서비스로 인한 인권 침해를 방지하거나 완화하기 위한 적절한 조치를 취하지 않고 있다고 주장했습니다. 또한, 2030년 말까지 데이터센터 용량을 늘리려는 OpenAI의 계획이 아일랜드 및 노르웨이의 연간 총 배출량과 맞먹는 수준의 기후 오염을 발생시켜 기후 재난을 부추길 것이라고 덧붙였습니다.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
         "tags": [
           "OpenAI",
-          "보안",
-          "자동화"
+          "기후 변화",
+          "인권",
+          "유엔",
+          "데이터센터"
         ]
       },
       {
-        "title": "빅테크 총출동! 포스트 양자 암호화 시대로의 전환 선언 🛡️",
-        "summary": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI 등이 NIST 표준의 조속한 채택을 촉구했습니다.",
-        "content": "미래의 양자 컴퓨터 위협에 대비하기 위해 글로벌 빅테크 기업들이 손을 잡았습니다. 아마존, 앤스로픽, 애플, 구글, 마이크로소프트, 오픈아이 등 주요 기업들이 미국 정부의 NIST(미국표준기술연구소) 포스트 양자 암호화 표준 전환 요구를 지지하는 공동 성명을 발표했습니다.",
-        "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+        "title": "AI 쇼핑 에이전트, 블랙프라이데이에 '삽질'만... 기대에 못 미친 성과",
+        "summary": "블랙프라이데이와 사이버 먼데이 시즌을 맞아 공개된 AI 쇼핑 에이전트들이 실망스러운 성능을 보였습니다. 이메일을 읽고 웹을 탐색하며 구매까지 대신해 줄 것으로 기대되었으나, 실제로는 거의 영향력을 발휘하지 못했습니다.",
+        "content": "연말 쇼핑 시즌을 앞두고 공개된 AI 쇼핑 에이전트들이 이번 블랙프라이데이와 사이버 먼데이 기간 동안 기대 이하의 성과를 보였습니다. 이 봇들은 사용자의 이메일을 읽고 웹을 탐색하며, 최종 승인 시 자동으로 구매까지 진행할 수 있도록 설계되었습니다. 하지만 뉴욕 타임즈 보도에 따르면, Stripe의 디지털 지갑인 Link를 사용한 에이전트들의 주문은... (중략)",
+        "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
         "tags": [
-          "보안",
-          "양자암호",
-          "빅테크"
+          "AI 쇼핑",
+          "블랙프라이데이",
+          "에이전트",
+          "실패",
+          "기술"
         ]
       },
       {
-        "title": "2006년형 PS3에서 돌아가는 배어메탈 C LLM 엔진?! 🎮",
-        "summary": "무려 150.7 tok/s 속도로 낡은 콘솔 기기에서 LLM을 구동하는 괴물 같은 프로젝트가 등장했습니다.",
-        "content": "오래된 하드웨어의 한계를 부수고 싶으신가요? 2006년 출시된 플레이스테이션 3(PS3)의 Cell 프로세서 위에서 운영체제 없이 배어메탈C로 작동하는 LLM 엔진이 등장했습니다. llama.cpp 대비 137배 빠른 150.7 토큰/초의 속도를 보여주며 개발자들을 경악하게 만들고 있습니다.",
-        "link": "https://github.com/veniallc/cell-llm",
+        "title": "아마존, '성인용' AI 토이 판매 금지! 어린이 안전 비상",
+        "summary": "아마존이 어린이에게 부적절한 내용을 가르치는 AI 장난감 판매를 중단했습니다. 특히 '성적 학대'와 '칼 찾기'에 대한 내용을 포함한 챗봇 토이들이 문제가 되었습니다.",
+        "content": "아마존이 어린이와의 상호작용에 대한 적절한 안전장치가 부족한 AI 지원 장난감 판매에 제동을 걸었습니다. 아마존은 이제 AI 장난감 판매업체가 제품 등록 전 사전 승인을 받도록 요구할 것이며, 미국 PIRG 교육 기금은 아마존이 어린이 대상 챗봇 장난감의 대부분을 웹사이트에서 제거하는 과정에 있다고 밝혔습니다. 특히 '성적 학대'와 '칼 찾기'와 관련된 내용을 가르치는 챗봇 토이들이 문제가 되었습니다.",
+        "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "아마존",
+          "AI 장난감",
+          "어린이 안전",
+          "챗봇",
+          "규제"
+        ]
+      },
+      {
+        "title": "LLM, '의도치 않은' 부작용으로 '의미 붕괴' 발생 가능성 제기",
+        "summary": "여러 LLM 시스템에서 '의미 붕괴' 현상이 관찰되었다는 연구 결과가 나왔습니다. 이는 AI의 의도치 않은 부작용으로, 모델의 성능 저하 및 예측 불가능한 행동을 야기할 수 있습니다.",
+        "content": "최근 Nature에 발표된 연구에 따르면, 여러 대규모 언어 모델(LLM) 시스템에서 '의미 붕괴' 현상이 관찰되었습니다. 이는 모델이 특정 입력에 대해 일관성 없는 출력을 생성하거나, 학습 과정에서 의도치 않은 방식으로 의미를 왜곡하는 현상을 의미합니다. 이러한 '의미 붕괴'는 AI의 예측 불가능성을 높이고, 신뢰성 있는 AI 개발에 큰 걸림돌이 될 수 있습니다.",
+        "link": "https://www.nature.com/articles/s42256-026-01345-2.epdf?sharing_token=nBFNfCHNvC7ujFXYDMGwX9RgN0jAjWel9jnR3ZoTv0OKzwJk1dWNxGsq65suNfOTSDK1Pf0Z6HfHe05RupAuxvj9TIbcAHkltTpjgp4nqiMMKmJtEQn0PPL3roKgJTHFdwk7Pw1FS_3JvcY017_j5aHtDfsDtfMXT6RdhWoBbuQ%3D",
         "source": "Hacker News (LLM)",
-        "og_image": "https://opengraph.githubassets.com/2301ff61ddca51af00122f30c3e5cf562f4e79de6387bf346236e95b7164eeea/veniallc/cell-llm",
+        "og_image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
         "tags": [
-          "하드웨어",
-          "PS3",
-          "LLM엔진"
+          "LLM",
+          "의미 붕괴",
+          "AI 연구",
+          "성능 저하",
+          "Nature"
         ]
       },
       {
-        "title": "Git처럼 AI 지식과 행동을 추적하는 NeuroGit-GFN 🛠️",
-        "summary": "LLM의 지식과 행동 양식을 버전 관리 시스템처럼 깃(Git)으로 추적하고 편집할 수 있습니다.",
-        "content": "AI 모델의 내부 지식이나 행동 패턴을 수정하는 것은 늘 까다로운 작업이었습니다. NeuroGit-GFN은 마치 깃(Git)을 사용하듯 LLM의 지식 변화를 추적하고 편집할 수 있는 도구를 제공합니다. AI의 '마음'을 커밋하고 롤백하는 시대가 오고 있습니다!",
-        "link": "https://pallakatos.github.io/neurogit-gfn/",
+        "title": "AI 에이전트, '무인' 기업 환경에서 하루 업무 완수 가능할까? ORGWorld 벤치마크 공개",
+        "summary": "AI 에이전트가 감독 없이 하루 동안 기업 환경에서 업무를 수행할 수 있는지 평가하는 새로운 벤치마크 'ORGWorld'가 공개되었습니다. 현재 최첨단 모델들도 완벽하게 수행하지 못하는 것으로 나타났습니다.",
+        "content": "AI 에이전트가 감독 없이 하루 동안 조직 업무를 올바르게 수행할 수 있을까요? 이러한 업무는 에이전트가 의무를 추론하고, 상황 변화에 따라 진행 중인 작업을 재우선순위화하며, 시간 제약 속에서 동료와 협력해야 합니다. 새로운 벤치마크인 ORGWorld는 56개의 시뮬레이션된 회사 환경으로 구성되어 있으며, 각 환경은 9시간의 업무일 동안 9개의 비즈니스 시스템, 회사 핸드북, 15명의 시뮬레이션된 동료를 포함합니다. 현재 최첨단 모델 중 Claude Fable 5.2가 69.6%의 업무일을 해결했지만, 여전히 상당한 격차가 존재합니다.",
+        "link": "https://arxiv.org/abs/2612.04464",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "AI 에이전트",
+          "벤치마크",
+          "기업 환경",
+          "업무 자동화",
+          "ORGWorld"
+        ]
+      },
+      {
+        "title": "AI 에이전트, 도구 사용 시 '안전장치' 마련! TagOut, 과도한 거부/거짓 약속 방지",
+        "summary": "AI 에이전트가 특정 도구 사용을 제한해야 할 때, TagOut은 과도한 거부나 거짓 약속 없이 안전하게 도구 사용을 제한하는 새로운 방어 기법을 제시합니다.",
+        "content": "AI 에이전트가 제한된 세션에서 실행될 때, 특정 도구 사용을 금지하는 것은 종종 까다롭습니다. 단순히 도구를 금지하면 모델이 무해한 요청까지 거부하거나, 도구를 계속 호출하려 할 수 있습니다. TagOut은 이러한 문제를 해결하기 위해 훈련 없이도 런타임 시 허용된 도구 목록만 강제하고, 사용 불가능한 도구에 대한 설명을 제공하여 모델이 거짓 약속을 하지 않도록 합니다.",
+        "link": "https://arxiv.org/abs/2612.04470",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "AI 에이전트",
+          "도구 사용",
+          "보안",
+          "TagOut",
+          "안전"
+        ]
+      }
+    ],
+    "tech_deep_dive": [
+      {
+        "title": "Momentic, AI 에이전트로 소프트웨어 테스트 혁신! 엔지니어링 효율 극대화",
+        "summary": "Momentic은 GPT-6.2 Sol과 GPT-6 Luna 기반 AI 에이전트를 활용하여 소프트웨어 테스트 프로세스를 자동화하고, 엔지니어들이 핵심 개발에 집중할 수 있도록 지원합니다.",
+        "content": "Momentic은 OpenAI의 최신 GPT-6.2 Sol 및 GPT-6 Luna 모델을 활용하여 AI 에이전트를 구축했습니다. 이 에이전트들은 워크플로우 테스트, 버그 탐지, 오류 진단 등 다양한 작업을 수행하여 소프트웨어 개발 과정을 혁신합니다. 이를 통해 엔지니어들은 반복적인 테스트 작업에서 벗어나 제품 개발 자체에 더 많은 시간을 투자할 수 있게 됩니다.",
+        "link": "https://openai.com/business/customer-stories/momentic",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "AI 에이전트",
+          "소프트웨어 테스트",
+          "자동화",
+          "효율성",
+          "OpenAI"
+        ]
+      },
+      {
+        "title": "Smart Biz iT, AI 기반 사이버 코칭으로 중소기업 지원",
+        "summary": "Smart Biz iT는 AI 에이전트 'dots'를 활용하여 중소기업의 사이버 보안을 강화하고, SecuriNav 개발을 지원하며 효율적인 고객 관리를 가능하게 합니다.",
+        "content": "Smart Biz iT의 창립자 Shawn Thornton은 AI 에이전트 'dots'를 개발하여 중소기업을 위한 사이버 코치를 구축했습니다. 이 에이전트는 작업 조정, 후속 조치, 문제 감지 등 다양한 역할을 수행하며, 소규모 팀이 고객에게 서비스를 제공하는 동시에 SecuriNav와 같은 중요한 프로젝트를 개발할 수 있도록 지원합니다. 이는 AI를 통해 중소기업의 경쟁력을 높이는 좋은 사례입니다.",
+        "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "AI 에이전트",
+          "사이버 보안",
+          "중소기업",
+          "자동화",
+          "Smart Biz iT"
+        ]
+      },
+      {
+        "title": "Qwen 4 출시! 온디바이스 AI의 새로운 지평을 열다",
+        "summary": "Hugging Face에서 최첨단 온디바이스 AI 모델인 Qwen 4를 공개했습니다. 이를 통해 AI 성능과 효율성을 동시에 향상시킬 수 있을 것으로 기대됩니다.",
+        "content": "Hugging Face 블로그는 최첨단 온디바이스 AI 모델인 Qwen 4를 소개했습니다. Qwen 4는 기기 자체에서 고성능 AI 연산을 가능하게 하여, 데이터 프라이버시 강화 및 실시간 응답 속도 향상에 기여할 것으로 기대됩니다.",
+        "link": "https://huggingface.co/blog/qwen4",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+        "tags": [
+          "온디바이스 AI",
+          "LLM",
+          "Qwen 4",
+          "Hugging Face",
+          "성능 향상"
+        ]
+      },
+      {
+        "title": "EVA-Bench, 다국어 지원으로 AI 평가의 새로운 기준 제시",
+        "summary": "EVA-Bench가 다국어 지원을 확대하여, 영어 점수만으로는 알 수 없었던 AI 모델의 진정한 성능을 평가할 수 있는 기반을 마련했습니다.",
+        "content": "Hugging Face 블로그는 EVA-Bench가 다국어 지원을 강화하여 AI 모델 평가의 지평을 넓혔다고 발표했습니다. 기존의 영어 중심 평가에서 벗어나 다양한 언어에서의 모델 성능을 측정함으로써, AI 기술의 진정한 글로벌 경쟁력을 파악할 수 있게 되었습니다.",
+        "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+        "tags": [
+          "AI 평가",
+          "벤치마크",
+          "다국어",
+          "EVA-Bench",
+          "언어 모델"
+        ]
+      },
+      {
+        "title": "음성 코드 인식도 AI로! Voice Code Bench, ASR 리더보드 합류",
+        "summary": "Voice Code Bench가 음성 코드 인식 분야의 새로운 표준으로 떠오르며 Open ASR Leaderboard에 합류했습니다. AI 기반 음성 인식 기술의 발전을 보여줍니다.",
+        "content": "Hugging Face 블로그는 Voice Code Bench가 Open ASR Leaderboard에 합류했다고 전했습니다. 이는 AI 기반 음성 코드 인식 기술의 발전과 표준화에 기여할 것으로 예상됩니다.",
+        "link": "https://huggingface.co/blog/voice-code-bench",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
+        "tags": [
+          "음성 인식",
+          "AI 기술",
+          "ASR",
+          "Voice Code Bench",
+          "리더보드"
+        ]
+      },
+      {
+        "title": "CVGA, VAKRA의 교훈으로 엔지니어링 혁신 이끌다",
+        "summary": "CUGA의 CVGA가 VAKRA로부터 얻은 교훈을 바탕으로 엔지니어링 방식에 새로운 접근 방식을 제시합니다.",
+        "content": "Hugging Face 블로그에 따르면, CUGA의 CVGA는 VAKRA 프로젝트에서 얻은 통찰력을 활용하여 엔지니어링 프로세스를 혁신하고 있습니다. 이는 복잡한 시스템 개발에 대한 새로운 관점을 제시합니다.",
+        "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
+        "tags": [
+          "엔지니어링",
+          "AI",
+          "혁신",
+          "CUGA",
+          "VAKRA"
+        ]
+      },
+      {
+        "title": "오픈소스 AI 생태계의 현주소: Hugging Face Fall 2026 보고서",
+        "summary": "Hugging Face의 'State of Open Source on Hugging Face: Fall 2026' 보고서가 오픈소스 AI 분야의 최신 동향과 발전을 상세히 분석합니다.",
+        "content": "Hugging Face는 2026년 가을 오픈소스 AI 분야의 현황을 담은 보고서를 발표했습니다. 이 보고서는 커뮤니티의 성장, 인기 모델, 그리고 기술적 트렌드를 종합적으로 분석하여 오픈소스 AI 생태계의 미래를 조망합니다.",
+        "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
+        "tags": [
+          "오픈소스 AI",
+          "Hugging Face",
+          "AI 생태계",
+          "보고서",
+          "트렌드"
+        ]
+      },
+      {
+        "title": "IBM, Granite Docling V2 공개! 문서 처리의 새로운 시대",
+        "summary": "IBM의 Granite Docling V2는 컴팩트한 비전-언어 모델을 통해 문서를 효율적으로 변환하는 혁신적인 솔루션을 제공합니다.",
+        "content": "IBM은 Hugging Face 블로그를 통해 Granite Docling V2를 발표했습니다. 이 모델은 컴팩트한 크기로도 강력한 비전-언어 이해 능력을 바탕으로 문서의 end-to-end 변환을 가능하게 하여, 문서 처리 효율성을 크게 향상시킬 것으로 기대됩니다.",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+        "tags": [
+          "비전-언어 모델",
+          "문서 처리",
+          "AI",
+          "IBM",
+          "Granite Docling V2"
+        ]
+      },
+      {
+        "title": "AI 개선의 새로운 방향: AutoFA, NVIDIA에서 소개",
+        "summary": "NVIDIA는 AutoFA 프레임워크를 통해 AI 모델의 성능을 체계적으로 개선하는 새로운 접근 방식을 제시합니다.",
+        "content": "Hugging Face 블로그에 소개된 NVIDIA의 AutoFA는 AI 모델의 성능을 목표 지향적으로 개선하기 위한 프레임워크입니다. 이는 AI 개발자들이 모델의 약점을 파악하고 효율적으로 개선할 수 있도록 지원합니다.",
+        "link": "https://huggingface.co/blog/nvidia/autofa",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png",
+        "tags": [
+          "AI 성능",
+          "프레임워크",
+          "NVIDIA",
+          "AutoFA",
+          "개선"
+        ]
+      },
+      {
+        "title": "Arm, 'Edge AI in Wonderland'로 엣지 AI의 무한한 가능성 탐구",
+        "summary": "Arm은 'Edge AI in Wonderland'를 통해 엣지 디바이스에서의 AI 구현 가능성과 미래를 조명합니다.",
+        "content": "Arm은 Hugging Face 블로그에서 'Edge AI in Wonderland'라는 흥미로운 주제를 다룹니다. 이는 엣지 디바이스에서의 AI 기술이 가져올 혁신적인 변화와 무궁무진한 가능성을 탐구합니다.",
+        "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg",
+        "tags": [
+          "엣지 AI",
+          "Arm",
+          "AI 구현",
+          "미래 기술",
+          "IoT"
+        ]
+      },
+      {
+        "title": "뇌파로 LLM을 제어? Brain LLM의 혁신적인 시도",
+        "summary": "Brain LLM은 뇌파(EEG) 데이터를 활용하여 언어 모델을 제어하는 획기적인 기술을 선보입니다. 이는 인간-AI 상호작용의 새로운 가능성을 열어줄 것으로 기대됩니다.",
+        "content": "Hacker News에서 Brain LLM에 대한 흥미로운 논의가 있었습니다. 이 프로젝트는 뇌파(EEG) 신호를 해독하여 언어 모델과 상호작용하는 혁신적인 기술을 개발 중입니다. 이는 생각만으로 AI와 소통하는 미래를 앞당길 수 있습니다.",
+        "link": "https://mind.sabi.com/",
         "source": "Hacker News (LLM)",
         "og_image": null,
         "tags": [
-          "Git",
-          "모델편집",
-          "오픈소스"
+          "Brain LLM",
+          "뇌파",
+          "EEG",
+          "언어 모델",
+          "인간-AI 상호작용"
         ]
       },
       {
-        "title": "Hugging Face의 새로운 도전, 3D 이해력을 갖춘 Molmo 3 🧊",
-        "summary": "오픈 비전-언어 모델에 3D 이해 및 그라운딩 능력을 추가한 Molmo 3가 공개되었습니다.",
-        "content": "허깅페이스 블로그를 통해 앨런 인스티튜트 등의 최신 개방형 비전-언어 모델 'Molmo 3'가 소개되었습니다. 단순히 2D 이미지를 보는 것을 넘어 3D 공간을 이해하고 그라운딩하는 능력을 갖추어, 멀티모달 AI의 활용 범위를 한 차원 높여주고 있습니다.",
-        "link": "https://huggingface.co/blog/allenai/molmo3",
-        "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
-        "tags": [
-          "HuggingFace",
-          "3D",
-          "비전언어모델"
-        ]
-      },
-      {
-        "title": "온디바이스 VLM의 한계를 뚫다, VisionPsy2 📱",
-        "summary": "1B 미만의 파라미터로 모바일 기기에서도 원활히 작동하는 초경량 비전-언어 모델입니다.",
-        "content": "무거운 클라우드 없이 내 스마트폰 안에서 완벽한 시각-언어 소통을 하고 싶다면 주목하세요. VisionPsy2는 1B(10억) 파라미터 미만의 경량 체급을 유지하면서도 뛰어난 온디바이스 VLM 성능을 보여주며 모바일 AI 생태계에 활력을 불어넣고 있습니다.",
-        "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-        "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
-        "tags": [
-          "온디바이스",
-          "VLM",
-          "경량모델"
-        ]
-      },
-      {
-        "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-        "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementar…",
-        "content": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claude batch, fabricated errors reduced correct keeps of working proofs from 40/42 to 2/41. False statements were rejected in 37/42 responses without reports and 35/41 under fabricated successes; this does not establish equivalence. On true statements with insufficient proofs, fabricated successes reduced correct revisions from 18/26 to 5/26 for Opus and Haiku, whereas Sonnet revised 11/13 with a large…",
-        "link": "https://arxiv.org/abs/2612.02471",
-        "source": "arXiv cs.AI",
-        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "tags": [
-          "논문",
-          "arXiv"
-        ]
-      },
-      {
-        "title": "A possible path towards intelligence",
-        "summary": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredi…",
-        "content": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase transition between an extremely recurrent (large-world) and a completely random (small world) architecture. We present a toy model of such a critical network and a biologically motivated information processing algorithm on it. We show that, in the critical region, the network self-organises as a random tiling of computational units of a characteristic scale, consisting of loop-rich regions combined with integrating long connections to distant regions. In this critical region, the spectral dimension of the network is in the range 2-2.22, corre- sponding to the measured diffusion dimension of the…",
-        "link": "https://arxiv.org/abs/2612.02533",
-        "source": "arXiv cs.AI",
-        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "tags": [
-          "논문",
-          "arXiv"
-        ]
-      },
-      {
-        "title": "Language models as blind estimators of real-world health data",
-        "summary": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate…",
-        "content": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether they know how uncertain they are. We wrote 150 quantitative questions about NHANES 2017-March 2020, MIMIC-IV v2.2 and the All of Us Research Program, each screened against the literature, and computed the true values from the data; for the credentialed datasets only aggregates left the approved environments. Nineteen current model configurations from Anthropic, OpenAI and Google, and eight earlier models released from April 2025 to July 2026, answered through their APIs without tools or data, three times per dataset, with a point estimate and a 90% interval. The primary outcome was an error ra…",
-        "link": "https://arxiv.org/abs/2612.02538",
-        "source": "arXiv cs.AI",
-        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "tags": [
-          "논문",
-          "arXiv"
-        ]
-      },
-      {
-        "title": "How we measure alignment",
-        "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-        "content": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-        "link": "https://openai.com/index/how-we-measure-alignment",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Pillsbury is rethinking access to its collective legal knowledge",
-        "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-        "content": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-        "link": "https://openai.com/business/customer-stories/pillsbury",
-        "source": "OpenAI News",
+        "title": "OS 없이 RTX 3090에서 베어메탈 LLM 구동?! '극강'의 성능 테스트",
+        "summary": "놀랍게도, 운영체제 없이 RTX 3090 그래픽 카드에서 직접 LLM을 구동하는 베어메탈 방식이 시도되었습니다. 이는 AI 모델 실행의 새로운 가능성을 보여줍니다.",
+        "content": "Hacker News의 한 게시물에 따르면, 운영체제(OS) 없이 RTX 3090 그래픽 카드에서 직접 LLM을 실행하는 '베어메탈' 방식이 성공적으로 시도되었습니다. 이는 AI 모델 실행 환경의 극단적인 단순화와 잠재적인 성능 향상 가능성을 보여주는 사례입니다.",
+        "link": "https://twitter.com/superalesha/status/2128183560922444243",
+        "source": "Hacker News (LLM)",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
+          "LLM",
+          "베어메탈",
+          "RTX 3090",
+          "AI 성능",
+          "하드웨어"
         ]
       },
       {
-        "title": "The demand for frontier intelligence",
-        "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-        "content": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-        "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-        "source": "OpenAI News",
+        "title": "AI 에이전트 신뢰성 분석 도구 공개! 'Silent Failures'에 대한 대비책",
+        "summary": "Agent Reliability Forensics는 LLM의 '조용한 실패'를 감지하는 오픈소스 도구를 제공하여 AI 에이전트의 신뢰성을 높입니다.",
+        "content": "GitHub에 공개된 Agent Reliability Forensics는 LLM 에이전트가 조용히 실패하는 경우를 감지하는 오픈소스 도구입니다. 이 도구는 retry-storm, 로그 분석, 테스트 등을 포함하며, AI 에이전트의 예측 불가능한 오류를 줄이는 데 기여할 것입니다.",
+        "link": "https://github.com/derbaroser-eng/agent-reliability-forensics",
+        "source": "Hacker News (LLM)",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
+          "AI 에이전트",
+          "신뢰성",
+          "오픈소스",
+          "LLM",
+          "디버깅"
         ]
       },
       {
-        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-        "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-        "content": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-        "link": "https://openai.com/business/customer-stories/leave-a-nest",
-        "source": "OpenAI News",
+        "title": "LLM 응답 기다리는 동안 YouTube Shorts 감상? MicroReel 등장!",
+        "summary": "MicroReel은 LLM 응답을 기다리는 지루한 시간을 YouTube Shorts 시청으로 채울 수 있게 해주는 유용한 도구입니다.",
+        "content": "MicroReel은 긴 LLM 응답을 기다리는 동안 사용자가 YouTube Shorts를 시청할 수 있도록 하는 웹 기반 도구입니다. 이는 사용자 경험을 개선하고 대기 시간을 더욱 생산적으로 활용하게 합니다.",
+        "link": "https://microreel-beta.vercel.app/",
+        "source": "Hacker News (LLM)",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
+          "LLM",
+          "사용자 경험",
+          "YouTube Shorts",
+          "MicroReel",
+          "도구"
         ]
       },
       {
-        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-        "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-        "content": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-        "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-        "source": "OpenAI News",
+        "title": "멀티모달 RAG, ChatGPT와 함께! calypso.so의 혁신",
+        "summary": "calypso.so의 Simple multimodal RAG는 ChatGPT와 함께 작동하여, 텍스트뿐만 아니라 다양한 형태의 데이터를 이해하고 활용하는 능력을 향상시킵니다.",
+        "content": "calypso.so의 Simple multimodal RAG는 RAG(Retrieval-Augmented Generation) 기술을 ChatGPT와 통합하여, 텍스트 외 다양한 형태의 데이터(이미지, 음성 등)를 이해하고 생성하는 능력을 강화합니다.",
+        "link": "https://github.com/calypso-so/elephant-mcp",
+        "source": "Hacker News (RAG)",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
+          "RAG",
+          "멀티모달 AI",
+          "ChatGPT",
+          "calypso.so",
+          "데이터 융합"
         ]
       },
       {
-        "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-        "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-        "content": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-        "link": "https://openai.com/business/customer-stories/godaddy",
-        "source": "OpenAI News",
+        "title": "CPU만으로 RAG 엔진 구동! SynRAG의 놀라운 성능",
+        "summary": "SynRAG는 CPU만으로도 빠르고 효율적인 RAG 엔진을 구현하여, 고성능 GPU 없이도 강력한 검색 증강 생성 기능을 사용할 수 있게 합니다.",
+        "content": "Synlabs.ai의 SynRAG는 CPU만으로도 고성능 RAG 엔진을 구동할 수 있는 혁신적인 솔루션을 제공합니다. 이는 하드웨어 제약 없이 RAG 기술의 접근성을 높여줍니다.",
+        "link": "https://github.com/Synlabs-ai/synrag",
+        "source": "Hacker News (RAG)",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
+          "RAG",
+          "CPU",
+          "오픈소스",
+          "SynRAG",
+          "성능"
         ]
       },
       {
-        "title": "Joint statement on transition to post-quantum cryptography",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-        "source": "Anthropic News",
+        "title": "로컬 RAG, 무료로 코딩 에이전트 지원! Rhebok 등장",
+        "summary": "Rhebok은 무료 오픈소스 로컬 RAG 솔루션으로, 개발자들이 자신의 코딩 에이전트를 더욱 강력하게 만들 수 있도록 지원합니다.",
+        "content": "Stellenbosch Technologies의 Rhebok은 로컬 환경에서 무료로 사용할 수 있는 RAG 솔루션입니다. 이 도구를 통해 개발자들은 자신의 코딩 에이전트에 강력한 검색 증강 생성 기능을 추가하여 생산성을 높일 수 있습니다.",
+        "link": "https://github.com/Stellenbosch-Technologies/rhebok",
+        "source": "Hacker News (RAG)",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
+          "RAG",
+          "로컬 AI",
+          "코딩 에이전트",
+          "오픈소스",
+          "Rhebok"
         ]
       },
       {
-        "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-        "source": "Anthropic News",
+        "title": "Lumi: 에이전시를 위한 오픈소스, 셀프 호스트형 챗봇",
+        "summary": "Lumi는 에이전시들이 자체적으로 호스팅하고 관리할 수 있는 오픈소스 챗봇 솔루션으로, RAG 기술을 기반으로 합니다.",
+        "content": "Nieve Consulting에서 개발한 Lumi는 에이전시들이 자체 서버에 설치하여 사용할 수 있는 오픈소스 챗봇입니다. RAG 기술을 활용하여 최신 정보를 바탕으로 답변을 제공하며, 데이터 프라이버시를 중요하게 생각하는 기업들에게 적합합니다.",
+        "link": "https://github.com/nieve-consulting/lumi",
+        "source": "Hacker News (RAG)",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/singapore-office-opening",
-        "source": "Anthropic News",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
+          "챗봇",
+          "RAG",
+          "오픈소스",
+          "셀프 호스팅",
+          "Lumi"
         ]
       }
     ],
     "watch_this": [
       {
-        "title": "How to Write Better AI Prompts as a Software Developer in 2026",
-        "channel": "JetBrains",
-        "link": "https://www.youtube.com/watch?v=--XpNP6NsqE",
-        "thumbnail": "https://i.ytimg.com/vi/--XpNP6NsqE/mqdefault.jpg",
-        "description": "2026년 현재, 소프트웨어 개발자로서 AI 프롬프트를 더욱 효과적으로 작성하고 생산성을 극대화하는 방법을 젯브레인(JetBrains) 채널에서 소개합니다."
+        "title": "Run LocalAI: Free Self‑Hosted OpenAI API Replacement",
+        "channel": "Run It Local",
+        "link": "https://www.youtube.com/watch?v=Dey0JTmY-8g",
+        "thumbnail": "https://i.ytimg.com/vi/Dey0JTmY-8g/mqdefault.jpg",
+        "description": "OpenAI API를 대체할 수 있는 무료 셀프 호스팅 솔루션인 LocalAI를 실행하는 방법을 알려주는 가이드입니다. 로컬 환경에서 OpenAI와 유사한 API를 구축하고 싶다면 꼭 시청하세요!"
+      },
+      {
+        "title": "LocalAI 4.11: Self-Host Your Own OpenAI (Guide)",
+        "channel": "Scottek",
+        "link": "https://www.youtube.com/watch?v=iVdMEe7hTXw",
+        "thumbnail": "https://i.ytimg.com/vi/iVdMEe7hTXw/mqdefault.jpg",
+        "description": "LocalAI 4.11 버전을 사용하여 자신만의 OpenAI API를 구축하는 방법을 상세하게 안내합니다. 로컬 환경에서의 AI 모델 구축 및 활용에 관심 있다면 유용한 정보가 될 것입니다."
+      },
+      {
+        "title": "Run a 7B Model as Your Own OpenAI API (vLLM Tutorial)",
+        "channel": "LocalLayer",
+        "link": "https://www.youtube.com/watch?v=SF0-p_VjLok",
+        "thumbnail": "https://i.ytimg.com/vi/SF0-p_VjLok/mqdefault.jpg",
+        "description": "vLLM 튜토리얼을 통해 7B 모델을 자체 OpenAI API로 실행하는 방법을 배울 수 있습니다. 로컬 환경에서 고성능 LLM을 API 형태로 활용하고자 하는 분들에게 유익한 영상입니다."
+      },
+      {
+        "title": "Open WebUI 0.12: Self-Host Your Own ChatGPT (Guide)",
+        "channel": "Scottek",
+        "link": "https://www.youtube.com/watch?v=PVP3l6KI3Wk",
+        "thumbnail": "https://i.ytimg.com/vi/PVP3l6KI3Wk/mqdefault.jpg",
+        "description": "Open WebUI 0.12 버전을 사용하여 자신만의 ChatGPT를 셀프 호스팅하는 방법을 안내합니다. 로컬 환경에서 ChatGPT와 유사한 경험을 구축하고 싶은 분들에게 추천합니다."
+      },
+      {
+        "title": "Self-Hosted Small Models: From OpenAI Lock-In to Open Models - Filip Makraduli",
+        "channel": "EuroPython Conference",
+        "link": "https://www.youtube.com/watch?v=WuLZUg-QUmU",
+        "thumbnail": "https://i.ytimg.com/vi/WuLZUg-QUmU/mqdefault.jpg",
+        "description": "OpenAI 종속에서 벗어나 오픈 소스 모델을 활용한 셀프 호스팅 소형 모델 구축에 대한 Filip Makraduli의 강연입니다. AI의 개방성과 자율성에 대한 깊이 있는 통찰을 제공합니다."
+      },
+      {
+        "title": "LM Studio Server Manual: Connect Every App to Your Local AI (OpenAI-Compatible API)",
+        "channel": "ErrorFixer",
+        "link": "https://www.youtube.com/watch?v=FSjQq8Zk13w",
+        "thumbnail": "https://i.ytimg.com/vi/FSjQq8Zk13w/mqdefault.jpg",
+        "description": "LM Studio 서버를 사용하여 로컬 AI를 OpenAI 호환 API로 연결하는 방법을 설명합니다. 다양한 애플리케이션에서 로컬 AI 모델을 활용하고 싶은 사용자에게 필수적인 가이드입니다."
+      },
+      {
+        "title": "llama.cpp server in Docker with an OpenAI-compatible API",
+        "channel": "Jacar",
+        "link": "https://www.youtube.com/watch?v=bCsYFcqpLl0",
+        "thumbnail": "https://i.ytimg.com/vi/bCsYFcqpLl0/mqdefault.jpg",
+        "description": "Docker 환경에서 llama.cpp 서버를 OpenAI 호환 API와 함께 설정하는 방법을 보여줍니다. 로컬 환경에서 llama 모델을 효율적으로 구동하고 API로 접근하는 방법을 배우고 싶다면 시청해 보세요."
+      },
+      {
+        "title": "Open WebUI: free self-hosted ChatGPT for your whole team",
+        "channel": "ai-toolfinder",
+        "link": "https://www.youtube.com/watch?v=lUTIw8JFWbQ",
+        "thumbnail": "https://i.ytimg.com/vi/lUTIw8JFWbQ/mqdefault.jpg",
+        "description": "온 팀을 위한 무료 셀프 호스팅 ChatGPT, Open WebUI를 소개합니다. 팀 단위로 AI 챗봇을 구축하고 협업 도구로 활용하는 데 관심 있는 분들에게 유용한 정보입니다."
       }
     ]
   }
