@@ -1,301 +1,304 @@
 {
   "schema_version": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "keywords": [
-    "AI보안",
-    "양자암호",
-    "AGI",
-    "오픈AI",
-    "앤스로픽"
+    "AI 에이전트",
+    "월드 모델",
+    "암호화 취약점",
+    "RAG",
+    "오픈소스 AI"
   ],
   "sections": {
     "hype_check": [],
     "tech_deep_dive": [
       {
-        "title": "오픈AI와 앤스로픽의 초특급 경고! 온라인 암호화의 허점을 발견하다 🚨",
-        "summary": "오픈AI와 앤스로픽이 온라인 암호화 체계의 취약점을 독자적으로 발견하고 미국 정부에 즉각 보고했습니다.",
-        "content": "최근 미공개 AI 모델을 테스트하던 연구원들이 현재 인터넷 보안을 떠받치고 있는 수학적 암호화 체계에서 허점을 발견했어요! 두 거대 AI 기업은 즉시 미국 정부에 이 사실을 알렸고, NIST의 포스트 퀀텀(양자 후) 표준으로의 빠른 전환을 지지하고 나섰습니다. 암호화 종말론이 진짜 현실이 되는 걸까요? 😱",
-        "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+        "title": "공익을 향한 앤스로픽의 투자 행보",
+        "summary": "Anthropic News에서 전하는 공익 목적의 AI 투자 소식입니다.",
+        "content": "인공지능의 안전성과 공익적 가치를 높이기 위해 앤스로픽이 새로운 펀드 및 투자 계획을 발표했습니다. 기술 발전이 인류에게 실질적인 혜택이 되도록 다방면으로 지원하는 움직임입니다.",
+        "link": "https://www.anthropic.com/news/public-benefit-fund",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/f3afec5c5951eebed280125c907ef53524024eba.jpg",
         "tags": [
-          "OpenAI",
           "Anthropic",
-          "Cryptography",
-          "Security"
+          "공익",
+          "AI안전"
         ]
       },
       {
-        "title": "대형 로펌도 AI 바람! 필스버리가 지식 관리 체계를 혁신하는 법 ⚖️",
-        "summary": "로펌 필스버리가 오픈AI 기술을 도입해 방대한 과거 법률 지식을 스마트하게 활용하기 시작했습니다.",
-        "content": "법률 전문가들이 수십 년간 쌓아온 방대한 로펌의 판례와 지식을 AI가 싹 정리해 준다면 어떨까요? 최고AI책임자 오즈 베나브람이 법적 판단은 인간의 손에 남겨둔 채, AI를 통해 과거의 업무 성과와 지식을 십분 활용하는 멋진 비즈니스 사례를 공개했습니다. 변호사들의 야근이 조금은 줄어들 수 있을까요? 📄",
-        "link": "https://openai.com/business/customer-stories/pillsbury",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
-        "tags": [
-          "OpenAI",
-          "Business",
-          "Legal",
-          "AI"
-        ]
-      },
-      {
-        "title": "에지 장치를 위한 초소형 물리 AI 모델, Ash 등장! 🤖",
-        "summary": "허깅페이스 블로그를 통해 로봇 및 에지 기기 구동을 위한 고성능 물리 AI 모델 'Ash'가 소개되었습니다.",
-        "content": "로봇 공학과 에지 컴퓨팅계에 지각변동을 일으킬 모델이 나타났습니다! Multiverse Computing CAI가 개발한 'Ash'는 물리 세계를 이해하고 에지 환경에서 직접 구동되는 혁신적인 물리 AI 모델이에요. 이제 똑똑한 로봇들이 가벼운 장치 속으로 쏙 들어오고 있습니다. 🦾",
-        "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "title": "파인튜닝이 예상보다 오래 걸리는 진짜 이유",
+        "summary": "FLOPs 계산치보다 파인튜닝 작업이 늦어지는 원인을 허깅페이스 블로그에서 파헤쳤습니다.",
+        "content": "단순 연산량(FLOPs)으로 예측한 것과 달리, 실제 파인튜닝 과정에서는 다양한 병목 현상과 데이터 처리 이슈로 시간이 더 소요됩니다. 허깅페이스가 이 예측 불가능한 시간차의 비밀을 분석했습니다.",
+        "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
         "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/J6DIf4Len_31Tj-CQlQXY.png",
         "tags": [
+          "FineTuning",
           "HuggingFace",
-          "PhysicalAI",
-          "Robotics",
-          "Edge"
+          "MLOps"
         ]
       },
       {
-        "title": "3D 공간을 이해하는 오픈 비전 언어 모델, Molmo 3 🌐",
-        "summary": "앨런 인공지능 연구소(Allen AI)가 3D 이해 및 그라운딩 능력을 탑재한 오픈 비전-언어 모델 Molmo 3를 공개했습니다.",
-        "content": "눈(Vision) 달린 AI가 이제 2D를 넘어 3D 공간까지 완벽하게 이해하기 시작했습니다! Allen AI가 선보인 Molmo 3는 오픈 비전-언어 모델의 지평을 넓히며 공간 인지 능력을 대폭 끌어올렸는데요. 앞으로 AR, VR, 그리고 로보틱스 분야에서 어떻게 활약할지 정말 기대되는 대목입니다. 👀",
-        "link": "https://huggingface.co/blog/allenai/molmo3",
+        "title": "32GB RAM으로 180B MoE 모델 구동하기",
+        "summary": "트랜스포머를 활용해 제한된 하드웨어에서 대규모 MoE 추론의 한계를 극한까지 밀어붙였습니다.",
+        "content": "거대한 파라미터를 가진 Mixture of Experts 모델을 일반적인 32GB 램 환경에서 구동하는 스트리밍 기법이 소개되었습니다. 로컬 환경에서의 대형 모델 활용 가능성을 한층 넓혀줍니다.",
+        "link": "https://huggingface.co/blog/moe-expert-streaming",
         "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+        "og_image": "https://huggingface.co/blog/assets/moe-expert-streaming/thumbnail.png",
         "tags": [
-          "HuggingFace",
-          "VLM",
-          "3D",
+          "MoE",
+          "Transformers",
+          "Inference"
+        ]
+      },
+      {
+        "title": "40개 이상의 언어를 지원하는 초경량 음성 모델, Rumble-2-Flash",
+        "summary": "0.5B 파라미터로 전 세계 40개국 언어를 커버하는 오픈 음성 모델이 공개되었습니다.",
+        "content": "허깅페이스 블로그를 통해 공개된 Rumble-2-Flash는 단 0.5B의 가벼운 몸집에도 불구하고 40개 이상의 언어를 유연하게 소화해내는 놀라운 음성 처리 능력을 보여줍니다.",
+        "link": "https://huggingface.co/blog/rumble-2-flash",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/rumble-2-flash/thumbnail.png",
+        "tags": [
+          "AudioAI",
+          "OpenModel",
+          "Speech"
+        ]
+      },
+      {
+        "title": "소프트웨어 업데이트하듯 간편하게, Granite Switch 4.1.1",
+        "summary": "IBM 그라니트 모델이 소프트웨어 패치처럼 손쉬운 업데이트 방식을 도입했습니다.",
+        "content": "모델 가중치나 설정을 복잡하게 재설정할 필요 없이, 마치 평소에 소프트웨어를 업그레이드하듯 간편하게 버전을 갱신할 수 있는 Granite Switch 4.1.1 업데이트가 릴리즈되었습니다.",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/az6afuuoAkyiMImufSePe.png",
+        "tags": [
+          "IBM",
+          "Granite",
+          "ModelUpdate"
+        ]
+      },
+      {
+        "title": "애플 플랫폼을 위한 오픈 음성 및 결정 모델 등장",
+        "summary": "AnySpeechRecognizer와 AnyDecisionModel이 애플 생태계를 향해 오픈소스로 개방되었습니다.",
+        "content": "애플 플랫폼 환경에 최적화된 음성 인식 및 의사결정 모델들이 허깅페이스에 등록되었습니다. 온디바이스 AI 경험을 한층 더 풍부하게 만들어 줄 강력한 도구들입니다.",
+        "link": "https://huggingface.co/blog/anydecisionmodel",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/anydecisionmodel/banner.png",
+        "tags": [
+          "Apple",
+          "SpeechRecognition",
           "OpenSource"
         ]
       },
       {
-        "title": "LLM이 남의 생각을 읽는다고? 플라톤의 키(Plato's Key) 🔑",
-        "summary": "스탠퍼드 연구진이 글로벌 스케일의 회전을 통해 LLM이 타 모델의 내부 표현(representation)을 공유해 사용할 수 있음을 밝혔습니다.",
-        "content": "AI들이 서로의 머릿속을 엿볼 수 있게 된다면 어떨까요? 스탠퍼드 Hazy Research 팀이 발표한 'Plato's Key'에 따르면, 전역적 스케일의 회전 기법을 통해 LLM이 다른 언어 모델의 내부 표현 방식을 그대로 이해하고 활용할 수 있다고 합니다. AI들의 텔레파시가 현실이 되는 순간이네요! 🧠",
-        "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-        "source": "Hacker News (LLM)",
-        "og_image": "https://hazyresearch.stanford.edu/hazy-logo.png",
-        "tags": [
-          "HackerNews",
-          "Stanford",
-          "LLM",
-          "Representation"
-        ]
-      },
-      {
-        "title": "CPU 전용 K8s에서 LLM 서빙 속도를 15배나 끌어올린 비결 🚀",
-        "summary": "Llama.cpp를 활용하여 CPU 전용 쿠버네티스 환경에서 첫 토큰 생성 시간(TTFT)을 무려 15배 단축한 사연!",
-        "content": "GPU가 없어서 슬픈 개발자분들 주목! 😭 중간(Medium) 파이프라인 블로그에 따르면, CPU만 장착된 쿠버네티스 클러스터 위에서도 접두사 친화적 라우팅(Prefix-Affinity Routing) 기법과 Llama.cpp를 조합하면 첫 토큰 지연 시간(TTFT)을 15배나 줄일 수 있다고 합니다. 가성비 극대화를 노리는 엔지니어들에게 최고의 희소식이죠? 💻",
-        "link": "https://medium.com/the-pipeline-ai-ml-and-cloud/llm-serving-on-cpu-only-kubernetes-with-llama-cpp-15x-faster-ttft-0c9800f76706",
-        "source": "Hacker News (LLM)",
-        "og_image": null,
-        "tags": [
-          "HackerNews",
-          "LLM",
-          "Kubernetes",
-          "Performance"
-        ]
-      },
-      {
-        "title": "The demand for frontier intelligence",
-        "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-        "content": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-        "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-        "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-        "content": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-        "link": "https://openai.com/business/customer-stories/leave-a-nest",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Joint statement on transition to post-quantum cryptography",
-        "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-        "content": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-        "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-        "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-        "content": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-        "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-        "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-        "content": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-        "link": "https://openai.com/business/customer-stories/godaddy",
-        "source": "OpenAI News",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "source": "Anthropic News",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Joint statement on transition to post-quantum cryptography",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-        "source": "Anthropic News",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-        "source": "Anthropic News",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "2026 Usage Policy update",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/2026-usage-policy-update",
-        "source": "Anthropic News",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "title": "LFM3로 맞춤형 멀티모달 모델 구축하기",
+        "summary": "Liquid AI의 LFM3를 활용해 특화된 멀티모달 AI를 만드는 방법이 소개되었습니다.",
+        "content": "다양한 데이터 형태를 유연하게 다루는 Liquid AI의 최신 모델 LFM3를 통해, 개발자들은 자신만의 특화된 멀티모달 애플리케이션을 더욱 손쉽게 빌드할 수 있게 되었습니다.",
+        "link": "https://huggingface.co/blog/LiquidAI/lfm3",
         "source": "Hugging Face Blog",
-        "og_image": null,
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/wEKXxH6qGa7vmHjn5KA-W.png",
         "tags": [
-          "Deep",
-          "Dive"
+          "LiquidAI",
+          "Multimodal",
+          "LFM3"
         ]
       },
       {
-        "title": "Evaluating agents entirely on the Hub",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+        "title": "내 모델이 AWS Trainium에서 돌아갈까? 확인하는 법",
+        "summary": "AWS Trainium 가속기 모델 지원 현황을 허깅페이스에서 바로 조회할 수 있습니다.",
+        "content": "PyTorch NeuronX 지원을 통해 내 파이토치 모델이 AWS의 고성능 Trainium 칩 위에서 원활히 구동되는지 확인할 수 있는 가이드와 지원 목록이 업데이트되었습니다.",
+        "link": "https://huggingface.co/blog/torch-neuronx-model-support",
         "source": "Hugging Face Blog",
-        "og_image": null,
+        "og_image": "https://huggingface.co/blog/assets/torch-neuronx-model-support/thumbnail.jpg",
         "tags": [
-          "Deep",
-          "Dive"
+          "AWS",
+          "Trainium",
+          "PyTorch"
         ]
       },
       {
-        "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+        "title": "데이터베이스 채점을 RL 보상으로: ThinkingBox 에이전트 학습",
+        "summary": "마이크로소프트가 데이터베이스 평가 시스템을 강화학습 보상으로 활용하는 법을 공개했습니다.",
+        "content": "AI 에이전트의 포스트 트레이닝 과정에서 DB 채점 결과를 강화학습(RL)의 리워드로 전환하여, 에이전트가 스스로 논리적 사고와 문제 해결력을 높이도록 유도하는 ThinkingBox 프레임워크입니다.",
+        "link": "https://huggingface.co/blog/microsoft/thinkingbox-training",
         "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/64b8491203124195cd795cad/oS8I8qx7iBS8EcNIXR3q9.png",
+        "tags": [
+          "Microsoft",
+          "RL",
+          "Agents"
+        ]
+      },
+      {
+        "title": "문서를 10MB 카트리지로 압축하다 (RAG 토큰 0개)",
+        "summary": "RAG 없이 문서를 컴파일하여 초소형 가중치 카트리지는 만드는 기술이 해커뉴스에 등장했습니다.",
+        "content": "방대한 문서를 별도의 RAG 토큰 검색 없이 단 10MB 크기의 가중치 카트리지로 압축해 모델에 내재화하는 독특한 접근 방식인 OrthoCartridges가 공유되었습니다.",
+        "link": "https://github.com/clearspring3/orthocartridges",
+        "source": "Hacker News (RAG)",
+        "og_image": "https://opengraph.githubassets.com/dd3d1bf1625a729f2feec0fa23d8964ba5acc8fefca370d71561cac20d0b6f3b/clearspring3/orthocartridges",
+        "tags": [
+          "RAG",
+          "Compression",
+          "GitHub"
+        ]
+      },
+      {
+        "title": "RAG vs. MCP: 내 에이전트에게 어떤 걸 쥐여줘야 할까?",
+        "summary": "오픈라우터 블로그에서 RAG와 MCP의 용도와 차이점을 전격 비교했습니다.",
+        "content": "AI 에이전트의 외부 지식 및 도구 연동을 위해 RAG(검색 증강 생성)를 써야 할지, 아니면 MCP(모델 컨텍스트 프로토콜)를 선택해야 할지 명쾌한 인사이트를 제공합니다.",
+        "link": "https://openrouter.ai/blog/insights/rag-vs-mcp/",
+        "source": "Hacker News (RAG)",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
+          "RAG",
+          "MCP",
+          "OpenRouter"
+        ]
+      },
+      {
+        "title": "수정된 RAG 답변으로 LLM 심사관의 오류 측정하기",
+        "summary": "LLM을 심사관으로 쓸 때 발생하는 평가 오류를 RAG 답변 변조를 통해 분석했습니다.",
+        "content": "AI의 답변을 평가하는 LLM 판사(Judge)가 얼마나 믿을 만한지, RAG 응답을 의도적으로 편집하여 심사 오차와 신뢰도를 측정하는 흥미로운 연구 결과가 발표되었습니다.",
+        "link": "https://internals.laxmena.com/p/should-you-trust-your-llm-judge-not",
+        "source": "Hacker News (RAG)",
+        "og_image": null,
+        "tags": [
+          "LLMJudge",
+          "RAG",
+          "Evaluation"
+        ]
+      },
+      {
+        "title": "코드베이스 RAG와 grep의 대결: AI 코딩 에이전트의 선택은?",
+        "summary": "AI 코딩 에이전트에게 전통적인 grep과 코드베이스 RAG 중 무엇이 더 효과적인지 비교했습니다.",
+        "content": "동일한 검색 결과임에도 RAG 방식과 단순 grep 방식이 에이전트의 성능 평가에서 천차만별의 점수를 기록한 이유와, 코딩 에이전트 최적화를 위한 팁을 다루고 있습니다.",
+        "link": "https://tobiasuhlig.medium.com/codebase-rag-vs-grep-for-ai-coding-agents-the-same-grep-hits-scored-10-30-or-34-of-40-5f8738c2e766",
+        "source": "Hacker News (RAG)",
+        "og_image": null,
+        "tags": [
+          "CodingAgent",
+          "RAG",
+          "Grep"
+        ]
+      },
+      {
+        "title": "Termux에서 구동되는 오픈소스 멀티에이전트 DAG 오케스트레이터",
+        "summary": "모바일 환경(Termux)에서도 돌아가는 AST RAG 엔진과 멀티에이전트 시스템이 공개되었습니다.",
+        "content": "개발자 KrypticKode007이 모바일 터미널 환경인 Termux 위에서 직접 구동할 수 있도록 빌드한 오픈소스 멀티에이전트 DAG 오케스트레이터 및 AST 기반 RAG 엔진 프로젝트입니다.",
+        "link": "https://github.com/KrypticKode007/Golden-Agent",
+        "source": "Hacker News (RAG)",
+        "og_image": null,
+        "tags": [
+          "MultiAgent",
+          "Termux",
+          "OpenSource"
+        ]
+      },
+      {
+        "title": "데이터베이스 쿼리 플래너를 빌려와 멀티 인덱스 RAG 고치기",
+        "summary": "DB의 쿼리 플래닝 개념을 차용해 복잡한 멀티 인덱스 RAG 에이전트의 성능을 개선했습니다.",
+        "content": "여러 개의 인덱스를 다루는 RAG 에이전트가 겪는 비효율을 해결하기 위해, 전통적인 데이터베이스가 쿼리를 최적화하는 방식을 그대로 이식해 검색 효율을 극적으로 끌어올린 사례입니다.",
+        "link": "https://medium.com/@sankeerthan.kasilingam/i-borrowed-the-query-planner-from-databases-to-fix-a-multi-index-rag-agent-110350f14a5d",
+        "source": "Hacker News (RAG)",
+        "og_image": null,
+        "tags": [
+          "Database",
+          "QueryPlanner",
+          "RAG"
+        ]
+      },
+      {
+        "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+        "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events ra…",
+        "content": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3\\%. These implicit signals are nevertheless highly legible to humans, as annotators resolve them a…",
+        "link": "https://arxiv.org/abs/2612.06323",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+        "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical p…",
+        "content": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are reliable once a previously unrecognized structured-output defect is fixed (a reasoning field must precede the numeric answer), but integration across steps fails through several distinct mechanisms, and one representation can make a step numerically ill-conditioned. Delegated to code, the picture changes. Across the seven models, writing a program yields a fully correct top-down answer in 82% of runs versus 39% answering directly (60% under a looser tolerance); given only a natural-language specification, the four strongest models wrot…",
+        "link": "https://arxiv.org/abs/2612.06327",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+        "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedl…",
+        "content": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement. SWO provides the meta-optimizer with three forms of structured context: (1) structured failure evidence, (2) an explicit editable-surface representation over prompts, tools, workflow scaffolding, and executable code, and (3) cross-iteration optimization memory that records previous interventions and outcomes. This structure helps the optimizer diagnose failures, select …",
+        "link": "https://arxiv.org/abs/2612.06334",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
         ]
       }
     ],
     "watch_this": [
       {
-        "title": "How to Use Gemini 2.5 Flash in Apps Script with Vertex AI",
-        "channel": "Google Workspace Developers",
-        "link": "https://www.youtube.com/watch?v=SlJGPx_bRC4",
-        "thumbnail": "https://i.ytimg.com/vi/SlJGPx_bRC4/mqdefault.jpg",
-        "description": "구글 워크스페이스 앱 스크립트와 Vertex AI를 연동해 Gemini 2.5 Flash를 똑똑하게 활용하는 방법을 꼼꼼히 알려드립니다!"
+        "title": "AI Agents, Clearly Explained",
+        "channel": "Jeff Su",
+        "link": "https://www.youtube.com/watch?v=FwOTs4UxQS4",
+        "thumbnail": "https://i.ytimg.com/vi/FwOTs4UxQS4/mqdefault.jpg",
+        "description": "AI 에이전트의 개념과 작동 원리를 명쾌하고 알기 쉽게 정리해 주는 가이드 영상입니다."
       },
       {
-        "title": "Gemini 2.5 Flash in 6 Minutes",
-        "channel": "Developers Digest",
-        "link": "https://www.youtube.com/watch?v=EEDjm7VNrV4",
-        "thumbnail": "https://i.ytimg.com/vi/EEDjm7VNrV4/mqdefault.jpg",
-        "description": "개발자들을 위한 핵심 요약! 단 6분 만에 마스터하는 Gemini 2.5 Flash 가이드입니다."
+        "title": "AI Agents Explained - What Is an AI Agent and how to build one? (Real Examples, Not Hype)",
+        "channel": "Tech With Tim",
+        "link": "https://www.youtube.com/watch?v=ZvDkJsKE80k",
+        "thumbnail": "https://i.ytimg.com/vi/ZvDkJsKE80k/mqdefault.jpg",
+        "description": "거품을 빼고 실제 작동하는 예시를 통해 AI 에이전트의 정의와 빌드 방법을 짚어줍니다."
       },
       {
-        "title": "The ONLY Google Gemini Tutorial You Need! How To Use Gemini Like a Pro in 18 Minutes",
-        "channel": "Charlie Chang",
-        "link": "https://www.youtube.com/watch?v=KSk8SOob79Q",
-        "thumbnail": "https://i.ytimg.com/vi/KSk8SOob79Q/mqdefault.jpg",
-        "description": "초보자도 프로처럼 구글 제미나이를 쓸 수 있도록 18분 만에 완벽하게 정리해 주는 최고의 튜토리얼!"
+        "title": "From Zero to Your First AI Agent in 25 Minutes (No Coding)",
+        "channel": "Futurepedia",
+        "link": "https://www.youtube.com/watch?v=EH5jx5qPabU",
+        "thumbnail": "https://i.ytimg.com/vi/EH5jx5qPabU/mqdefault.jpg",
+        "description": "코딩 없이 단 25분 만에 생애 첫 AI 에이전트를 뚝딱 만들어보는 실전 튜토리얼입니다."
       },
       {
-        "title": "Build with Google Gemini 2.5",
-        "channel": "Google",
-        "link": "https://www.youtube.com/watch?v=qNrQdZF1pLU",
-        "thumbnail": "https://i.ytimg.com/vi/qNrQdZF1pLU/mqdefault.jpg",
-        "description": "구글 공식 채널에서 제공하는 Gemini 2.5와 함께 멋진 애플리케이션을 빌드하는 영감 넘치는 영상."
+        "title": "Build an AI Agent From Scratch in Python - Tutorial for Beginners",
+        "channel": "Tech With Tim",
+        "link": "https://www.youtube.com/watch?v=bTMPwUgLZf0",
+        "thumbnail": "https://i.ytimg.com/vi/bTMPwUgLZf0/mqdefault.jpg",
+        "description": "파이썬을 활용해 바닥부터 차근차근 AI 에이전트를 구현해 보는 초보자 맞춤형 강의입니다."
       },
       {
-        "title": "Gemini 2.5 Flash FREE – 100% Working Method",
-        "channel": "Quantum AI",
-        "link": "https://www.youtube.com/watch?v=S7ExfjI4GFI",
-        "thumbnail": "https://i.ytimg.com/vi/S7ExfjI4GFI/mqdefault.jpg",
-        "description": "Gemini 2.5 Flash를 100% 무료로 알차게 활용하는 실전 팁 대방출!"
+        "title": "Don't learn AI Agents without Learning these Fundamentals",
+        "channel": "KodeKloud",
+        "link": "https://www.youtube.com/watch?v=ZaPbP9DwBOE",
+        "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/mqdefault.jpg",
+        "description": "AI 에이전트를 공부하기 전에 반드시 알고 넘어가야 할 핵심 기초 지식들을 짚어줍니다."
       },
       {
-        "title": "Ultimate Gemini Tutorial: How to Use Gemini AI For Beginners in 2026",
-        "channel": "AI Master",
-        "link": "https://www.youtube.com/watch?v=sMdWHmuxrjg",
-        "thumbnail": "https://i.ytimg.com/vi/sMdWHmuxrjg/mqdefault.jpg",
-        "description": "2026년 최신 트렌드에 발맞춘 인공지능 입문자를 위한 궁극의 제미나이 마스터 클래스."
+        "title": "AI Agents Explained: A Comprehensive Guide for Beginners",
+        "channel": "AI Alfie",
+        "link": "https://www.youtube.com/watch?v=hLJTcVHW8_I",
+        "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/mqdefault.jpg",
+        "description": "초보자들의 눈높이에 맞춘 종합적이고 알찬 AI 에이전트 완벽 가이드입니다."
       },
       {
-        "title": "TRENDING AI IMAGE GENERATOR - GEMINI 2.5 Flash Quick Tutorial",
-        "channel": "Aihn's Vlog",
-        "link": "https://www.youtube.com/watch?v=TyLNHtdnCwE",
-        "thumbnail": "https://i.ytimg.com/vi/TyLNHtdnCwE/mqdefault.jpg",
-        "description": "요즘 대세인 AI 이미지 생성 기능을 Gemini 2.5 Flash로 빠르게 뚝딱 만들어보는 퀵 튜토리얼."
+        "title": "Turn Local LLM into AI Agent with Python",
+        "channel": "Python Simplified",
+        "link": "https://www.youtube.com/watch?v=rYElE9GZudA",
+        "thumbnail": "https://i.ytimg.com/vi/rYElE9GZudA/mqdefault.jpg",
+        "description": "내 컴퓨터에서 돌아가는 로컬 LLM을 파이썬으로 엮어 강력한 AI 에이전트로 변신시키는 법을 알려줍니다."
       },
       {
-        "title": "Your updated assistant, Gemini 2.5 flash",
-        "channel": "paper face dude 101",
-        "link": "https://www.youtube.com/watch?v=y3FWSeZHcag",
-        "thumbnail": "https://i.ytimg.com/vi/y3FWSeZHcag/mqdefault.jpg",
-        "description": "새롭게 업데이트된 당신의 든든한 AI 비서, 제미나이 2.5 플래시의 매력을 가볍게 살펴보는 시간."
+        "title": "AI Agent vs. ChatBot vs. LLM : What's the difference ? | Simply Explained",
+        "channel": "Apna College",
+        "link": "https://www.youtube.com/watch?v=yWW7ZqnRWpo",
+        "thumbnail": "https://i.ytimg.com/vi/yWW7ZqnRWpo/mqdefault.jpg",
+        "description": "LLM, 챗봇, 그리고 AI 에이전트의 결정적인 차이점을 3분 만에 깔끔하게 정리해 주는 영상입니다."
       }
     ]
   }
