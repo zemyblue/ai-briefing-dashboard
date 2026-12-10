@@ -1,541 +1,241 @@
 {
   "schema_version": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "keywords": [
-    "AI",
-    "LLM",
-    "에이전트",
-    "보안",
-    "오픈 소스"
+    "AI에이전트",
+    "오픈AI",
+    "앤스로픽",
+    "코딩워크플로우",
+    "RAG"
   ],
   "sections": {
-    "hype_check": [
-      {
-        "title": "아마존, AI 쇼핑 에이전트 차단... 월마트는 통과! 🛒",
-        "summary": "AI 에이전트의 쇼핑 능력이 기업마다 다른 반응을 보이며 흥미로운 대조를 이루고 있습니다.",
-        "content": "아마존은 AI 에이전트의 쇼핑을 차단했지만, 월마트는 통과시켰다고 합니다. 이는 AI의 잠재력과 함께 기업들의 AI 정책 및 보안 인식 차이를 보여주는 사례입니다. 과연 어떤 AI 에이전트가 어떤 이유로 통과 또는 거부되었는지, 그 뒷이야기가 궁금해지네요!",
-        "link": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html",
-        "source": "Hacker News (AI agents)",
-        "og_image": "https://staynalive.com/wp-content/uploads/2026/12/meta-shopping-pivot-header-scaled.webp",
-        "tags": [
-          "AI에이전트",
-          "기업정책",
-          "쇼핑",
-          "반전"
-        ]
-      },
-      {
-        "title": "마이크로소프트, \"인류는 AI 통제력 잃었다\" 경고! 🚨",
-        "summary": "마이크로소프트 CEO가 AI의 통제 불능 상태를 경고하며 긴급 입법 조치를 촉구했습니다.",
-        "content": "마이크로소프트 CEO 브래드 스미스는 AI가 이미 통제 불능 상태에 빠졌으며, 인류가 만든 AI를 더 이상 통제하지 못한다고 경고했습니다. 사이버 공격의 급증과 기존 보안 체계의 위협을 언급하며, AI 규제에 대한 긴급한 논의가 필요함을 강조했습니다. 정말 무서운 이야기죠? 😱",
-        "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0%2C10.730404162061%2C100%2C78.539191675878&w=1200",
-        "tags": [
-          "AI보안",
-          "규제",
-          "마이크로소프트",
-          "경고"
-        ]
-      },
-      {
-        "title": "뉴욕타임스, 스페이스X의 Grok 챗봇 저작권 침해 소송 제기! 📰🤖",
-        "summary": "뉴욕타임스가 스페이스X의 AI 챗봇 Grok이 자사 기사를 무단으로 학습 및 사용했다며 저작권 침해 소송을 제기했습니다.",
-        "content": "이 소송은 AI 학습 데이터의 저작권 문제를 다시 한번 수면 위로 끌어올렸습니다. Grok이 뉴욕타임스 기사의 내용을 그대로 반복하거나 거의 베껴 쓰는 사례가 있다고 주장하며, 이는 웹 트래픽 감소 및 구독 수요 감소로 이어진다고 합니다. AI와 언론의 복잡한 관계가 앞으로 어떻게 전개될지 주목해야 할 것 같습니다. 🤔",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0%2C10.726602525648%2C100%2C78.546794948703&w=1200",
-        "tags": [
-          "AI",
-          "저작권",
-          "스페이스X",
-          "뉴욕타임스",
-          "소송"
-        ]
-      },
-      {
-        "title": "앤트로픽, 클로드의 암호 해독 연구 차단! 🔒",
-        "summary": "앤트로픽이 자사 AI 모델 클로드가 암호 해독 연구에 사용되는 것을 막기 위해 사용 정책을 업데이트했습니다.",
-        "content": "최근 AI 모델들이 암호 해독의 취약점을 발견하는 사례가 늘면서, 앤트로픽은 클로드가 '현재 사용되는 암호 체계, 차세대 양자내성 암호, 보안 통신 프로토콜 설계 등을 무력화하는 새로운 방법'을 연구하는 데 사용되는 것을 금지했습니다. 인터넷 보안의 근간을 지키려는 노력으로 보이네요. 👏",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "tags": [
-          "AI보안",
-          "암호화",
-          "앤트로픽",
-          "연구"
-        ]
-      },
-      {
-        "title": "Canva, 새로운 AI 에이전트 'Cora' 출시! 디자인 작업의 미래? 🎨",
-        "summary": "Canva가 플랫폼 전반에 걸쳐 디자인 작업을 지원하는 새로운 AI 에이전트 'Cora'를 선보였습니다.",
-        "content": "Canva의 새로운 AI 에이전트 'Cora'는 프레젠테이션, 문서, 소셜 미디어 게시물, 비디오 등 다양한 디자인 결과물을 생성할 수 있다고 합니다. 사용자의 프롬프트에 따라 디자인을 수정하거나 Canva 에디터에서 직접 편집도 가능하다고 하니, 앞으로 디자인 작업이 얼마나 쉬워질지 기대됩니다! ✨",
-        "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-        "tags": [
-          "AI에이전트",
-          "디자인",
-          "Canva",
-          "창작"
-        ]
-      },
-      {
-        "title": "구글, 커스텀 스타일 가능한 '나노 바나나 3' 이미지 생성기 공개! 🍌",
-        "summary": "구글이 Gemini 앱에 새로운 AI 이미지 생성 모델 '나노 바나나 3'를 공개하며, 커스텀 스타일 기능을 추가했습니다.",
-        "content": "이제 사용자는 자신만의 스타일을 만들어서 이미지 생성에 적용할 수 있습니다. 객체 편집, 텍스트 색상 및 폰트 변경, 투명 배경 처리 등 포토샵이나 Canva 같은 전문 편집 도구에서나 가능했던 기능들을 AI 이미지 생성기에 담아냈다고 합니다. AI 이미지 생성의 새로운 기준이 될 수 있을까요? 🤩",
-        "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0%2C2.5648728292278%2C100%2C94.870254341544&w=1200",
-        "tags": [
-          "AI이미지",
-          "구글",
-          "Gemini",
-          "커스텀"
-        ]
-      },
-      {
-        "title": "Nvidia 칩 밀수 혐의로 미국 법무부 기소! 칩 전쟁의 서막? 💥",
-        "summary": "미국 법무부가 Nvidia의 고성능 AI 칩을 중국으로 불법 밀수하려 한 혐의로 3명을 기소했습니다.",
-        "content": "중국 기업 임원이 Nvidia GPU를 중국으로 빼돌리는 데 관여했다는 혐의입니다. 이는 단순히 칩을 빼돌린 것을 넘어, 국가 안보와 기술 패권을 둘러싼 복잡한 지정학적 갈등으로 비화될 가능성도 있습니다. 앞으로 Nvidia 칩의 향방과 관련 기업들의 움직임이 더욱 주목받을 것 같습니다. 🇺🇸🇨🇳",
-        "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-        "source": "The Verge AI",
-        "og_image": null,
-        "tags": [
-          "Nvidia",
-          "AI칩",
-          "밀수",
-          "미국법무부",
-          "지정학"
-        ]
-      },
-      {
-        "title": "Perplexity, OpenAI 모델로 AI 검색 엔진 강화! 🚀",
-        "summary": "Perplexity가 OpenAI의 GPT-6 Astra 및 GPT-6 Sol 모델을 활용하여 AI 검색 기능을 강화하고 있습니다.",
-        "content": "Perplexity는 OpenAI의 강력한 모델들을 통해 복잡한 작업을 수행하고, Codex와 Daybreak를 활용하여 소프트웨어 개발까지 진행하고 있다고 합니다. OpenAI 기술을 통해 사용자 경험을 향상시키려는 노력은 앞으로도 계속될 것으로 보입니다. AI 검색의 미래가 궁금해지네요! 💡",
-        "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-        "source": "OpenAI News",
-        "og_image": null,
-        "tags": [
-          "AI검색",
-          "Perplexity",
-          "OpenAI",
-          "GPT"
-        ]
-      },
-      {
-        "title": "Millennium, OpenAI 모델 및 전문성 접근 확대! 🤝",
-        "summary": "Millennium이 OpenAI와의 다년간 계약을 통해 ChatGPT와 Codex 등 OpenAI 모델에 대한 접근을 확대합니다.",
-        "content": "이는 금융 투자 분야에서 AI 활용의 가능성을 보여주는 사례입니다. OpenAI 엔지니어들이 Millennium 팀과 계속 협력할 예정이라고 하니, 금융 분야의 혁신이 기대됩니다. AI가 금융 시장을 어떻게 변화시킬지 지켜봐야겠어요! 💰",
-        "link": "https://openai.com/index/millennium-expands-openai-access",
-        "source": "OpenAI News",
-        "og_image": null,
-        "tags": [
-          "AI",
-          "금융",
-          "OpenAI",
-          "Millennium"
-        ]
-      },
-      {
-        "title": "OpenAI, 취약점 대응에 Codex 활용! 🛡️",
-        "summary": "OpenAI가 소프트웨어 보안 취약점 대응에 Codex를 활용하여 위험 평가 및 방어 테스트를 수행하고 있습니다.",
-        "content": "Codex는 패치 배포 전에 취약점을 평가하고 시스템 방어력을 테스트하는 데 사용된다고 합니다. 이는 AI가 단순히 새로운 것을 만드는 것을 넘어, 기존 시스템의 보안을 강화하는 데에도 중요한 역할을 할 수 있음을 보여줍니다. AI가 우리의 디지털 세상을 더욱 안전하게 만들 수 있을까요? 🔒",
-        "link": "https://openai.com/index/vulnerability-response-with-ai",
-        "source": "OpenAI News",
-        "og_image": null,
-        "tags": [
-          "AI보안",
-          "OpenAI",
-          "Codex",
-          "취약점"
-        ]
-      },
-      {
-        "title": "Hugging Face, 'Beam' 오픈 모델 공개! 빔을 쏘듯 자유롭게! 💡",
-        "summary": "Hugging Face가 소유, 맞춤 설정 및 확장이 가능한 500B 오픈 모델 'Beam'을 선보였습니다.",
-        "content": "Beam은 개발자들이 자유롭게 사용하고 수정할 수 있는 오픈 소스 모델로, AI 생태계의 다양성을 더욱 풍부하게 만들 것으로 기대됩니다. 오픈 모델의 발전이 앞으로 AI 기술 발전에 어떤 영향을 미칠지 흥미롭습니다. 🌟",
-        "link": "https://huggingface.co/blog/reflection-beam",
-        "source": "Hugging Face Blog",
-        "og_image": null,
-        "tags": [
-          "오픈소스",
-          "AI모델",
-          "HuggingFace",
-          "Beam"
-        ]
-      },
-      {
-        "title": "Hugging Face, Meta의 'Muse Spark Open' 공개! 🎇",
-        "summary": "Meta에서 개발한 오픈 가중치 멀티모달 혼합 전문가 모델 'Muse Spark Open'이 Hugging Face를 통해 공개되었습니다.",
-        "content": "이는 다양한 종류의 데이터를 이해하고 처리할 수 있는 강력한 멀티모달 AI 모델로, AI 연구 및 개발에 새로운 가능성을 열어줄 것으로 보입니다. Meta의 AI 기술력이 오픈 소스로 공개된다는 점이 인상적이네요! ✨",
-        "link": "https://huggingface.co/blog/meta-muse-spark-open",
-        "source": "Hugging Face Blog",
-        "og_image": null,
-        "tags": [
-          "AI모델",
-          "멀티모달",
-          "Meta",
-          "HuggingFace",
-          "오픈소스"
-        ]
-      },
-      {
-        "title": "로컬 AI 속도전: GreenCube, 185개 GPU & 10개 PC로 LLM 속도 측정! ⚡",
-        "summary": "GreenCube가 185개의 GPU와 10대의 홈 PC를 사용하여 로컬 AI 환경에서의 LLM 속도를 측정하는 지표를 공개했습니다.",
-        "content": "이는 개인 사용자나 소규모 팀도 로컬 환경에서 LLM 성능을 측정하고 비교할 수 있는 중요한 기준을 제공합니다. AI 기술이 점점 더 개인화되고 접근 가능해지고 있음을 보여주는 흥미로운 소식이네요! 💻",
-        "link": "https://greencube.app/local-ai-index",
-        "source": "Hacker News (LLM)",
-        "og_image": null,
-        "tags": [
-          "로컬AI",
-          "LLM",
-          "GreenCube",
-          "벤치마크"
-        ]
-      },
-      {
-        "title": "X_match: LLM KV 캐시 프루닝으로 T4 GPU 속도 8.6배 향상! 🚀",
-        "summary": "X_match 기술이 LLM의 KV 캐시 프루닝을 통해 T4 GPU에서 8.6배의 속도 향상을 달성했습니다.",
-        "content": "이는 LLM의 효율성을 극대화하는 중요한 기술 발전으로, 더욱 빠르고 효율적인 AI 서비스 제공에 기여할 것으로 보입니다. LLM의 성능을 좌우하는 최적화 기술에 대한 흥미로운 접근 방식입니다! 💡",
-        "link": "https://github.com/GetRektScrub69/X_MATCH",
-        "source": "Hacker News (LLM)",
-        "og_image": null,
-        "tags": [
-          "LLM",
-          "최적화",
-          "GPU",
-          "X_match"
-        ]
-      },
-      {
-        "title": "LLM을 위한 안전한 라우터 & 방화벽 등장! 🔒",
-        "summary": "LLM 플릿을 위한 공식적으로 검증된 안전한 온라인 라우터와 방화벽이 개발되었습니다.",
-        "content": "이 기술은 LLM 시스템의 보안을 강화하여 잠재적인 공격으로부터 보호하는 데 중요한 역할을 할 것입니다. AI 시스템의 안전한 운영을 위한 필수적인 발전이라고 볼 수 있겠네요. 🛡️",
-        "link": "https://github.com/amazedsaint/runl/",
-        "source": "Hacker News (LLM)",
-        "og_image": null,
-        "tags": [
-          "AI보안",
-          "LLM",
-          "네트워크",
-          "방화벽"
-        ]
-      },
-      {
-        "title": "Mesh-LLM: 분산 LLM 추론으로 이기종 장치 통합! 🌐",
-        "summary": "Mesh-LLM은 이기종 장치 간에 분산 LLM 추론을 가능하게 하는 혁신적인 기술입니다.",
-        "content": "이는 다양한 컴퓨팅 자원을 활용하여 LLM 성능을 극대화하고, 더욱 유연하고 확장 가능한 AI 시스템 구축을 가능하게 합니다. AI의 분산 컴퓨팅 시대가 성큼 다가온 것 같습니다! 💻📱",
-        "link": "https://github.com/Mesh-LLM/mesh-llm",
-        "source": "Hacker News (LLM)",
-        "og_image": null,
-        "tags": [
-          "LLM",
-          "분산컴퓨팅",
-          "Mesh-LLM",
-          "이기종"
-        ]
-      },
-      {
-        "title": "AI 기반 학습 도구 등장! 📚",
-        "summary": "AI의 도움을 받아 학습 경험을 혁신할 수 있는 새로운 학습 도구가 소개되었습니다.",
-        "content": "이 도구는 AI를 활용하여 학습 콘텐츠를 개인화하고, 학습 효율성을 높이는 데 초점을 맞추고 있습니다. AI가 교육 분야에 미치는 영향이 점점 더 커지고 있음을 보여주는 사례입니다. 🍎",
-        "link": "https://schatzberg.xyz/projects/learn-vault/",
-        "source": "Hacker News (LLM)",
-        "og_image": null,
-        "tags": [
-          "AI",
-          "교육",
-          "학습도구",
-          "LLM"
-        ]
-      },
-      {
-        "title": "JAZ: 비용 효율적인 LLM 에이전트를 위한 파이썬 프레임워크! 🐍",
-        "summary": "JAZ는 비용 효율적인 LLM 에이전트 개발을 위한 미니멀리스트 오픈소스 파이썬 프레임워크입니다.",
-        "content": "이 프레임워크를 통해 개발자들은 보다 쉽고 저렴하게 강력한 LLM 에이전트를 구축할 수 있습니다. AI 개발의 진입 장벽을 낮추는 좋은 시도네요! 👍",
-        "link": "https://jaz-lang.ai/",
-        "source": "Hacker News (LLM)",
-        "og_image": null,
-        "tags": [
-          "AI에이전트",
-          "LLM",
-          "JAZ",
-          "파이썬",
-          "프레임워크"
-        ]
-      }
-    ],
+    "hype_check": [],
     "tech_deep_dive": [
       {
-        "title": "Hugging Face, Harness Adapters로 모델 성능 및 비용 최적화! ⚙️",
-        "summary": "Hugging Face의 Harness Adapters를 사용하면 기존 모델을 쉽게 적응시켜 성능을 향상시키고 비용을 절감할 수 있습니다.",
-        "content": "이 기술은 다양한 모델에 적용 가능하며, 특정 작업에 맞게 모델을 미세 조정하는 과정을 단순화하여 AI 개발의 효율성을 높입니다. 마치 맞춤형 도구를 만드는 것처럼 말이죠! 🛠️",
-        "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-        "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/harness-adapters-at-scale/thumbnail.png",
+        "title": "챗GPT가 폭력적인 대화를 감지하면 생기는 일",
+        "summary": "오픈AI가 폭력 위험 감지 시 경고 및 계정 일시 정지 등의 강력한 안전장치를 도입했습니다.",
+        "content": "오픈AI가 Moonshot과 손잡고 챗GPT 내에서 폭력 관련 위험 징후를 감지했을 때 더 빠른 개입에 나섭니다. 대화 내 경고 문구를 띄우고 일시적으로 계정을 정지하는 등의 안전장치를 강화하여 잠재적 피해를 예방하겠다는 방침입니다.",
+        "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
         "tags": [
-          "AI모델",
-          "성능최적화",
-          "비용절감",
-          "HuggingFace"
+          "OpenAI",
+          "Safety",
+          "ChatGPT"
         ]
       },
       {
-        "title": "Dharma Field Extractor: 어떤 문서든 JSON 형식으로 구조화! 📄➡️💰",
-        "summary": "Dharma Field Extractor는 다양한 형식의 문서에서 정보를 추출하여 구조화된 JSON 형식으로 변환하는 도구입니다.",
-        "content": "이는 데이터 처리 및 분석 자동화에 매우 유용하며, 복잡한 문서에서 필요한 정보를 신속하게 추출하는 데 도움을 줍니다. 데이터의 홍수 속에서 보물을 찾아내는 느낌이랄까요? 💎",
-        "link": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-        "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/c1ik58RednXjcqrx5s2Fo.png",
+        "title": "마즈다와 오픈AI의 만남, 자동차 디자인을 재정의하다",
+        "summary": "AI 에이전트를 활용해 충돌 시뮬레이션과 공기역학을 테스트하는 마즈다의 새로운 시도입니다.",
+        "content": "마즈다와 오픈AI가 Astra를 활용해 자동차 디자인 프로세스를 혁신하고 있습니다. 시뮬레이션을 통해 차량 부품의 충돌 테스트를 진행하고 공기역학을 개선하여 미래 자동차 연구 개발에 적극적으로 활용하는 중입니다.",
+        "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
         "tags": [
-          "데이터추출",
-          "JSON",
-          "자동화",
-          "DharmaAI"
+          "OpenAI",
+          "Automotive",
+          "Astra"
         ]
       },
       {
-        "title": "PyTorch 2.15, MPS 지원 강화! 🚀",
-        "summary": "PyTorch 2.15 버전이 MPS(Metal Performance Shaders) 지원을 개선하여 Apple Silicon 칩에서의 AI 모델 실행 성능을 향상시켰습니다.",
-        "content": "이는 Apple 기기에서 AI 개발 및 실행 속도를 높여줄 것으로 기대됩니다. 맥북 사용자라면 반가운 소식이겠죠? 💻✨",
-        "link": "https://huggingface.co/blog/mps-pytorch-2-15",
-        "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/mps-pytorch-2-15/thumbnail.png",
+        "title": "에이전틱 AI 파운데이션에 기부된 에이전트 스킬들",
+        "summary": "앤스로픽이 에이전트 생태계 확장을 위해 핵심 기술을 기부했습니다.",
+        "content": "앤스로픽이 에이전트 스킬 관련 자산을 에이전틱 AI 파운데이션(Agentic AI Foundation)에 기부하기로 결정했습니다. AI 에이전트의 발전과 표준화를 위한 오픈소스 진영과의 협력이 한층 더 가속화될 것으로 기대됩니다.",
+        "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
         "tags": [
-          "PyTorch",
-          "MPS",
-          "AI개발",
-          "Apple"
+          "Anthropic",
+          "AgenticAI",
+          "Foundation"
         ]
       },
       {
-        "title": "TorchNeuron, AWS Trainium에서 HF 모델 실행 간편화! ⚡",
-        "summary": "TorchNeuron을 통해 Hugging Face 모델을 AWS Trainium에서 더욱 쉽게 실행할 수 있게 되었습니다.",
-        "content": "이는 클라우드 기반 AI 모델 훈련 및 배포를 간소화하여 개발자들이 더 빠르고 효율적으로 작업할 수 있도록 돕습니다. 클라우드 AI 환경 구축이 한결 쉬워졌네요! ☁️",
-        "link": "https://huggingface.co/blog/hf-torchneuron",
-        "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/hf-torchneuron/thumbnail.png",
+        "title": "Git 기반의 LLM 위키, FolioWiki 등장",
+        "summary": "코딩 에이전트 팀을 위해 마크다운과 Git을 결합한 실시간 위키 서비스가 나왔습니다.",
+        "content": "코딩 에이전트와 함께 일하는 개발 팀을 위해 설계된 새로운 위키 툴인 FolioWiki가 소개되었습니다. 모든 페이지와 화이트보드가 Git 저장소의 파일로 관리되며, Claude Code 같은 코딩 에이전트와 실시간으로 연동되어 편집할 수 있어 매우 유용합니다.",
+        "link": "https://github.com/evergreen-it-dev/folio",
+        "source": "Hacker News (LLM)",
+        "og_image": "https://opengraph.githubassets.com/cee87a76f065b8230f1dcaf072743f451eb6d692272e5326799aaa664d2c967c/evergreen-it-dev/folio",
         "tags": [
-          "AI모델",
-          "AWS",
-          "TorchNeuron",
-          "클라우드"
-        ]
-      },
-      {
-        "title": "LLM, 임상 안전성, 공감 능력, 추종성 평가 프레임워크 등장! 🏥",
-        "summary": "의료 분야에서 LLM의 임상 안전성, 공감 능력, 추종성을 평가하는 새로운 프레임워크가 개발되었습니다.",
-        "content": "이 연구는 LLM이 의료 분야에 안전하고 효과적으로 적용될 수 있도록 정확한 평가 방법을 제시합니다. 의료 AI의 신뢰성을 높이는 데 중요한 역할을 할 것으로 기대됩니다. 🩺",
-        "link": "https://arxiv.org/abs/2612.11759",
-        "source": "arXiv cs.AI",
-        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "tags": [
+          "HackerNews",
           "LLM",
-          "의료AI",
-          "안전성",
-          "평가"
+          "Git",
+          "Workspace"
         ]
       },
       {
-        "title": "AI 에이전트, 하드웨어 모델 검증 속으로! 칩 설계의 미래? 💡",
-        "summary": "AI 에이전트가 하드웨어 모델 검증에 사용되어, 설계 프로세스의 효율성을 높일 가능성을 보여줍니다.",
-        "content": "이 연구는 AI 에이전트가 복잡한 하드웨어 설계를 검증하는 데 어떻게 도움을 줄 수 있는지 탐구하며, 칩 설계 분야의 혁신을 예고합니다. AI가 설계 분야까지 진출하다니, 정말 놀랍네요! 😮",
-        "link": "https://arxiv.org/abs/2612.11765",
-        "source": "arXiv cs.AI",
-        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "title": "LLM API 가격 역사와 비용 계산기",
+        "summary": "452개 모델의 과거 가격 변동 기록을 담은 API 비용 계산기입니다.",
+        "content": "시중에 출시된 수많은 LLM API의 가격 변동 내역을 추적하고 비교할 수 있는 계산기 툴입니다. 총 452개 모델의 데이터가 날짜별 가격 역사와 함께 제공되어, 프로젝트 예산을 짜는 개발자들에게 가뭄의 단비 같은 도구가 될 것입니다.",
+        "link": "https://3ammarketer.com/data/model-pricing/calculator",
+        "source": "Hacker News (LLM)",
+        "og_image": "https://3ammarketer.com/api/og/ieSiTinX8v3xeyfkckZaCW?title=LLM+API+Cost+Calculator%3A+Monthly+Token+Cost+by+Model",
         "tags": [
-          "AI에이전트",
-          "하드웨어",
-          "칩설계",
-          "검증"
-        ]
-      },
-      {
-        "title": "그래프 기반 AI 에이전트로 전력망 운영 및 유지보수 최적화! ⚡",
-        "summary": "그래프 기반의 멀티모달 AI 에이전트가 전력망 운영 및 유지보수에서 의사 결정 지원의 정확성과 신뢰성을 높입니다.",
-        "content": "이는 전력 인프라의 안전하고 효율적인 운영을 보장하는 데 중요한 역할을 할 수 있습니다. AI가 우리의 필수 사회 기반 시설을 어떻게 지킬 수 있는지 보여주는 사례입니다. 💡",
-        "link": "https://arxiv.org/abs/2612.11766",
-        "source": "arXiv cs.AI",
-        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "tags": [
-          "AI에이전트",
-          "전력망",
-          "유지보수",
-          "그래프"
-        ]
-      },
-      {
-        "title": "IC3의 한계 극복: LLM 에이전트와 함께 하드웨어 모델 검증! 🚀",
-        "summary": "LLM 에이전트를 활용하여 IC3의 하드웨어 모델 검증에서의 한계를 극복하고, 이전에는 증명 불가능했던 속성들을 성공적으로 증명했습니다.",
-        "content": "이는 AI가 복잡한 기술적 문제를 해결하는 데 얼마나 강력한 도구가 될 수 있는지 보여주는 중요한 사례입니다. AI가 과학 및 공학 분야의 난제를 해결하는 데 기여할 것으로 기대됩니다. 🔬",
-        "link": "https://arxiv.org/abs/2612.11771",
-        "source": "arXiv cs.AI",
-        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "tags": [
+          "HackerNews",
           "LLM",
-          "하드웨어",
-          "검증",
-          "AI에이전트"
+          "Pricing",
+          "Tools"
         ]
       },
       {
-        "title": "LLM 결정: 위험 감소와 성공률 유지를 위한 CRDO-AC 아키텍처! ⚖️",
-        "summary": "CRDO-AC 아키텍처는 LLM의 결정을 검토할 때 위험은 줄이고 성공률은 유지하는 새로운 방법을 제시합니다.",
-        "content": "이는 AI 시스템이 더 안전하고 신뢰할 수 있게 의사 결정을 내리도록 돕는 중요한 연구입니다. AI의 안전하고 책임감 있는 사용을 위한 발걸음이네요. ✅",
-        "link": "https://arxiv.org/abs/2612.11820",
-        "source": "arXiv cs.AI",
-        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "title": "애플의 고속 검색 연구로 더 효율적인 RAG 만들기",
+        "summary": "머신러닝 성능을 극대화하여 RAG 시스템의 검색 속도를 대폭 끌어올린 애플의 연구입니다.",
+        "content": "애플 머신러닝 연구팀이 공개한 이 논문은 RAG(검색 증강 생성) 시스템에서 정보 검색 속도를 획기적으로 줄이는 방법을 다룹니다. 더 빠르고 효율적인 검색을 통해 방대한 데이터 속에서도 필요한 맥락을 정확하게 짚어내는 성능을 보여줍니다.",
+        "link": "https://machinelearning.apple.com/research/faster-retrieval",
+        "source": "Hacker News (RAG)",
+        "og_image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
         "tags": [
-          "LLM",
-          "AI안전",
-          "의사결정",
-          "아키텍처"
+          "Apple",
+          "RAG",
+          "MachineLearning"
         ]
       },
       {
-        "title": "작은 AI 모델, 거대한 LLM보다 안전하다고? YPipe 플랫폼의 놀라운 비밀! 😲",
-        "summary": "YPipe 플랫폼의 0.8B 소형 언어 모델이 70B-671B 모델보다 안전 가드레일에서 더 뛰어난 성능을 보여주었습니다.",
-        "content": "이는 단순히 모델 크기가 크다고 해서 안전성이 보장되는 것이 아니며, 신경-기호 통합 AI와 같은 새로운 접근 방식이 중요하다는 것을 시사합니다. AI 안전성에 대한 고정관념을 깨는 흥미로운 결과입니다! 🤯",
-        "link": "https://arxiv.org/abs/2612.11826",
-        "source": "arXiv cs.AI",
-        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "tags": [
-          "AI안전",
-          "소형모델",
-          "YPipe",
-          "신경-기호"
-        ]
-      },
-      {
-        "title": "스스로 발전하는 AI 에이전트: PESCO-RSI 아키텍처 공개! 🌟",
-        "summary": "PESCO-RSI는 스스로 발전하는 AI 에이전트 아키텍처로, 엄격한 검증 절차를 통해 안정성을 보장합니다.",
-        "content": "이 기술은 AI가 스스로 성능을 개선하면서도 안전성을 유지할 수 있도록 설계되어, AI의 지속적인 발전 가능성을 보여줍니다. 마치 AI가 스스로를 업그레이드하는 것 같네요! 🤖✨",
-        "link": "https://arxiv.org/abs/2612.11856",
-        "source": "arXiv cs.AI",
+        "title": "EU, AI 에이전트로 인한 부당 해고 방지 법안 추진",
+        "summary": "자동화된 AI 에이전트가 노동자의 해고 결정에 개입하는 것을 막기 위한 움직임이 시작되었습니다.",
+        "content": "유럽연합(EU)이 AI 에이전트로 인해 근로자가 일자리를 잃는 사태를 원천 차단하기 위한 규제 마련에 나섰습니다. 기술이 고도화됨에 따라 노동자의 권익을 보호하고 AI 판사의 무분별한 결정을 제어하려는 제도적 장치가 주목받고 있습니다.",
+        "link": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
+        "source": "Hacker News (AI agents)",
         "og_image": null,
         "tags": [
-          "AI에이전트",
-          "자기개선",
-          "PESCO-RSI",
-          "안정성"
+          "EU",
+          "AIAgents",
+          "Regulation"
         ]
       },
       {
-        "title": "AI, 드론 조종할 수 있을까? AeroLab 벤치마크 공개! 🚁",
-        "summary": "AeroLab 벤치마크는 LLM이 드론을 얼마나 잘 조종할 수 있는지 평가하며, 현재 LLM은 복잡한 항행에서 한계를 보인다는 것을 보여줍니다.",
-        "content": "LLM은 임무 분해 및 지상 장면 인식에는 뛰어나지만, 실시간 적응형 항행에서는 어려움을 겪는다고 합니다. AI와 물리적 세계의 상호작용에 대한 흥미로운 연구입니다. 🗺️",
-        "link": "https://arxiv.org/abs/2612.11870",
-        "source": "arXiv cs.AI",
-        "og_image": null,
+        "title": "구글, 업무용 제미니 AI 에이전트 글로벌 출시",
+        "summary": "구글 워크스페이스와 연동되어 업무를 알아서 척척 해내는 제미니 에이전트가 출시되었습니다.",
+        "content": "구글이 이메일, 문서, 캘린더 등 구글 워크스페이스 전반을 아우르며 업무를 수행하는 제미니 AI 에이전트를 전 세계에 정식 출시했습니다. 사용자가 직접 특정 기능을 수행하는 맞춤형 '미니(Minis)' 에이전트를 만들 수도 있어 생산성 향상이 기대됩니다.",
+        "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Google",
+          "Gemini",
+          "Productivity"
+        ]
+      },
+      {
+        "title": "엔비디아 젠슨 황 CEO, 연봉 1달러로 삭감",
+        "summary": "회사의 실적 및 비즈니스 경고 발표와 함께 CEO의 급여가 상징적인 1달러로 조정되었습니다.",
+        "content": "엔비디아가 미국 증권거래위원회(SEC) 공시를 통해 젠슨 황 CEO의 급여를 회계연도 말까지 1달러로 줄인다고 발표했습니다. 수출 규제 및 중국 시장 판매 등 비즈니스 전반의 경고 메시지가 이어지는 가운데 나온 파격적인 행보입니다.",
+        "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+        "source": "TechCrunch AI",
+        "og_image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800",
+        "tags": [
+          "Nvidia",
+          "JensenHuang",
+          "Business"
+        ]
+      },
+      {
+        "title": "생각보다 빨리 식어가는 AI의 제브론 역설",
+        "summary": "막대한 AI 인프라 투자를 정당화해왔던 제브론 역설의 효과가 약화 조짐을 보이고 있습니다.",
+        "content": "시타델 증권과 램프(Ramp)의 최근 연구에 따르면, 그동안 AI 인프라 지출 붐을 설명하던 '제브론 역설(효율성 향상이 오히려 전체 소비 증가를 유발하는 현상)'에 균열이 가고 있습니다. 폭발적인 수요 증가세가 기업들의 실제 투자 수익과 맞물려 새로운 국면을 맞이하고 있습니다.",
+        "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+        "source": "TechCrunch AI",
+        "og_image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816",
         "tags": [
           "AI",
-          "드론",
-          "AeroLab",
-          "LLM",
-          "벤치마크"
+          "JevonsParadox",
+          "Economics"
         ]
       },
       {
-        "title": "그래프 기반 모델링으로 상수도망 누수 감지 및 분석! 💧",
-        "summary": "그래프 신호 처리 프레임워크를 활용하여 상수도망의 압력 신호를 복원하고, 누수 감지 및 분석의 정확도를 높입니다.",
-        "content": "이 기술은 센서 데이터만으로도 복잡한 네트워크의 상태를 정확하게 추정하고, 각 지역의 특성을 분석하여 효율적인 관리를 가능하게 합니다. 우리 생활과 밀접한 인프라의 스마트화를 보여주네요! 🏙️",
-        "link": "https://arxiv.org/abs/2612.11929",
+        "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+        "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limite…",
+        "content": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, global SDR, spectral distances, and CLAP-based Fr\\'echet Audio Distance (FAD). Statistical comparisons employed paired Wilcoxon signed-rank tests with Holm correction and bootstrap confidence intervals. NeuralSound achieved higher scores on most objective metrics, with median paired SI-SDR improvements of 0.51 dB for vocals (95% CI: [0.31, 0.67]; 39/50 tracks) and 0.…",
+        "link": "https://arxiv.org/abs/2612.13797",
         "source": "arXiv cs.AI",
         "og_image": null,
         "tags": [
-          "그래프",
-          "상수도망",
-          "누수감지",
-          "AI"
+          "논문",
+          "arXiv"
         ]
       },
       {
-        "title": "NeuralOS: 신경망 모델의 '가중치 프로그램'을 정확하게 제거하는 기술! 💡",
-        "summary": "NeuralOS는 신경망에 설치된 '가중치 프로그램'을 정확하고 결정론적으로 제거할 수 있는 런타임을 제안합니다.",
-        "content": "이는 AI 모델의 모듈성을 높이고, 이전 프로그램의 영향을 제거하여 모델의 일관성을 유지하는 데 중요한 역할을 합니다. AI 모델 관리의 새로운 가능성을 열어줄 기술입니다. 🧠",
-        "link": "https://arxiv.org/abs/2612.11933",
+        "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+        "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a res…",
+        "content": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision problem under uncertainty about what a reader knows, with the outcome fixed first: the active time needed to reach a stated quality, unaided, at a delay, on changed problems. Thirteen elementary propositions give conditional bounds. On eight published proof graphs with simulated readers, a system asks ten questions, then teaches or skips each unit. When its model of readers fits, it has about 70 percent of the saving of a tutor who knows the reader's state, 15…",
+        "link": "https://arxiv.org/abs/2612.13798",
         "source": "arXiv cs.AI",
         "og_image": null,
         "tags": [
-          "AI모델",
-          "신경망",
-          "NeuralOS",
-          "관리"
+          "논문",
+          "arXiv"
         ]
       },
       {
-        "title": "상태 공간 모델(SSM)의 통계적 복잡성 분석! 📊",
-        "summary": "선택적 상태 공간 모델(SSM)의 통계적 동작을 분석하고, 모델의 깊이와 성능 간의 관계를 규명하는 연구입니다.",
-        "content": "이는 SSM의 이론적 이해를 심화시키고, 향후 더 효율적이고 강력한 모델 개발에 기여할 것으로 보입니다. AI 모델의 내부 작동 방식에 대한 깊이 있는 탐구네요! 🧐",
-        "link": "https://arxiv.org/abs/2612.11727",
-        "source": "arXiv cs.LG",
+        "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+        "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is t…",
+        "content": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on GaussianCopula itself remains competitive on quality and runtime across many datasets.",
+        "link": "https://arxiv.org/abs/2612.13814",
+        "source": "arXiv cs.AI",
         "og_image": null,
         "tags": [
-          "AI모델",
-          "SSM",
-          "통계",
-          "연구"
-        ]
-      },
-      {
-        "title": "LED-ML: LLM 내부의 에너지 소모를 시각화하는 도구! 💡",
-        "summary": "LED-ML은 LLM의 레이어별 에너지 소모를 시각화하여 모델의 내부 작동 방식을 이해하는 데 도움을 줍니다.",
-        "content": "이는 AI 모델의 효율성 개선 및 디버깅에 유용한 정보를 제공하며, AI 기술의 지속 가능한 발전을 위한 중요한 연구입니다. AI의 '먹는' 에너지를 눈으로 볼 수 있다니 신기하네요! ⚡",
-        "link": "https://arxiv.org/abs/2612.11729",
-        "source": "arXiv cs.LG",
-        "og_image": null,
-        "tags": [
-          "LLM",
-          "에너지효율",
-          "시각화",
-          "LED-ML"
-        ]
-      },
-      {
-        "title": "분위기 기반 도시 탐색: VibeMap으로 도시의 '느낌'을 발견하세요! 🌆",
-        "summary": "VibeMap은 도시의 분위기(vibe)를 시각화하고 탐색하는 시스템으로, 사용자의 의도와 장소의 경험적 품질을 연결합니다.",
-        "content": "이 시스템은 텍스트와 이미지를 결합하여 도시 공간을 더 풍부하고 직관적으로 탐색할 수 있게 하며, 도시 탐험의 새로운 방식을 제시합니다. 도시의 숨겨진 매력을 발견하는 듯한 느낌이네요! ✨",
-        "link": "https://arxiv.org/abs/2612.11730",
-        "source": "arXiv cs.LG",
-        "og_image": null,
-        "tags": [
-          "AI",
-          "도시탐색",
-          "VibeMap",
-          "데이터시각화"
-        ]
-      },
-      {
-        "title": "물리 정보 기반 단위 정규화 임베딩으로 고장 진단 정확도 향상! 🔧",
-        "summary": "물리 정보와 단위 정규화 임베딩을 결합하여 진동 및 음향 신호를 분석, 유도 전동기의 고장 진단 정확도를 높이는 방법이 제안되었습니다.",
-        "content": "이 연구는 다양한 센서 데이터를 통합하고 물리적 원리에 기반하여 고장을 정확하게 진단하는 방법을 제시하며, 산업 현장의 안전과 효율성을 높이는 데 기여할 것입니다. ⚙️",
-        "link": "https://arxiv.org/abs/2612.11731",
-        "source": "arXiv cs.LG",
-        "og_image": null,
-        "tags": [
-          "AI",
-          "고장진단",
-          "센서",
-          "물리정보"
+          "논문",
+          "arXiv"
         ]
       }
     ],
     "watch_this": [
       {
-        "title": "OpenAI-Compatible APIs Explained",
-        "channel": "MSI Shariful",
-        "link": "https://www.youtube.com/watch?v=Jf-D-CNsILY",
-        "thumbnail": "https://i.ytimg.com/vi/Jf-D-CNsILY/mqdefault.jpg",
-        "description": "OpenAI와 호환되는 API가 무엇이며, 어떻게 작동하는지 쉽고 명확하게 설명합니다. OpenAI API를 사용하거나 유사한 서비스를 구축하려는 분들에게 필수적인 영상입니다."
+        "title": "Everything You Need to Know About Coding with AI // NOT vibe coding",
+        "channel": "ForrestKnight",
+        "link": "https://www.youtube.com/watch?v=5fhcklZe-qE",
+        "thumbnail": "https://i.ytimg.com/vi/5fhcklZe-qE/mqdefault.jpg",
+        "description": "단순히 느낌대로 코딩하는 '바이브 코딩'을 넘어, AI와 함께 체계적으로 코딩하는 방법에 대해 모든 것을 알려드립니다."
       },
       {
-        "title": "Self‑Host an OpenAI‑Compatible AI in 10 Minutes (NIM)",
-        "channel": "AI Shorts Factory",
-        "link": "https://www.youtube.com/watch?v=V6LAKnZq7hg",
-        "thumbnail": "https://i.ytimg.com/vi/V6LAKnZq7hg/mqdefault.jpg",
-        "description": "NIM이라는 도구를 사용하여 단 10분 만에 OpenAI와 호환되는 AI 시스템을 직접 설치하는 방법을 안내합니다. 로컬 환경에서 AI를 구축하고 싶은 분들에게 매우 유용한 튜토리얼입니다."
+        "title": "My AI Coding Workflow That Actually Works",
+        "channel": "Chris Titus Tech",
+        "link": "https://www.youtube.com/watch?v=wcRR5P0S2Us",
+        "thumbnail": "https://i.ytimg.com/vi/wcRR5P0S2Us/mqdefault.jpg",
+        "description": "실무 개발자 크리스 티투스가 직접 사용하는, 실제 작동하는 확실한 AI 코딩 워크플로우를 전격 공개합니다."
+      },
+      {
+        "title": "mattpocock/skills: A complete AI Coding workflow, end-to-end",
+        "channel": "Matt Pocock",
+        "link": "https://www.youtube.com/watch?v=M6mYodf0dJM",
+        "thumbnail": "https://i.ytimg.com/vi/M6mYodf0dJM/mqdefault.jpg",
+        "description": "유명 개발자 맷 포코크가 제안하는 엔드투엔드 AI 코딩 스킬과 워크플로우를 완벽하게 파헤쳐봅니다."
+      },
+      {
+        "title": "AI-Assisted Coding Tutorial – OpenClaw, GitHub Copilot, Claude Code, CodeRabbit, Gemini CLI",
+        "channel": "freeCodeCamp.org",
+        "link": "https://www.youtube.com/watch?v=wlpBCazAY9Q",
+        "thumbnail": "https://i.ytimg.com/vi/wlpBCazAY9Q/mqdefault.jpg",
+        "description": "GitHub Copilot부터 Claude Code, Gemini CLI까지 주요 AI 코딩 툴을 활용하는 방법을 다룬 종합 튜토리얼입니다."
+      },
+      {
+        "title": "Spec-Driven Development: AI Assisted Coding Explained",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=mViFYTwWvcM",
+        "thumbnail": "https://i.ytimg.com/vi/mViFYTwWvcM/mqdefault.jpg",
+        "description": "명세 주도 개발(Spec-Driven Development)이란 무엇이며, AI 시대에 코딩 보조 툴과 어떻게 결합되는지 설명합니다."
+      },
+      {
+        "title": "How I Code With AI Agents (Spec-Driven Development)",
+        "channel": "Owain Lewis",
+        "link": "https://www.youtube.com/watch?v=RhaF4LVAVng",
+        "thumbnail": "https://i.ytimg.com/vi/RhaF4LVAVng/mqdefault.jpg",
+        "description": "오와인 루이스가 AI 에이전트를 활용해 스펙 기반으로 코드를 작성하고 관리하는 실전 노하우를 공유합니다."
+      },
+      {
+        "title": "Prompt to Production: The Future of AI Code Workflows",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=bs1qPy_CWkM",
+        "thumbnail": "https://i.ytimg.com/vi/bs1qPy_CWkM/mqdefault.jpg",
+        "description": "프롬프트 입력 단계에서 실제 서비스 배포(Production)에 이르기까지 AI 코드 워크플로우의 미래를 조망합니다."
+      },
+      {
+        "title": "EXACTLY How I Code With AI - FULL WORKFLOW (NOT vibe coding)",
+        "channel": "Internet Made Coder",
+        "link": "https://www.youtube.com/watch?v=UzLY4kvjklI",
+        "thumbnail": "https://i.ytimg.com/vi/UzLY4kvjklI/mqdefault.jpg",
+        "description": "대충 감으로 코딩하는 바이브 코딩과 결별하고, 생산성을 극대화하는 풀 AI 코딩 워크플로우의 정석을 보여줍니다."
       }
     ]
   }
