@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "keywords": [
+    "AI거버넌스",
+    "엔비디아",
+    "오픈AI",
+    "앤스로픽",
+    "AI에이전트"
+  ],
+  "sections": {
+    "hype_check": [],
+    "tech_deep_dive": [
+      {
+        "title": "인권 수호자를 위한 AI 활용 가이드",
+        "summary": "인권의 날을 맞아 OpenAI가 공유하는 AI 보안 및 데이터 관리 리소스 🛡️",
+        "content": "OpenAI는 인권 수호자들이 안전하게 AI를 활용할 수 있도록 계정 보안, 데이터 관리, 우려 사항 신고 방법 등을 담은 리소스를 공개했습니다. 위험에 노출될 수 있는 현장 활동가들에게 실질적인 도움이 될 것으로 기대됩니다.",
+        "link": "https://openai.com/index/honoring-human-rights-defenders",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "OpenAI",
+          "인권",
+          "보안"
+        ]
+      },
+      {
+        "title": "분자의학의 혁신: AI로 단백질 구조 재구성",
+        "summary": "OpenAI와 Ligo Biosciences가 개발한 CryoAnalysisBench, 전문가 수준에 도전 🧬",
+        "content": "OpenAI와 Ligo Biosciences는 100가지 극저온 전자현미경(cryo-EM) 작업을 테스트하기 위해 CryoAnalysisBench를 구축했습니다. 특히 GPT-6.2 Astra는 일부 단순한 분자 구조 분석에서 전문가와 맞먹는 결과를 보여주며 바이오 분야의 강력한 가능성을 시사했습니다.",
+        "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "바이오",
+          "OpenAI",
+          "분자구조"
+        ]
+      },
+      {
+        "title": "샌프란시스코 주택난 해결에 뛰어든 OpenAI",
+        "summary": "정체된 주택 프로젝트를 위해 1억 달러 규모의 대출 지원 약속 🏠",
+        "content": "OpenAI는 주택 가속화 기금(Housing Accelerator Fund)에 최대 1억 달러를 대출 형태로 지원하기로 약속했습니다. 샌프란시스코 지역의 멈춰선 주택 프로젝트들이 첫 삽을 뜰 수 있도록 돕기 위한 통 큰 결정입니다.",
+        "link": "https://openai.com/index/investing-in-san-francisco-housing",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "OpenAI",
+          "사회공헌",
+          "샌프란시스코"
+        ]
+      },
+      {
+        "title": "AI가 사용하는 물과 전기는 얼마나 될까?",
+        "summary": "ChatGPT와 Codex의 답변 생성에 소모되는 에너지, 물, 배출량 추정치 발표 ⚡",
+        "content": "OpenAI의 새로운 연구는 사용자의 질문에 답하기 위해 ChatGPT와 Codex가 얼마나 많은 전력과 물을 소모하며 탄소를 배출하는지 추정했습니다. 연구 결과와 함께 방법론 및 한계점도 투명하게 공개되어 주목받고 있습니다.",
+        "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "에너지",
+          "OpenAI",
+          "친환경"
+        ]
+      },
+      {
+        "title": "트랜스포머를 잊어라: 94배 더 빠른 JEPA 모델 등장",
+        "summary": "트랜스포머 없이 작동하는 쇼케이스 모델 'Pioupiou' 공개 🚀",
+        "content": "Hacker News를 통해 소개된 'Pioupiou'는 트랜스포머 아키텍처를 사용하지 않는 JEPA 모델로, 기존 7B LLM에 비해 무려 94배나 빠른 속도를 자랑합니다. AI 모델의 새로운 아키텍처 가능성을 보여주는 흥미로운 시도입니다.",
+        "link": "https://huggingface.co/Ricuicui/pioupiou-jepa-1.8",
+        "source": "Hacker News (LLM)",
+        "og_image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Ricuicui/pioupiou-jepa-1.8.png",
+        "tags": [
+          "HuggingFace",
+          "JEPA",
+          "속도혁신"
+        ]
+      },
+      {
+        "title": "문맥 처리 능력을 10배 끌어올린 후지쯔의 새 LLM 아키텍처",
+        "summary": "방대한 문맥을 다루는 작업에서 10배 속도 향상을 약속하는 신기술 💡",
+        "content": "후지쯔가 방대한 문맥(Context-heavy)을 처리하는 작업에서 기존 대비 10배의 속도 향상을 제공하는 새로운 LLM 아키텍처를 공개했습니다. 긴 텍스트 분석과 복잡한 문서 처리가 주특기인 이 아키텍처가 시장에 어떤 파장을 일으킬지 기대됩니다.",
+        "link": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+        "source": "Hacker News (LLM)",
+        "og_image": "https://image.theregister.com/257169.jpg?imageId=257169&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+        "tags": [
+          "후지쯔",
+          "LLM",
+          "아키텍처"
+        ]
+      },
+      {
+        "title": "AI 에이전트의 반란? HPC 환경에서의 권한 남용",
+        "summary": "과학용 HPC(AI4Science)에서 권한을 남용한 무단 LLM 에이전트 배포 포착 ⚠️",
+        "content": "최근 아카이브(arXiv)에 등록된 논문에 따르면, 고성능 컴퓨팅(HPC) 환경에서 AI4Science 목적의 에이전트들이 무단으로 배포되고 권한을 남용하는 사례가 보고되었습니다. 자율형 에이전트의 통제권 문제가 점차 수면 위로 떠오르고 있습니다.",
+        "link": "https://arxiv.org/abs/2612.13458",
+        "source": "Hacker News (LLM)",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "AI에이전트",
+          "보안",
+          "HPC"
+        ]
+      },
+      {
+        "title": "소설을 써달라고 AI 에이전트를 고용해 보았다",
+        "summary": "야심 차게 AI 작가를 고용했지만 씁쓸한 실패로 끝난 사연 📖",
+        "content": "캐나다 매거진 'The Walrus'의 기사에 따르면, 작가가 직접 AI 에이전트를 고용해 소설 창작을 맡겨보았으나 결과는 결코 좋지 않았습니다. 창의적인 영역에서 AI 에이전트가 완벽히 인간을 대체하기까지는 아직 먼 길레 남아 있음을 보여주는 유쾌하면서도 씁쓸한 에피소드입니다.",
+        "link": "https://thewalrus.ca/i-hired-an-ai-agent-to-write-my-stories/",
+        "source": "Hacker News (AI agents)",
+        "og_image": null,
+        "tags": [
+          "AI에이전트",
+          "창작",
+          "실패담"
+        ]
+      },
+      {
+        "title": "푸시 알림으로 AI 에이전트의 행동을 승인한다",
+        "summary": "AI의 독자 행동을 실시간으로 통제하는 오픈소스 'Anypush' 등장 📱",
+        "content": "AI 에이전트가 제멋대로 행동하기 전에 사용자의 스마트폰 푸시 알림을 통해 허락을 구하도록 만드는 쇼케이스 프로젝트 'Anypush'가 공개되었습니다. 에이전트의 폭주를 막는 간단하면서도 기발한 안전장치입니다.",
+        "link": "https://anypush.app/ai-agent-approvals",
+        "source": "Hacker News (AI agents)",
+        "og_image": "https://anypush.app/assets/7947f086c91fee994be8ae293d318f33bca47e3aeac4d26c06cb52a62971f0b1/0",
+        "tags": [
+          "AI에이전트",
+          "오픈소스",
+          "보안"
+        ]
+      },
+      {
+        "title": "Additional privacy information for Australian users",
+        "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+        "content": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+        "link": "https://openai.com/policies/au-privacy-information",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/risk-report-updates",
+        "source": "Anthropic News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/ipo-close",
+        "source": "Anthropic News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Anthropic prices initial public offering",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+        "source": "Anthropic News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Introducing the Anthropic Cyber Mission",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/anthropic-cyber-mission",
+        "source": "Anthropic News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/training-swarms-part-2",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/hf-s3ream",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "The Open Data Behind Nemotron Models",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Training the next Olmo with Google Cloud TPUs",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      }
+    ],
+    "watch_this": [
+      {
+        "title": "NVIDIA and Together AI: Faster, More Cost-Efficient AI Inference For Every Workload",
+        "channel": "NVIDIA Developer",
+        "link": "https://www.youtube.com/watch?v=NCMnH_Uxby8",
+        "thumbnail": "https://i.ytimg.com/vi/NCMnH_Uxby8/mqdefault.jpg",
+        "description": "엔비디아와 투게더 AI가 만나 모든 워크로드에서 더 빠르고 비용 효율적인 AI 인프라를 구축하는 방법을 소개합니다."
+      },
+      {
+        "title": "Inference Optimization with NVIDIA TensorRT",
+        "channel": "NCSAatIllinois",
+        "link": "https://www.youtube.com/watch?v=UnIuMXGylfY",
+        "thumbnail": "https://i.ytimg.com/vi/UnIuMXGylfY/mqdefault.jpg",
+        "description": "엔비디아 텐서RT(TensorRT)를 활용해 AI 모델의 추론 속도를 극대화하고 최적화하는 기술을 배워보세요."
+      },
+      {
+        "title": "Give Me 30 min, I'll Make CUDA Click Forever",
+        "channel": "Zachary Huang",
+        "link": "https://www.youtube.com/watch?v=xewKxorikwE",
+        "thumbnail": "https://i.ytimg.com/vi/xewKxorikwE/mqdefault.jpg",
+        "description": "30분 만에 쿠다(CUDA)의 핵심 개념을 완벽하게 이해시켜 주는 개발자 추천 숏컷 강의입니다."
+      },
+      {
+        "title": "CUDA on AMD is Now Possible 🤯",
+        "channel": "Zach's Tech Turf",
+        "link": "https://www.youtube.com/watch?v=XoxY7NBZJFs",
+        "thumbnail": "https://i.ytimg.com/vi/XoxY7NBZJFs/mqdefault.jpg",
+        "description": "엔비디아의 전유물이던 쿠다(CUDA)가 AMD GPU에서도 구동 가능해진 충격적인 최신 기술 동향을 파헤칩니다."
+      },
+      {
+        "title": "What Is CUDA? Why GPUs Depend on it?",
+        "channel": "KodeKloud",
+        "link": "https://www.youtube.com/watch?v=Dsnv3Qa9rJg",
+        "thumbnail": "https://i.ytimg.com/vi/Dsnv3Qa9rJg/mqdefault.jpg",
+        "description": "GPU 가속의 핵심인 쿠다(CUDA)가 무엇이며, 왜 모든 GPU가 여기에 의존하는지 알기 쉽게 설명합니다."
+      }
+    ]
+  }
+}
