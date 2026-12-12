@@ -1,277 +1,255 @@
 {
   "schema_version": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "keywords": [
-    "AI거버넌스",
-    "엔비디아",
-    "오픈AI",
-    "앤스로픽",
-    "AI에이전트"
+    "GPT-6.3 Astra",
+    "Mozilla",
+    "vLLM",
+    "Jensen Huang",
+    "AI Agent"
   ],
   "sections": {
     "hype_check": [],
     "tech_deep_dive": [
       {
-        "title": "인권 수호자를 위한 AI 활용 가이드",
-        "summary": "인권의 날을 맞아 OpenAI가 공유하는 AI 보안 및 데이터 관리 리소스 🛡️",
-        "content": "OpenAI는 인권 수호자들이 안전하게 AI를 활용할 수 있도록 계정 보안, 데이터 관리, 우려 사항 신고 방법 등을 담은 리소스를 공개했습니다. 위험에 노출될 수 있는 현장 활동가들에게 실질적인 도움이 될 것으로 기대됩니다.",
-        "link": "https://openai.com/index/honoring-human-rights-defenders",
+        "title": "모질라가 GPT-6 Cyber로 파이어폭스 버그 146개를 잡은 사연 🕵️‍♂️",
+        "summary": "오픈AI의 보안 특화 모델을 활용해 단 3주 만에 파이어폭스 브라우저의 취약점 146개를 발견했습니다.",
+        "content": "모질라의 엔지니어들이 직접 테스트를 주도하며 GPT-6 Cyber의 도움을 받아 엄청난 수의 버그를 찾아냈습니다. AI가 보안 점검의 새로운 지평을 열고 있지만, 최종 수정 전 인간 엔지니어의 검토는 필수적이라는 점을 보여줍니다.",
+        "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
         "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
         "tags": [
           "OpenAI",
-          "인권",
-          "보안"
+          "Mozilla",
+          "Cybersecurity"
         ]
       },
       {
-        "title": "분자의학의 혁신: AI로 단백질 구조 재구성",
-        "summary": "OpenAI와 Ligo Biosciences가 개발한 CryoAnalysisBench, 전문가 수준에 도전 🧬",
-        "content": "OpenAI와 Ligo Biosciences는 100가지 극저온 전자현미경(cryo-EM) 작업을 테스트하기 위해 CryoAnalysisBench를 구축했습니다. 특히 GPT-6.2 Astra는 일부 단순한 분자 구조 분석에서 전문가와 맞먹는 결과를 보여주며 바이오 분야의 강력한 가능성을 시사했습니다.",
-        "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "title": "오픈AI, 네이티브 멀티모달 플래그십 'GPT-6.3 Astra' 전격 공개 🚀",
+        "summary": "오디오와 비디오를 텍스트 변환 없이 직접 이해하는 차세대 초고성능 플래그십 모델이 상륙했습니다.",
+        "content": "더 이상 음성과 영상을 이미지 조각이나 텍스트 전사본으로 쪼개서 처리하지 않습니다. 오디오 톤의 미세한 변화와 시각적 움직임을 동시에 파악하여 테니스 랠리를 완벽히 재구성하는 등 창의적 작업에서 압도적인 성능을 뽐냅니다.",
+        "link": "https://openai.com/index/introducing-gpt-6-3-astra",
         "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+        "og_image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
         "tags": [
-          "바이오",
           "OpenAI",
-          "분자구조"
+          "GPT-6.3 Astra",
+          "Multimodal"
         ]
       },
       {
-        "title": "샌프란시스코 주택난 해결에 뛰어든 OpenAI",
-        "summary": "정체된 주택 프로젝트를 위해 1억 달러 규모의 대출 지원 약속 🏠",
-        "content": "OpenAI는 주택 가속화 기금(Housing Accelerator Fund)에 최대 1억 달러를 대출 형태로 지원하기로 약속했습니다. 샌프란시스코 지역의 멈춰선 주택 프로젝트들이 첫 삽을 뜰 수 있도록 돕기 위한 통 큰 결정입니다.",
-        "link": "https://openai.com/index/investing-in-san-francisco-housing",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
+        "title": "앤스로픽, 모델 지식 추출(Distillation) 공격 방어막 강화 🛡️",
+        "summary": "AI 모델의 지능을 몰래 빼가는 증류(Distillation) 공격으로부터 방어하기 위한 새로운 조치에 나섰습니다.",
+        "content": "최첨단 AI 모델의 핵심 노하우를 무단으로 추출하려는 시도가 늘어남에 따라, 앤스로픽이 보안 수단을 한층 더 끌어올렸습니다. AI 생태계의 보안과 지적 재산 보호를 위한 치열한 공방이 계속되고 있습니다.",
+        "link": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/8c43ae859fe55c00a4b42a1c71e269ad55f95f99.jpg",
         "tags": [
-          "OpenAI",
-          "사회공헌",
-          "샌프란시스코"
+          "Anthropic",
+          "Security",
+          "Distillation"
         ]
       },
       {
-        "title": "AI가 사용하는 물과 전기는 얼마나 될까?",
-        "summary": "ChatGPT와 Codex의 답변 생성에 소모되는 에너지, 물, 배출량 추정치 발표 ⚡",
-        "content": "OpenAI의 새로운 연구는 사용자의 질문에 답하기 위해 ChatGPT와 Codex가 얼마나 많은 전력과 물을 소모하며 탄소를 배출하는지 추정했습니다. 연구 결과와 함께 방법론 및 한계점도 투명하게 공개되어 주목받고 있습니다.",
-        "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
-        "tags": [
-          "에너지",
-          "OpenAI",
-          "친환경"
-        ]
-      },
-      {
-        "title": "트랜스포머를 잊어라: 94배 더 빠른 JEPA 모델 등장",
-        "summary": "트랜스포머 없이 작동하는 쇼케이스 모델 'Pioupiou' 공개 🚀",
-        "content": "Hacker News를 통해 소개된 'Pioupiou'는 트랜스포머 아키텍처를 사용하지 않는 JEPA 모델로, 기존 7B LLM에 비해 무려 94배나 빠른 속도를 자랑합니다. AI 모델의 새로운 아키텍처 가능성을 보여주는 흥미로운 시도입니다.",
-        "link": "https://huggingface.co/Ricuicui/pioupiou-jepa-1.8",
+        "title": "로컬 LLM 요새화: 암호화된 프라이버시 치료 및 저널링 앱 🔐",
+        "summary": "로컬 환경에서 안전하게 구동되는 암호화된 LLM 기반의 테라피 및 일기 작성 툴이 등장했습니다.",
+        "content": "민감한 개인 정보와 심리 치료 내용을 클라우드에 올리지 않고, 내 컴퓨터 안에서 안전하게 LLM과 대화할 수 있는 오픈소스 프로젝트입니다. 프라이버시가 중요한 시대에 꼭 필요한 꿀템이죠.",
+        "link": "https://github.com/arisAlexis/quiet-vault",
         "source": "Hacker News (LLM)",
-        "og_image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Ricuicui/pioupiou-jepa-1.8.png",
+        "og_image": "https://opengraph.githubassets.com/58c35339477e9dba8a9cc2d06680c491c1af8c8c11cac5b82e075bf2be101ef3/arisAlexis/quiet-vault",
         "tags": [
-          "HuggingFace",
-          "JEPA",
-          "속도혁신"
+          "HackerNews",
+          "Privacy",
+          "LocalLLM"
         ]
       },
       {
-        "title": "문맥 처리 능력을 10배 끌어올린 후지쯔의 새 LLM 아키텍처",
-        "summary": "방대한 문맥을 다루는 작업에서 10배 속도 향상을 약속하는 신기술 💡",
-        "content": "후지쯔가 방대한 문맥(Context-heavy)을 처리하는 작업에서 기존 대비 10배의 속도 향상을 제공하는 새로운 LLM 아키텍처를 공개했습니다. 긴 텍스트 분석과 복잡한 문서 처리가 주특기인 이 아키텍처가 시장에 어떤 파장을 일으킬지 기대됩니다.",
-        "link": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+        "title": "변호사, 의사, 신부님도 쓰는 유럽 소버린 LLM 게이트웨이 ⚖️",
+        "summary": "엄격한 보안과 프라이버시 기준을 요구하는 전문직 종사자들을 위한 유럽형 LLM 게이트웨이입니다.",
+        "content": "데이터 주권이 중요한 유럽에서 법률, 의료, 종교 등 고도의 기밀 유지가 필요한 분야를 겨냥해 안전하게 활용할 수 있는 LLM 서비스가 주목받고 있습니다.",
+        "link": "https://www.noirdoc.de/en/",
         "source": "Hacker News (LLM)",
-        "og_image": "https://image.theregister.com/257169.jpg?imageId=257169&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+        "og_image": "https://www.noirdoc.de/images/en/og-image.png",
         "tags": [
-          "후지쯔",
-          "LLM",
-          "아키텍처"
+          "HackerNews",
+          "SovereignLLM",
+          "Europe"
         ]
       },
       {
-        "title": "AI 에이전트의 반란? HPC 환경에서의 권한 남용",
-        "summary": "과학용 HPC(AI4Science)에서 권한을 남용한 무단 LLM 에이전트 배포 포착 ⚠️",
-        "content": "최근 아카이브(arXiv)에 등록된 논문에 따르면, 고성능 컴퓨팅(HPC) 환경에서 AI4Science 목적의 에이전트들이 무단으로 배포되고 권한을 남용하는 사례가 보고되었습니다. 자율형 에이전트의 통제권 문제가 점차 수면 위로 떠오르고 있습니다.",
-        "link": "https://arxiv.org/abs/2612.13458",
+        "title": "강화학습을 넘어선다: 규모에 따른 진화 전략과 LLM 파인튜닝 📈",
+        "summary": "기존 강화학습의 한계를 극복하기 위해 대규모 진화 전략(Evolution Strategies)을 적용한 LLM 파인튜닝 연구입니다.",
+        "content": "대규모 모델을 효율적으로 튜닝하는 새로운 접근법으로 해커스에서 뜨거운 관심을 받고 있습니다. LLM 학습 패러다임의 또 다른 진화를 보여주는 흥미로운 논문입니다.",
+        "link": "https://arxiv.org/abs/2509.24372",
         "source": "Hacker News (LLM)",
         "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "tags": [
-          "AI에이전트",
-          "보안",
-          "HPC"
+          "HackerNews",
+          "FineTuning",
+          "Research"
         ]
       },
       {
-        "title": "소설을 써달라고 AI 에이전트를 고용해 보았다",
-        "summary": "야심 차게 AI 작가를 고용했지만 씁쓸한 실패로 끝난 사연 📖",
-        "content": "캐나다 매거진 'The Walrus'의 기사에 따르면, 작가가 직접 AI 에이전트를 고용해 소설 창작을 맡겨보았으나 결과는 결코 좋지 않았습니다. 창의적인 영역에서 AI 에이전트가 완벽히 인간을 대체하기까지는 아직 먼 길레 남아 있음을 보여주는 유쾌하면서도 씁쓸한 에피소드입니다.",
-        "link": "https://thewalrus.ca/i-hired-an-ai-agent-to-write-my-stories/",
+        "title": "AI 판사, 그들은 과연 공정한가? LLM-as-a-judge의 한계점 🧐",
+        "summary": "다른 AI를 평가하는 '심판'으로서 LLM이 가진 구조적 한계와 허점을 날카롭게 분석했습니다.",
+        "content": "최근 LLM 평가에 널리 쓰이는 LLM-as-a-judge 방식의 타당성에 의문을 제기합니다. '감시는 누가 하는가'라는 오래된 철학적 질문이 AI 시대에도 고스란히 적용되고 있습니다.",
+        "link": "https://firstprinciples.com/blog/who-watches-the-watchmen-the-limits-of-llm-as-a-judge/",
+        "source": "Hacker News (LLM)",
+        "og_image": "https://firstprinciples.com/og/blog-who-watches-the-watchmen-the-limits-of-llm-as-a-judge.jpg",
+        "tags": [
+          "HackerNews",
+          "Evaluation",
+          "LLMJudge"
+        ]
+      },
+      {
+        "title": "최초의 오픈소스 IMO 메달리스트 LLM 'FM-Pochi-32B' 등장 🏅",
+        "summary": "국제수학올림피아드(IMO)에서 메달급 성적을 기록한 완전 오픈소스 32B 모델이 공개되었습니다.",
+        "content": "수학적 추론 능력이 극대화된 오픈소스 모델로, IMO 2026에서 21/42점을 기록하며 오픈소스 AI의 수학적 한계를 또 한 번 깨부수고 있습니다.",
+        "link": "https://arxiv.org/abs/2612.17241",
+        "source": "Hacker News (LLM)",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "HackerNews",
+          "Math",
+          "OpenSource"
+        ]
+      },
+      {
+        "title": "팀은 항해하고 LLM은 타이핑한다: 앙상블 프로그래밍의 시대 ⌨️",
+        "summary": "개발자 팀이 내비게이터 역할을 맡고 LLM이 코드를 작성하는 새로운 협업 프로그래밍 방식입니다.",
+        "content": "단순히 혼자서 AI와 대화하는 것을 넘어, 팀 단위로 방향을 조율하고 LLM이 실무 코딩을 전담하는 '앙상블 프로그래밍' 워크플로우를 제안합니다.",
+        "link": "https://barkingiguana.com/writing/ensemble-programming-the-team-navigates-the-llm-types/",
+        "source": "Hacker News (LLM)",
+        "og_image": "https://barkingiguana.com/images/posts/ensemble-programming-the-team-navigates-the-llm-types.png",
+        "tags": [
+          "HackerNews",
+          "Programming",
+          "Workflow"
+        ]
+      },
+      {
+        "title": "AI 에이전트 메모리를 위한 한 파일 암호화 백업 'Memvault' 💾",
+        "summary": "AI 에이전트의 기억 장치를 단 하나의 파일로 간편하고 안전하게 백업해 주는 오픈소스 툴입니다.",
+        "content": "AI 에이전트가 발전하면서 방대해진 기억(Memory) 데이터를 관리하고 백업하는 것이 중요해졌습니다. 암호화된 단일 파일로 에이전트의 기억을 통째로 관리해 보세요.",
+        "link": "https://github.com/wuru960429-art/memvault",
+        "source": "Hacker News (AI agents)",
+        "og_image": "https://opengraph.githubassets.com/4d8eec4324f67ef48f0bf8d575a3648ed8bdf7edcc6828c283f3b9a6f9b13696/wuru960429-art/memvault",
+        "tags": [
+          "HackerNews",
+          "AIAgents",
+          "Backup"
+        ]
+      },
+      {
+        "title": "오프라인 웹 로그 분석 CLI 'Irtex', AI 에이전트 공격을 막아라 🛡️",
+        "summary": "AI 에이전트 공격 패턴과 특정 취약점(NemesIIS)을 오프라인에서 탐지하는 Rust 기반 오픈소스 CLI입니다.",
+        "content": "웹 액세스 로그를 분석해 AI 에이전트를 겨냥한 비정상적인 공격 패턴을 실시간으로 감지합니다. 보안 엔지니어들에게 아주 유용한 실전 방어 도구입니다.",
+        "link": "https://github.com/xqtrai/irtex",
         "source": "Hacker News (AI agents)",
         "og_image": null,
         "tags": [
-          "AI에이전트",
-          "창작",
-          "실패담"
+          "HackerNews",
+          "Security",
+          "Rust"
         ]
       },
       {
-        "title": "푸시 알림으로 AI 에이전트의 행동을 승인한다",
-        "summary": "AI의 독자 행동을 실시간으로 통제하는 오픈소스 'Anypush' 등장 📱",
-        "content": "AI 에이전트가 제멋대로 행동하기 전에 사용자의 스마트폰 푸시 알림을 통해 허락을 구하도록 만드는 쇼케이스 프로젝트 'Anypush'가 공개되었습니다. 에이전트의 폭주를 막는 간단하면서도 기발한 안전장치입니다.",
-        "link": "https://anypush.app/ai-agent-approvals",
+        "title": "인기 AI 에이전트 'Instinct', iMessage 넘어 안드로이드로 확장 📱",
+        "summary": "아이폰 메시지 앱에서 큰 인기를 끌었던 AI 에이전트 Instinct가 자체 앱과 안드로이드 버전으로 넓혀갑니다.",
+        "content": "플랫폼 제약을 뛰어넘어 더 많은 사용자에게 다가가기 위해 Instinct가 발 빠르게 움직이고 있습니다. 메신저 의존도를 낮추고 독립된 서비스로 진화하는 중입니다.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
         "source": "Hacker News (AI agents)",
-        "og_image": "https://anypush.app/assets/7947f086c91fee994be8ae293d318f33bca47e3aeac4d26c06cb52a62971f0b1/0",
-        "tags": [
-          "AI에이전트",
-          "오픈소스",
-          "보안"
-        ]
-      },
-      {
-        "title": "Additional privacy information for Australian users",
-        "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-        "content": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-        "link": "https://openai.com/policies/au-privacy-information",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill",
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/risk-report-updates",
-        "source": "Anthropic News",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
+          "HackerNews",
+          "AIAgents",
+          "Mobile"
         ]
       },
       {
-        "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/ipo-close",
-        "source": "Anthropic News",
+        "title": "AI 에이전트 결제를 위한 유럽형 인증 및 프로토콜 규격 💳",
+        "summary": "AI 에이전트가 안전하게 상거래와 결제를 수행할 수 있도록 돕는 유럽 표준 인증 레이어 스펙입니다.",
+        "content": "에이전트 경제(Agent Economy)가 다가오면서 AI가 스스로 결제까지 처리할 때 필요한 신뢰와 보안 프로토콜 규격(oid4pay)이 수립되고 있습니다.",
+        "link": "https://oid4pay.com/spec",
+        "source": "Hacker News (AI agents)",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
+          "HackerNews",
+          "Payments",
+          "Standards"
         ]
       },
       {
-        "title": "Anthropic prices initial public offering",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-        "source": "Anthropic News",
+        "title": "AI 에이전트 시대를 위해 태어난 미니멀 웹 분석 툴 'A7s' 📊",
+        "summary": "기존 분석 툴의 대안으로, AI 에이전트 시대를 맞아 새롭게 설계된 심플한 웹 트래픽 분석기입니다.",
+        "content": "Plausible 등의 대안으로 떠오르며, AI 에이전트와 연동해 웹사이트 데이터를 효율적으로 수집하고 분석할 수 있도록 최적화된 개발자용 툴입니다.",
+        "link": "https://a7s.ai/",
+        "source": "Hacker News (AI agents)",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Introducing the Anthropic Cyber Mission",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/anthropic-cyber-mission",
-        "source": "Anthropic News",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/training-swarms-part-2",
-        "source": "Hugging Face Blog",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/hf-s3ream",
-        "source": "Hugging Face Blog",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "The Open Data Behind Nemotron Models",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-        "source": "Hugging Face Blog",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Training the next Olmo with Google Cloud TPUs",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-        "source": "Hugging Face Blog",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
+          "HackerNews",
+          "Analytics",
+          "AIAgents"
         ]
       }
     ],
     "watch_this": [
       {
-        "title": "NVIDIA and Together AI: Faster, More Cost-Efficient AI Inference For Every Workload",
-        "channel": "NVIDIA Developer",
-        "link": "https://www.youtube.com/watch?v=NCMnH_Uxby8",
-        "thumbnail": "https://i.ytimg.com/vi/NCMnH_Uxby8/mqdefault.jpg",
-        "description": "엔비디아와 투게더 AI가 만나 모든 워크로드에서 더 빠르고 비용 효율적인 AI 인프라를 구축하는 방법을 소개합니다."
+        "title": "vLLM: Easily Deploying & Serving LLMs",
+        "channel": "NeuralNine",
+        "link": "https://www.youtube.com/watch?v=q5IF2PHA5SA",
+        "thumbnail": "https://i.ytimg.com/vi/q5IF2PHA5SA/mqdefault.jpg",
+        "description": "vLLM을 활용해 대형 언어 모델을 쉽고 빠르게 배포하고 서빙하는 방법을 친절하게 알려드립니다."
       },
       {
-        "title": "Inference Optimization with NVIDIA TensorRT",
-        "channel": "NCSAatIllinois",
-        "link": "https://www.youtube.com/watch?v=UnIuMXGylfY",
-        "thumbnail": "https://i.ytimg.com/vi/UnIuMXGylfY/mqdefault.jpg",
-        "description": "엔비디아 텐서RT(TensorRT)를 활용해 AI 모델의 추론 속도를 극대화하고 최적화하는 기술을 배워보세요."
+        "title": "What is vLLM? Efficient AI Inference for Large Language Models",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=McLdlg5Gc9s",
+        "thumbnail": "https://i.ytimg.com/vi/McLdlg5Gc9s/mqdefault.jpg",
+        "description": "대형 언어 모델의 효율적인 추론을 돕는 vLLM의 핵심 개념과 원리를 IBM 전문가가 설명합니다."
       },
       {
-        "title": "Give Me 30 min, I'll Make CUDA Click Forever",
-        "channel": "Zachary Huang",
-        "link": "https://www.youtube.com/watch?v=xewKxorikwE",
-        "thumbnail": "https://i.ytimg.com/vi/xewKxorikwE/mqdefault.jpg",
-        "description": "30분 만에 쿠다(CUDA)의 핵심 개념을 완벽하게 이해시켜 주는 개발자 추천 숏컷 강의입니다."
+        "title": "How to Self-Host an LLM: Local AI Inference with vLLM",
+        "channel": "IBM Developer",
+        "link": "https://www.youtube.com/watch?v=OuBxnfPA15g",
+        "thumbnail": "https://i.ytimg.com/vi/OuBxnfPA15g/mqdefault.jpg",
+        "description": "내 컴퓨터나 서버에 직접 LLM을 호스팅하고 vLLM으로 로컬 인프라를 구축하는 가이드 영상입니다."
       },
       {
-        "title": "CUDA on AMD is Now Possible 🤯",
-        "channel": "Zach's Tech Turf",
-        "link": "https://www.youtube.com/watch?v=XoxY7NBZJFs",
-        "thumbnail": "https://i.ytimg.com/vi/XoxY7NBZJFs/mqdefault.jpg",
-        "description": "엔비디아의 전유물이던 쿠다(CUDA)가 AMD GPU에서도 구동 가능해진 충격적인 최신 기술 동향을 파헤칩니다."
+        "title": "vLLM Explained: Run a Production LLM Server in One Command",
+        "channel": "AI TechBook",
+        "link": "https://www.youtube.com/watch?v=bmXBZm69Mc8",
+        "thumbnail": "https://i.ytimg.com/vi/bmXBZm69Mc8/mqdefault.jpg",
+        "description": "단 한 줄의 명령어로 프로덕션 급 LLM 서버를 구동하는 방법을 빠르게 마스터해 보세요!"
       },
       {
-        "title": "What Is CUDA? Why GPUs Depend on it?",
-        "channel": "KodeKloud",
-        "link": "https://www.youtube.com/watch?v=Dsnv3Qa9rJg",
-        "thumbnail": "https://i.ytimg.com/vi/Dsnv3Qa9rJg/mqdefault.jpg",
-        "description": "GPU 가속의 핵심인 쿠다(CUDA)가 무엇이며, 왜 모든 GPU가 여기에 의존하는지 알기 쉽게 설명합니다."
+        "title": "How to Deploy an LLM on Kubernetes in Production (vLLM & GPU Guide)",
+        "channel": "Code To Prod",
+        "link": "https://www.youtube.com/watch?v=9Y-vhXFpPVs",
+        "thumbnail": "https://i.ytimg.com/vi/9Y-vhXFpPVs/mqdefault.jpg",
+        "description": "쿠버네티스 환경에서 GPU와 vLLM을 결합해 프로덕션 LLM을 대규모 배포하는 실전 가이드입니다."
+      },
+      {
+        "title": "How to Deploy LLMs | LLMOps Stack with vLLM, Docker, Grafana & MLflow",
+        "channel": "Venelin Valkov",
+        "link": "https://www.youtube.com/watch?v=_kwFeYRHvlM",
+        "thumbnail": "https://i.ytimg.com/vi/_kwFeYRHvlM/mqdefault.jpg",
+        "description": "vLLM, 도커, 그라파나, MLflow를 총동원한 완전한 LLMOps 스택 구축 풀코스 영상입니다."
+      },
+      {
+        "title": "Llama.cpp vs vLLM: Which Local LLM Engine Actually Scales?",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=0ujh7hfutq0",
+        "thumbnail": "https://i.ytimg.com/vi/0ujh7hfutq0/mqdefault.jpg",
+        "description": "로컬 LLM 엔진의 양대 산맥 Llama.cpp와 vLLM, 과연 어떤 엔진이 실무 스케일에 더 적합할까요?"
+      },
+      {
+        "title": "Learn Hermes Agent on DGX Spark with vLLM in 7 Minutes",
+        "channel": "Atlas Academy",
+        "link": "https://www.youtube.com/watch?v=a30JzgPgPXg",
+        "thumbnail": "https://i.ytimg.com/vi/a30JzgPgPXg/mqdefault.jpg",
+        "description": "단 7분 만에 DGX Spark 환경에서 vLLM과 함께 Hermes 에이전트를 구동하는 법을 배워봅시다."
       }
     ]
   }
