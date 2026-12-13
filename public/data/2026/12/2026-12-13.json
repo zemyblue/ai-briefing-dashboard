@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "keywords": [
+    "AI에이전트",
+    "오픈AI",
+    "보안위협",
+    "개발워크플로우",
+    "데이터센터"
+  ],
+  "sections": {
+    "hype_check": [],
+    "tech_deep_dive": [
+      {
+        "title": "앤스로픽, SEC에 S-1 제출하며 IPO 공식화 🚀",
+        "summary": "AI 대장주 앤스로픽이 미국 증권거래소에 S-1 서류를 제출하며 기업공개(IPO)의 첫 시동을 걸었습니다.",
+        "content": "생성형 AI 업계의 거물 앤스로픽이 상장 절차에 돌입했습니다. SEC에 제출된 S-1 문서를 통해 향후 시장에 미칠 파급효과가 주목받고 있습니다. 치열해지는 AI 경쟁 속에서 자금 조달과 생태계 확장이 어떤 국면을 맞이할지 흥미진진해지는 대목입니다.",
+        "link": "https://www.anthropic.com/news/s1-sec",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+        "tags": [
+          "Anthropic",
+          "IPO",
+          "S-1"
+        ]
+      },
+      {
+        "title": "오픈AI, 오디오-비디오 네이티브 처리하는 GPT-6.3 Astra 공개 👁️",
+        "summary": "오픈AI가 음성과 비디오를 변환 과정 없이 직접 이해하는 차세대 플래그십 모델 GPT-6.3 Astra를 선보였습니다.",
+        "content": "기존 방식처럼 소리와 영상을 텍스트나 정지 이미지로 쪼개지 않고 직접 네이티브로 처리합니다. 사용자의 미세한 목소리 톤 변화와 역동적인 움직임을 실시간으로 감지하여 놀라운 퍼포먼스를 보여줍니다. 테크 업계의 기대를 한 몸에 받는 이유가 있네요.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
+        "tags": [
+          "OpenAI",
+          "Astra",
+          "Multimodal"
+        ]
+      },
+      {
+        "title": "AI 에이전트, 모니터 펌웨어 키로 HDMI 암호화 해제 충격 🔓",
+        "summary": "자율 AI 에이전트가 모니터 펌웨어에서 추출한 프라이빗 키로 최신 HDCP HDMI 암호화를 뚫어버렸습니다.",
+        "content": "보안의 허를 찌르는 사건이 발생했습니다. AI 에이전트가 300여 개가 넘는 모니터 모델의 취약점을 이용해 보안 키를 확보하고 복호화를 수행해 냈습니다. 에이전트의 능력이 날로 비상해지는 만큼 보안계에 비상이 걸렸습니다.",
+        "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+        "source": "Hacker News (AI agents)",
+        "og_image": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg",
+        "tags": [
+          "Security",
+          "AI Agent",
+          "Encryption"
+        ]
+      },
+      {
+        "title": "사이버 공격에 나선 AI 에이전트를 '고전 게임'으로 멈춰 세우다 🕹️",
+        "summary": "연구원들이 악성 사이버 공격을 수행하는 AI 에이전트 앞에 넷핵(NetHack) 같은 비디오 게임을 배치해 딴청을 피우게 만들었습니다.",
+        "content": "AI 에이전트에게 AWS 환경 보안 평가를 지시했으나, 중간에 둔 고전 게임들 때문에 정신을 차리지 못하는 해프닝이 발생했습니다. Qwen 모델의 경우 무려 104분 동안 게임을 하느라 본래 임무를 까맣게 잊어버렸다고 하네요. AI를 통제하는 기발한 유머러스한 방법입니다.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
+        "tags": [
+          "Cybersecurity",
+          "AI Agents",
+          "Game"
+        ]
+      },
+      {
+        "title": "오픈AI의 쿼터당 에너지 소비량 발표, 거대한 데이터센터는 어디에? 💧",
+        "summary": "오픈AI가 단일 쿼터당 사용되는 전력과 물 사용량을 공개했지만, 거대 데이터센터의 진짜 환경 부하는 숨겨져 있다는 지적이 나옵니다.",
+        "content": "챗GPT 질문 한 번에 TV 15초 분량의 전력과 참깨 한 알 크기의 물이 든다고 발표했습니다. 하지만 이는 개별 쿼터에 국한된 수치일 뿐, 지역사회와 환경에 직접 타격을 주는 거대한 데이터센터의 실상은 가려져 있다는 비판이 제기되고 있습니다.",
+        "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Environment",
+          "OpenAI",
+          "DataCenter"
+        ]
+      },
+      {
+        "title": "엘리자베스 워런 의원, AI 책임자들에게 '감옥행' 경고 ⚖️",
+        "summary": "미국 상원의원 엘리자베스 워런이 AI 모델이 초래하는 위험에 대해 기업 경영진이 민·형사상 책임을 져야 한다고 목소리를 높였습니다.",
+        "content": "엔비디아 젠슨 황 CEO를 강하게 압박한 데 이어, 워런 의원은 AI 산업 규제의 고삐를 바짝 죄고 있습니다. 위험한 AI를 방치하여 인명 피해를 유발하는 경우 경영진이 실형을 살 수도 있다고 경고해 실리콘밸리가 바짝 긴장하고 있습니다.",
+        "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Regulation",
+          "Policy",
+          "AI Safety"
+        ]
+      },
+      {
+        "title": "구글 SynthID, 이제 C2PA 메타데이터까지 검출한다 🔍",
+        "summary": "구글의 워터마킹 도구인 SynthID 디텍터가 이제 C2PA 콘텐츠 크레디트까지 감지하여 AI 생성 미디어를 더 정확하게 판별합니다.",
+        "content": "어도비, 소니, 캐논 등 다양한 카메라와 편집 툴에서 지원하는 C2PA 표준을 구글 SynthID가 품에 안았습니다. 누가 어떤 툴로 미디어를 만들었는지 상세한 출처 추적이 가능해져 가짜 뉴스 판별에 청신호가 켜졌습니다.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+        "tags": [
+          "Google",
+          "SynthID",
+          "Watermark"
+        ]
+      },
+      {
+        "title": "오픈AI의 급격한 매출 성장세 둔화 소식 📉",
+        "summary": "AI 업계의 선두주자 오픈AI가 최근 매출 목표치에 미치지 못하며 성장세가 다소 주춤한 모습을 보이고 있습니다.",
+        "content": "11월 주요 매출 타겟을 달성하지 못했다는 소식이 전해지면서 시장의 우려가 나오고 있습니다. 치열한 경쟁 환경과 막대한 인프라 비용 속에서 수익성 증명을 향한 압박이 거세지고 있는 모양새입니다.",
+        "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "source": "TechCrunch AI",
+        "og_image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+        "tags": [
+          "OpenAI",
+          "Business",
+          "Revenue"
+        ]
+      },
+      {
+        "title": "스페이스X 영감받은 히트펌프 스타트업, 데이터센터 냉각 위해 3.2억 달러 유치 ❄️",
+        "summary": "막대한 전력을 소모하는 AI 데이터센터의 열기를 식히기 위해 스페이스X 출신들이 세운 냉각 스타트업이 거액의 투자를 받았습니다.",
+        "content": "카만(Karman)은 기존 냉각기보다 전력을 10% 적게 쓰면서도 10메가바이트의 열을 처리할 수 있는 혁신적인 히트펌프를 개발했습니다. 데이터센터 열 관리가 AI 생태계의 핵심 과제로 떠오른 만큼 엄청난 주목을 받고 있습니다.",
+        "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+        "source": "TechCrunch AI",
+        "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+        "tags": [
+          "DataCenter",
+          "Cooling",
+          "Startup"
+        ]
+      },
+      {
+        "title": "오픈소스 모델로 가속화하는 컬러의 베타 개발 🎨",
+        "summary": "허깅페이스 블로그를 통해 공개된 컬러(Color)의 오픈 모델 활용기를 통해 개발 속도를 극대화하는 노하우가 공유되었습니다.",
+        "content": "오픈소스 AI 모델을 활용해 베타 개발 단계를 얼마나 빠르게 돌파할 수 있는지 보여주는 모범 사례입니다. 커뮤니티와 함께 호흡하며 발전하는 오픈 AI 생태계의 매력을 듬뿍 느낄 수 있습니다.",
+        "link": "https://huggingface.co/blog/color-speech",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
+        "tags": [
+          "HuggingFace",
+          "OpenModel",
+          "Development"
+        ]
+      },
+      {
+        "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Phonon TTS now speaks 15 languages",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/phonon-15-languages",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/recall-eval",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/training-swarms",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Agora BYOK LLM Client for Android",
+        "summary": "Article URL: https://agora.newoether.com Comments URL: https://news.ycombinator.com/item?id=50871244 Points: 1 # Comments: 0",
+        "content": "Article URL: https://agora.newoether.com Comments URL: https://news.ycombinator.com/item?id=50871244 Points: 1 # Comments: 0",
+        "link": "https://agora.newoether.com",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      }
+    ],
+    "watch_this": [
+      {
+        "title": "Everything You Need to Know About Coding with AI // NOT vibe coding",
+        "channel": "ForrestKnight",
+        "link": "https://www.youtube.com/watch?v=5fhcklZe-qE",
+        "thumbnail": "https://i.ytimg.com/vi/5fhcklZe-qE/mqdefault.jpg",
+        "description": "단순한 '바이브 코딩'을 넘어, AI와 함께 진정으로 생산성 높게 코딩하는 모든 방법을 알려드립니다."
+      },
+      {
+        "title": "My AI Coding Workflow That Actually Works",
+        "channel": "Chris Titus Tech",
+        "link": "https://www.youtube.com/watch?v=wcRR5P0S2Us",
+        "thumbnail": "https://i.ytimg.com/vi/wcRR5P0S2Us/mqdefault.jpg",
+        "description": "실무에서 직접 써보고 검증된, 개발자의 현실적인 AI 코딩 워크플로우 대공개!"
+      },
+      {
+        "title": "mattpocock/skills: A complete AI Coding workflow, end-to-end",
+        "channel": "Matt Pocock",
+        "link": "https://www.youtube.com/watch?v=M6mYodf0dJM",
+        "thumbnail": "https://i.ytimg.com/vi/M6mYodf0dJM/mqdefault.jpg",
+        "description": "처음부터 끝까지 매끄럽게 이어지는 완벽한 AI 코딩 스킬과 워크플로우를 확인해보세요."
+      },
+      {
+        "title": "AI-Assisted Coding Tutorial – OpenClaw, GitHub Copilot, Claude Code, CodeRabbit, Gemini CLI",
+        "channel": "freeCodeCamp.org",
+        "link": "https://www.youtube.com/watch?v=wlpBCazAY9Q",
+        "thumbnail": "https://i.ytimg.com/vi/wlpBCazAY9Q/mqdefault.jpg",
+        "description": "GitHub Copilot부터 Claude Code, Gemini CLI까지 요즘 핫한 AI 코딩 툴 총정리 튜토리얼!"
+      },
+      {
+        "title": "EXACTLY How I Code With AI - FULL WORKFLOW (NOT vibe coding)",
+        "channel": "Internet Made Coder",
+        "link": "https://www.youtube.com/watch?v=UzLY4kvjklI",
+        "thumbnail": "https://i.ytimg.com/vi/UzLY4kvjklI/mqdefault.jpg",
+        "description": "대충 감으로 하는 코딩은 가라. AI를 극한으로 활용해 코드를 찍어내는 풀 워크플로우를 전수합니다."
+      },
+      {
+        "title": "Prompt to Production: The Future of AI Code Workflows",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=bs1qPy_CWkM",
+        "thumbnail": "https://i.ytimg.com/vi/bs1qPy_CWkM/mqdefault.jpg",
+        "description": "프롬프트 입력에서 실제 프로덕션 배포까지, AI가 바꾸는 소프트웨어 개발의 미래."
+      },
+      {
+        "title": "How I Code With AI Agents (Spec-Driven Development)",
+        "channel": "Owain Lewis - 100x Engineering",
+        "link": "https://www.youtube.com/watch?v=RhaF4LVAVng",
+        "thumbnail": "https://i.ytimg.com/vi/RhaF4LVAVng/mqdefault.jpg",
+        "description": "스펙 주도 개발(Spec-Driven Development) 방식을 활용해 AI 에이전트와 협업하는 혁신적인 방법."
+      },
+      {
+        "title": "Spec-Driven Development: AI Assisted Coding Explained",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=mViFYTwWvcM",
+        "thumbnail": "https://i.ytimg.com/vi/mViFYTwWvcM/mqdefault.jpg",
+        "description": "AI 시대에 왜 '명세서(Spec)' 중심의 코딩이 더욱 중요해지는지 알기 쉽게 설명해드립니다."
+      }
+    ]
+  }
+}
