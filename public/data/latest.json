@@ -1,163 +1,150 @@
 {
   "schema_version": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "keywords": [
     "AI에이전트",
-    "Anthropic",
-    "HuggingFace",
-    "오픈소스",
-    "LLM트렌드"
+    "OpenAI",
+    "랭그래프",
+    "소프트웨어개발",
+    "오픈소스"
   ],
   "sections": {
     "hype_check": [],
     "tech_deep_dive": [
       {
-        "title": "앤트로픽, 기업공개(IPO) 위한 로드쇼 전격 돌입!",
-        "summary": "AI 업계의 거물 앤트로픽이 상장을 향한 본격적인 행보를 시작했습니다.",
-        "content": "최근 AI 생태계의 핵심 주자로 자리 잡은 앤트로픽이 예비 기업공개(IPO)를 위한 로드쇼를 시작했습니다. 과연 증시 입성을 통해 어떤 폭풍을 몰고 올지 테크 커뮤니티의 이목이 집중되고 있습니다.",
-        "link": "https://www.anthropic.com/news/roadshow-launch",
-        "source": "Anthropic News",
-        "og_image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+        "title": "맥 화면을 초고속으로 장악한다? OpenAI 'Skydive' 공개!",
+        "summary": "ChatGPT가 음성과 텍스트 지시로 맥(Mac)을 실시간 조작하는 새로운 기능이 나왔어요.",
+        "content": "OpenAI가 맥OS 데스크톱 앱을 위한 초고속 컴퓨터 제어 인터페이스 'Skydive'를 선보였습니다. GPT-6 계열 모델을 탑재해 이전보다 훨씬 빠른 속도로 앱을 클릭하고 파일을 편집하며 브라우저 작업을 수행할 수 있습니다. 챗봇과의 대화를 넘어 이제는 내 컴퓨터를 직접 쥐고 흔드는 에이전트 시대가 성큼 다가왔네요!",
+        "link": "https://openai.com/index/meet-skydive",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
         "tags": [
-          "Anthropic",
-          "IPO",
-          "Business"
+          "OpenAI",
+          "Skydive",
+          "맥제어"
         ]
       },
       {
-        "title": "아마존 Trainium3로 달린다: LTX-2.5 비디오 생성",
-        "summary": "고성능 하드웨어 위에서 펼쳐지는 차세대 비디오 생성 모델의 세계!",
-        "content": "허깅페이스 블로그를 통해 공개된 이번 내용은 아마존 Trainium3 칩을 활용해 LTX-2.5 모델로 영상을 생성하는 과정을 다룹니다. 하드웨어와 AI 모델의 시너지가 어디까지 왔는지 엿볼 수 있는 대목입니다.",
-        "link": "https://huggingface.co/blog/video-trainium3",
-        "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
+        "title": "엔터프라이즈 AI 사용량 '더블' 점프, 에이전트의 시대가 오고 있다",
+        "summary": "기업들의 AI 도입이 2026년에 두 배 이상 폭증하며 전 산업으로 에이전트가 확산되고 있어요.",
+        "content": "OpenAI의 최신 기업 리포트에 따르면, 프론티어 기업들이 AI 에이전트를 실무에 깊숙이 도입하면서 기업 간의 격차가 더욱 벌어지고 있습니다. 2027년을 대비해 진정한 의미의 '에이전틱 엔터프라이즈(Agentic Enterprise)'로 거듭나기 위한 준비가 필수적인 시점입니다.",
+        "link": "https://openai.com/index/enterprise-ai-in-2027",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
         "tags": [
-          "Trainium3",
-          "VideoGen",
-          "Hardware"
+          "Enterprise",
+          "AI에이전트",
+          "트렌드"
         ]
       },
       {
-        "title": "에이전트 평가, 어떻게 구축하고 유지할 것인가?",
-        "summary": "에이전트 성능 측정을 위한 똑똑한 가이드라인이 허깅페이스에 떴습니다.",
-        "content": "AI 에이전트가 점점 복잡한 작업을 수행함에 따라 올바른 평가 체계를 만드는 것이 중요해졌습니다. 이 글은 에이전트 평가(Agentic Evaluation) 시스템을 지속 가능하게 빌드하는 노하우를 공유합니다.",
-        "link": "https://huggingface.co/blog/agentic-evals",
-        "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/agentic-evals/thumbnail.png",
-        "tags": [
-          "AgenticEval",
-          "HuggingFace",
-          "AI"
-        ]
-      },
-      {
-        "title": "LLM 네이티브 마크업 언어 'LLMON', IBM Granite 4.1에 탑재",
-        "summary": "AI와 마크업 언어의 신선한 조합! IBM 그나니트에 적용된 LLMON.",
-        "content": "LLM 전용으로 설계된 마크업 언어 LLMON이 IBM의 Granite 3B 및 8B 모델에 공식 적용되었습니다. 텍스트 처리와 모델 구조에 어떤 변화를 가져올지 개발자들의 호기심을 자극합니다.",
-        "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-        "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6484ca4d5ff9a3d2ee52a83b/6KFZDHIJkxpICiErHLqAw.gif",
-        "tags": [
-          "IBM",
-          "Granite",
-          "LLMON"
-        ]
-      },
-      {
-        "title": "3D 생성 모델을 위한 파인튜닝의 결정판",
-        "summary": "3D 모델링도 파인튜닝으로 정교하게 잡는다! LoRA 기반 가이드.",
-        "content": "3D 생성 모델을 커스텀하고 싶은 분들을 위한 definitivo 파인튜닝 가이드가 공개되었습니다. LoRA 기법을 활용해 3D 에셋 생성 퀄리티를 극대화하는 방법을 소개합니다.",
-        "link": "https://huggingface.co/blog/3d-lora-finetuning",
-        "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/3d-lora-finetuning/thumbnail.gif",
-        "tags": [
-          "3D",
-          "LoRA",
-          "FineTuning"
-        ]
-      },
-      {
-        "title": "온디바이스 초소형 에이전트 'BotPsy' 등장",
-        "summary": "10억 개 미만의 파라미터로 작동하는 똑똑한 개인용 비서.",
-        "content": "거대한 클라우드 모델 대신 내 기기 안에서 싹트는 온디바이스 AI! Sub-Billion 파라미터 규모의 에이전트 언어 모델인 BotPsy가 가볍고 빠른 개인 비서의 가능성을 보여줍니다.",
-        "link": "https://huggingface.co/blog/qvac/botpsy",
-        "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/Emr86qw6NAueYLdIEiTTD.png",
-        "tags": [
-          "OnDevice",
-          "BotPsy",
-          "SmallModel"
-        ]
-      },
-      {
-        "title": "구글 클라우드 계정으로 허깅페이스 허브 결제하기",
-        "summary": "결제가 더 간편해졌다! GCP 계정 연동 지원.",
-        "content": "이제 구글 클라우드 계정을 이용해 허깅페이스 허브(Hugging Face Hub) 마켓플레이스 결제가 가능해졌습니다. 기업 개발자들의 빌링 편의성이 한층 높아질 전망입니다.",
-        "link": "https://huggingface.co/blog/hub-gcp-marketplace",
-        "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/hub-gcp-marketplace/thumbnail.jpg",
-        "tags": [
-          "GCP",
-          "HuggingFace",
-          "Billing"
-        ]
-      },
-      {
-        "title": "오픈 ASR 리더보드에 이집트·나이지리아 영어 추가",
-        "summary": "음성 인식(ASR)의 다양성이 더욱 넓어집니다.",
-        "content": "오픈 음성 인식 리더보드에 이집트와 나이지리아 지역의 영어 억양 및 데이터셋이 추가되었습니다. 글로벌 AI가 다양한 방언과 악센트를 품기 위한 노력의 일환입니다.",
-        "link": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-        "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/open-asr-leaderboard-liva/thumbnail.png",
-        "tags": [
-          "ASR",
-          "Leaderboard",
-          "GlobalEnglish"
-        ]
-      },
-      {
-        "title": "소형 모델에게 내 디자인 감성을 가르치는 'Palette'",
-        "summary": "IBM 연구팀이 제안하는 맞춤형 프레젠테이션 덱 빌딩 AI.",
-        "content": "사용자의 디자인 언어에 맞춰 슬라이드 덱을 구성하는 소형 모델 훈련법 'Palette'가 소개되었습니다. 이제 AI가 내 취향을 반영한 피치 덱을 뚝딱 만들어줄 수 있습니다.",
-        "link": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-        "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/63890e3843d8b0797a0ad606/5pHD09UHuAK-6OyKGKimD.png",
-        "tags": [
-          "Palette",
-          "IBMResearch",
-          "DesignAI"
-        ]
-      },
-      {
-        "title": "엔비디아, 로컬 LLM 추론 속도 높일 SoloSpec 가중치 공개",
-        "summary": "엔비디아가 허깅페이스에 SoloSpec 가중치를 오픈소스로 풀었습니다.",
-        "content": "로컬 환경에서 LLM을 돌릴 때 속도 때문에 답답하셨나요? 엔비디아가 더 빠른 로컬 추론을 위한 SoloSpec 가중치를 허깅페이스 컬렉션에 오픈소스로 공개했습니다.",
-        "link": "https://huggingface.co/collections/nvidia/solospec",
+        "title": "리누스 토발즈의 심쿵 충고: '2027년까지 LLM 노이즈는 무시해!'",
+        "summary": "리눅스 창시자 리누스 토발즈가 개발자들에게 LLM 열풍에 너무 휘둘리지 말라고 조언했습니다.",
+        "content": "최근 ZDNet 보도에 따르면 리누스 토발즈는 미국 개발자들에게 적어도 2027년까지는 LLM 관련 소음과 호들갑을 무시하라고 일갈했습니다. 눈앞의 마법 같은 AI 도구보다는 견고한 커널 업데이트와 기본기에 집중하라는 뼈 때리는 조언이 개발자 커뮤니티에서 뜨거운 감자로 떠올랐습니다.",
+        "link": "https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas/",
         "source": "Hacker News (LLM)",
-        "og_image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/collections/nvidia/solospec-6b1cad336855ccb4f7fe69d8.png",
+        "og_image": "https://www.zdnet.com/wp-content/uploads/sites/3/torvalds-shrug.jpg",
         "tags": [
-          "Nvidia",
-          "SoloSpec",
-          "OpenSource"
+          "Linux",
+          "리누스토발즈",
+          "개발자조언"
         ]
       },
       {
-        "title": "The Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
-        "summary": "Article URL: https://arxiv.org/abs/2612.02409 Comments URL: https://news.ycombinator.com/item?id=50885708 Points: 1 # Comments: 0",
-        "content": "Article URL: https://arxiv.org/abs/2612.02409 Comments URL: https://news.ycombinator.com/item?id=50885708 Points: 1 # Comments: 0",
-        "link": "https://arxiv.org/abs/2612.02409",
-        "source": "Hacker News (LLM)",
+        "title": "브라우저 안에서 로컬로 끝낸다! 'Diffusers.js' 출시",
+        "summary": "허깅페이스가 웹 브라우저 안에서 직접 이미지, 비디오, 음악을 생성하는 라이브러리를 공개했어요.",
+        "content": "이제 서버 비용 걱정 없이 웹 브라우저 로컬 환경에서 생성형 AI 모델을 돌릴 수 있는 시대가 열렸습니다. Diffusers.js를 통해 개발자들은 별도의 복잡한 백엔드 구축 없이도 웹 클라이언트 단에서 이미지와 미디어 생성 기능을 구현할 수 있게 되었습니다.",
+        "link": "https://huggingface.co/blog/diffusersjs",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+        "tags": [
+          "HuggingFace",
+          "Diffusers",
+          "웹개발"
+        ]
+      },
+      {
+        "title": "클로드(Claude)로 이제 폰 바탕화면에 위젯을 뚝딱 만든다?",
+        "summary": "클라우드가 iOS와 안드로이드에서 맞춤형 위젯을 직접 생성하는 기능을 지원하기 시작했어요.",
+        "content": "앱스토어에 따로 심사받지 않고도 내 폰에서 바로 실행되는 미니 앱 형태의 커스텀 위젯을 클로드와 함께 만들 수 있게 되었습니다. 나만의 대화형 도구나 정보 창을 스마트폰 홈 화면에 바로 띄울 수 있어 생산성이 한층 더 업그레이드될 것으로 기대됩니다.",
+        "link": "https://techcrunch.com/2026/12/15/claude-now-lets-create-widgets-on-ios-and-android/",
+        "source": "TechCrunch AI",
         "og_image": null,
+        "tags": [
+          "Claude",
+          "위젯",
+          "모바일"
+        ]
+      },
+      {
+        "title": "구글 리니아 4(Lyria 4), 곡 전체를 한 번에 갈아엎지 마세요!",
+        "summary": "곡의 구조를 먼저 설계한 뒤 파트별로 뜯어고칠 수 있는 차세대 음악 AI가 등장했습니다.",
+        "content": "구글의 새로운 음악 생성 AI 'Lyria 4'는 인트로, 벌스, 코러스 등 곡의 전체 구조와 타임스탬프를 먼저 짠 뒤 음악을 생성합니다. 덕분에 전체를 다 다시 만들 필요 없이 특정 악기나 보컬, 가사 부분만 콕 집어서 교체하거나 수정하는 섬세한 스템 편집이 가능해졌습니다.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0.3474609375%2C0%2C99.305078125%2C100&w=1200",
+        "tags": [
+          "Google",
+          "Lyria",
+          "AI음악"
+        ]
+      },
+      {
+        "title": "위키미디어가 울부짖는 이유: AI 봇 트래픽 때문에 하드웨어 비용이 3배 폭등!",
+        "summary": "전 세계의 지식 창고 위키피디아가 폭증하는 AI 스크래퍼 봇 때문에 재정적 압박을 받고 있어요.",
+        "content": "위키미디어 재단은 부품 부족 문제와 맞물려, 끊임없이 사이트를 긁어가는 AI 봇과 스크래퍼 트래픽 때문에 연간 하드웨어 유지 비용이 무려 1,300만 달러까지 치솟았다고 밝혔습니다. 유익한 지식을 나누는 오픈 플랫폼이 AI 시대의 무분별한 크롤링으로 몸살을 앓고 있는 씁쓸한 단면입니다.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Wikipedia",
+          "AI크롤링",
+          "서버비용"
+        ]
+      },
+      {
+        "title": "퍼플렉시티(Perplexity), 엔비디아의 손을 잡고 350억 달러 가치 평가 달성!",
+        "summary": "검색의 강자 퍼플렉시티가 기업용 AI 시장에서의 성공을 발판삼아 엄청난 투자를 유치했습니다.",
+        "content": "엔비디아 등이 참여한 이번 펀딩 라운드에서 퍼플렉시티는 350억 달러의 기업 가치를 인정받았습니다. 전통적인 검색 창을 넘어 기업용 AI 워크플로우로 성공적인 피벗을 이뤄낸 점이 시장에서 폭발적인 반응을 이끌어내고 있네요.",
+        "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35B-valuation-with-participation-from-nvidia/",
+        "source": "TechCrunch AI",
+        "og_image": null,
+        "tags": [
+          "Perplexity",
+          "투자",
+          "NVIDIA"
+        ]
+      },
+      {
+        "title": "후지필름의 경고: '바이브 코딩'으로 카메라 펌웨어 건드리다간 깡통 된다!",
+        "summary": "AI 코딩 툴 유행에 힘입어 커스텀 카메라 펌웨어가 유행하자 후지필름이 공식 경고를 날렸습니다.",
+        "content": "최근 접근하기 쉬워진 AI 코딩 툴을 이용해 카메라 소프트웨어를 입맛대로 개조하는 이른바 '바이브 코딩'이 번지고 있습니다. 이에 후지필름은 공식 성명을 통해 정품 소프트웨어가 아닌 개조 버전을 설치할 경우 기기가 영구 손상되거나 보증이 무효화될 수 있다고 단단히 경고했습니다. AI로 멋지게 커스텀하려다 카메라는 보낸 장비가 될 수 있으니 주의합시다!",
+        "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0,10.879685472671,100,78.240629054658",
+        "tags": [
+          "후지필름",
+          "펌웨어",
+          "AI코딩"
+        ]
+      },
+      {
+        "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+        "summary": "Article URL: https://arxiv.org/abs/2612.19018 Comments URL: https://news.ycombinator.com/item?id=50906326 Points: 21 # Comments: 2",
+        "content": "Article URL: https://arxiv.org/abs/2612.19018 Comments URL: https://news.ycombinator.com/item?id=50906326 Points: 21 # Comments: 2",
+        "link": "https://arxiv.org/abs/2612.19018",
+        "source": "Hacker News (LLM)",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "tags": [
           "논문",
           "arXiv"
         ]
       },
       {
-        "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-        "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended …",
-        "content": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitional, bridge, and use fidelity. All 45 cases in the frozen primary record were below severity 2. Among the 40 extension cases, 33 were N/0 and seven received historical severity 1, mostly for legibility, provenance, or interface presentation rather than established semantic mismatch. Claude reassesse…",
-        "link": "https://arxiv.org/abs/2612.17398",
+        "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+        "summary": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cul…",
+        "content": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem. For every problem, we independently manipulate two dimensions: cultural entities, including names, …",
+        "link": "https://arxiv.org/abs/2612.19048",
         "source": "arXiv cs.AI",
         "og_image": null,
         "tags": [
@@ -166,10 +153,10 @@
         ]
       },
       {
-        "title": "LLMs as Automated Trading Strategy Generators",
-        "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM pr…",
-        "content": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-readable specification and corresponding machine-executable code, and explores the solution space through an iterative reflect--debug--retest loop. We instantiate this framework in ATSG (Algorithmic Trading Strategy Generator). Given an asset ticker, ATSG produces a natural-language strategy, correspo…",
-        "link": "https://arxiv.org/abs/2612.17405",
+        "title": "The Last Mile of Model Safety: Targeted Model Repair",
+        "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavi…",
+        "content": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must remain intact. We turn an audit or production finding into a scoped correction, regression-test the resulting checkpoint, and return it with the evidence needed to accept, revise, or reject it. We apply the workflow to two selectivity problems, multilingual safety and cybersecurity assistance. Both repairs improve their target and carry a cost elsewhere: the multilingual repair raises benign over…",
+        "link": "https://arxiv.org/abs/2612.19057",
         "source": "arXiv cs.AI",
         "og_image": null,
         "tags": [
@@ -180,60 +167,60 @@
     ],
     "watch_this": [
       {
-        "title": "GPT Built My AI SaaS in 4 Days | Generating the Dursleys",
-        "channel": "Robert D Tech",
-        "link": "https://www.youtube.com/watch?v=JDy_sMG2aG8",
-        "thumbnail": "https://i.ytimg.com/vi/JDy_sMG2aG8/mqdefault.jpg",
-        "description": "GPT의 도움을 받아 단 4일 만에 AI SaaS를 구축하는 과정을 담은 리얼 빌드 로그 영상입니다."
+        "title": "LangGraph Explained in 4 minutes (LangGraph Tutorial)",
+        "channel": "CodeHead",
+        "link": "https://www.youtube.com/watch?v=A4p8AOu2rMM",
+        "thumbnail": "https://i.ytimg.com/vi/A4p8AOu2rMM/mqdefault.jpg",
+        "description": "4분 만에 싹 정리해 주는 랭그래프(LangGraph) 핵심 요약 튜토리얼입니다. 복잡한 AI 에이전트 워크플로우를 빠르게 이해하고 싶은 분들에게 딱!"
       },
       {
-        "title": "Indie Hacking, Explained in 5 Minutes",
-        "channel": "Culture of Code - The Podcast For Indie Hackers",
-        "link": "https://www.youtube.com/watch?v=-EH-Jeu5e5U",
-        "thumbnail": "https://i.ytimg.com/vi/-EH-Jeu5e5U/mqdefault.jpg",
-        "description": "인디 해킹의 세계를 단 5분 만에 핵심만 짚어주는 명쾌한 설명 영상입니다."
+        "title": "LangGraph Explained for Beginners",
+        "channel": "KodeKloud",
+        "link": "https://www.youtube.com/watch?v=cUfLrn3TM3M",
+        "thumbnail": "https://i.ytimg.com/vi/cUfLrn3TM3M/mqdefault.jpg",
+        "description": "코린이와 에이전트 초보자들을 위한 친절한 랭그래프 입문 가이드. 에이전트 간의 상호작용을 쉽게 시각화해서 설명해 줍니다."
       },
       {
-        "title": "We Built a SaaS With a Team of AI Bots: The Honest Build Log (No Sales Yet)",
-        "channel": "Russell Kimble",
-        "link": "https://www.youtube.com/watch?v=jmnYClRskCw",
-        "thumbnail": "https://i.ytimg.com/vi/jmnYClRskCw/mqdefault.jpg",
-        "description": "AI 봇 팀원들과 함께 SaaS를 만든 솔직하고 날것 그대로의 빌드 기록기입니다."
+        "title": "Agentic Framework LangGraph explained in 8 minutes | Beginners Guide",
+        "channel": "W.W. AI Adventures",
+        "link": "https://www.youtube.com/watch?v=1Q_MDOWaljk",
+        "thumbnail": "https://i.ytimg.com/vi/1Q_MDOWaljk/mqdefault.jpg",
+        "description": "에이전틱 프레임워크의 대세로 떠오른 랭그래프를 8분 만에 마스터할 수 있는 알짜배기 영상입니다."
       },
       {
-        "title": "How To Build a Real SaaS Startup in Minutes Using AI in 2026",
-        "channel": "AI & Automations",
-        "link": "https://www.youtube.com/watch?v=jjGtEtCQ7iI",
-        "thumbnail": "https://i.ytimg.com/vi/jjGtEtCQ7iI/mqdefault.jpg",
-        "description": "2026년 현재, AI를 활용해 몇 분 만에 실제 작동하는 SaaS 스타트업을 구축하는 방법."
+        "title": "LangGraph Tutorial - How to Build Advanced AI Agent Systems",
+        "channel": "Tech With Tim",
+        "link": "https://www.youtube.com/watch?v=1w5cCXlh7JQ",
+        "thumbnail": "https://i.ytimg.com/vi/1w5cCXlh7JQ/mqdefault.jpg",
+        "description": "유명 개발 채널 Tech With Tim이 직접 보여주는 고급 AI 에이전트 시스템 빌딩 가이드. 실무에 적용하고 싶다면 필시청!"
       },
       {
-        "title": "I Rebuilt My SaaS Auth System in 6 Hours (Real Build Log)",
-        "channel": "KJ Ships",
-        "link": "https://www.youtube.com/watch?v=mB-Gkio0tIk",
-        "thumbnail": "https://i.ytimg.com/vi/mB-Gkio0tIk/mqdefault.jpg",
-        "description": "단 6시간 만에 SaaS 인증 시스템을 통째로 갈아엎은 개발자의 긴장감 넘치는 브이로그."
+        "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+        "channel": "freeCodeCamp.org",
+        "link": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+        "thumbnail": "https://i.ytimg.com/vi/jGg_1h0qzaM/mqdefault.jpg",
+        "description": "freeCodeCamp가 제공하는 파이썬 기반 랭그래프 풀코스 강좌. 복잡한 멀티 에이전트 아키텍처를 처음부터 끝까지 정주행해 보세요."
       },
       {
-        "title": "Building a Solo AI Startup (realistic coding vlog) | Part 03",
-        "channel": "Yash Raj Gupta",
-        "link": "https://www.youtube.com/watch?v=lYm_VTLRvBw",
-        "thumbnail": "https://i.ytimg.com/vi/lYm_VTLRvBw/mqdefault.jpg",
-        "description": "혼자서 AI 스타트업을 만들어가는 현실적인 코딩 브이로그 3탄."
+        "title": "LangChain vs LangGraph: A Tale of Two Frameworks",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=qAF1NjEVHhY",
+        "thumbnail": "https://i.ytimg.com/vi/qAF1NjEVHhY/mqdefault.jpg",
+        "description": "IBM 테크놀로지가 명쾌하게 분석해 주는 랭체인(LangChain)과 랭그래프(LangGraph)의 차이점과 선택 기준 정리 영상."
       },
       {
-        "title": "I gave myself 48 hours to build AI SaaS (did I make it?)",
-        "channel": "buildwithashal",
-        "link": "https://www.youtube.com/watch?v=XRRfUQumcyQ",
-        "thumbnail": "https://i.ytimg.com/vi/XRRfUQumcyQ/mqdefault.jpg",
-        "description": "48시간이라는 극한의 시간 제한 속에서 AI SaaS 구축에 도전한 개발자의 생생한 기록."
+        "title": "Agentic AI Tutorial for Beginners | Langgraph Tutorial",
+        "channel": "codebasics",
+        "link": "https://www.youtube.com/watch?v=CnXdddeZ4tQ",
+        "thumbnail": "https://i.ytimg.com/vi/CnXdddeZ4tQ/mqdefault.jpg",
+        "description": "개념부터 실습까지 직관적인 설명으로 유명한 codebasics의 랭그래프 기반 에이전틱 AI 초보자 튜토리얼."
       },
       {
-        "title": "Build AI Chatbot in 10 Minutes (Full AI SaaS Tutorial Step-by-Step)",
-        "channel": "Pixorial",
-        "link": "https://www.youtube.com/watch?v=P_yYDsNFbGk",
-        "thumbnail": "https://i.ytimg.com/vi/P_yYDsNFbGk/mqdefault.jpg",
-        "description": "단 10분 만에 AI 챗봇을 만들고 전체 SaaS 튜토리얼을 따라 할 수 있는 스텝바이스텝 가이드."
+        "title": "LangGraph Crash Course - Agent Workflows in Python",
+        "channel": "NeuralNine",
+        "link": "https://www.youtube.com/watch?v=uWLJAtMOVT0",
+        "thumbnail": "https://i.ytimg.com/vi/uWLJAtMOVT0/mqdefault.jpg",
+        "description": "파이썬으로 파워풀한 AI 에이전트 워크플로우를 구축하는 방법을 빠르게 훑어주는 크래시 코스!"
       }
     ]
   }
