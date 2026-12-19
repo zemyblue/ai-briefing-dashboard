@@ -1,100 +1,87 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "keywords": [
-    "AI 에이전트",
-    "데이터 보안",
-    "오픈소스 AI",
-    "인프라",
-    "머신러닝"
+    "AI에이전트",
+    "OpenAI",
+    "Anthropic",
+    "HuggingFace",
+    "프라이버시"
   ],
   "sections": {
     "hype_check": [],
     "tech_deep_dive": [
       {
-        "title": "말차 브랜드 PerfectTed, OpenAI 기술로 글로벌 스케일업 달성! 🍵",
-        "summary": "ChatGPT와 Codex, OpenAI API를 활용해 크리에이티브를 극대화하고 워크플로우를 자동화한 PerfectTed의 성공 스토리입니다.",
-        "content": "글로벌 말차 브랜드 PerfectTed가 OpenAI의 강력한 AI 툴을 전사적으로 도입하여 업무 효율성을 극대화했습니다. 단순 반복 업무 자동화부터 창의적인 워크플로우 구축까지 AI가 팀원들의 강력한 무기가 되어주는 비결을 엿볼 수 있습니다.",
-        "link": "https://openai.com/business/customer-stories/perfectted",
+        "title": "에이전트 시대의 인간 감독: OpenAI의 실험 추적",
+        "summary": "OpenAI가 AI 연구 중 Codex의 실험 설계와 인간의 감독 수준을 측정하기 시작했습니다.",
+        "content": "AI 에이전트가 스스로 실험을 설계하고 연구를 주도하는 시대가 왔습니다. OpenAI는 에이전트가 내리는 결정들을 연구진이 얼마나 정확하게 파악할 수 있는지 추적하며 안전망을 다지고 있습니다. 기술의 발전 속도가 무서울 정도네요 🚀",
+        "link": "https://openai.com/index/human-oversight-of-ai-research",
         "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
         "tags": [
           "OpenAI",
-          "ChatGPT",
-          "Business"
+          "Deep",
+          "Dive"
         ]
       },
       {
-        "title": "2026 선거와 AI: OpenAI의 글로벌 사후 리포트 🗳️",
-        "summary": "ChatGPT가 2026년 선거에서 유권자들의 신뢰할 수 있는 정보 탐색을 어떻게 도왔는지 되돌아봅니다.",
-        "content": "선거 기간 동안 AI의 오용을 막고 신뢰할 수 있는 정보를 제공하기 위한 OpenAI의 노력이 공개되었습니다. AI 시스템 보호와 가짜뉴스 방지를 위한 플랫폼의 책임감 있는 행보를 확인해 보세요.",
-        "link": "https://openai.com/index/global-post-election-report",
+        "title": "ChatGPT의 진화: 풀듀플렉스 비디오와 지능형 UI",
+        "summary": "GPT-Live-1.2를 통해 ChatGPT에 실시간 풀듀플렉스 비디오 기능이 탑재되었습니다.",
+        "content": "이제 ChatGPT가 듣고 말하는 것을 넘어, 카메라를 통해 사용자가 보여주는 화면을 실시간으로 보며 대화할 수 있게 되었습니다. 새로운 서버사이드 컴파일러와 클라이언트 런타임을 통해 UI 경험도 대폭 업그레이드되었네요 📺",
+        "link": "https://openai.com/index/introducing-gpt-live-1-2",
         "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
         "tags": [
           "OpenAI",
-          "Election",
-          "Safety"
+          "Deep",
+          "Dive"
         ]
       },
       {
-        "title": "브라우저 안에서 펼쳐지는 마법: Diffusers.js 출시! 🌐",
-        "summary": "로컬 이미지, 비디오, 음악 생성을 이제 브라우저에서 바로 경험할 수 있는 Diffusers.js가 공개되었습니다.",
-        "content": "허깅페이스 블로그를 통해 브라우저 환경에서 직접 미디어 생성 모델을 구동할 수 있는 Diffusers.js가 소개되었습니다. 무거운 서버 의존도 없이 클라이언트 사이드에서 펼쳐지는 생성형 AI의 진화를 만나보세요.",
-        "link": "https://huggingface.co/blog/diffusersjs",
-        "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
-        "tags": [
-          "Hugging Face",
-          "JavaScript",
-          "Generative AI"
-        ]
-      },
-      {
-        "title": "에이전트 메모리를 위한 'Eggshell' – 제로 LLM 호출 (Lean 4) 🥚",
-        "summary": "LLM 호출 없이 인크리멘털 워크 캐시로 동작하는 독특한 에이전트 메모리 시스템이 Hacker News에 등장했습니다.",
-        "content": "비싼 비용이 드는 LLM 호출을 최소화하고, Lean 4 기반의 증명 및 캐싱 메커니즘을 통해 에이전트의 기억력을 효율적으로 관리하는 실험적인 프로젝트입니다. 개발자들의 기발한 아이디어가 돋보이는 대목입니다.",
-        "link": "https://github.com/momonpya/eggshell",
-        "source": "Hacker News (LLM)",
-        "og_image": "https://repository-images.githubusercontent.com/1350640067/91d6ed05-0fcb-4e9d-b892-101c10537052",
-        "tags": [
-          "Hacker News",
-          "Agent",
-          "Memory"
-        ]
-      },
-      {
-        "title": "LLM이 봇을 직접 디자인하는 16비트 로봇 아레나, Bare Metal Brawl 🤖",
-        "summary": "AI가 설계한 봇으로 격투를 벌이는 결정론적 16비트 로봇 아레나 프로젝트가 주목받고 있습니다.",
-        "content": "개발자가 직접 코딩하는 대신 LLM이 로봇의 스펙과 행동 양식을 디자인하여 아레나에서 격돌하는 독특한 프로젝트입니다. 기술과 게이밍의 유쾌한 만남을 보여주는 수작입니다.",
-        "link": "https://baremetalbrawl.co.uk/",
-        "source": "Hacker News (LLM)",
-        "og_image": null,
-        "tags": [
-          "Hacker News",
-          "Robotics",
-          "LLM"
-        ]
-      },
-      {
-        "title": "클로드(Claude)의 새로운 무기: 다른 앱에서 바로 받아쓰기 기능 🎙️",
-        "summary": "Claude 데스크탑 앱의 새로운 퀵 라이트(Quick Write) 베타 기능을 통해 이제 다른 앱에서도 음성으로 텍스트를 입력할 수 있습니다.",
-        "content": "이메일 작성 중 키보드 단축키를 누르고 말하기만 하면 Claude가 알아서 텍스트를 입력해 주는 막강한 기능이 추가되었습니다. 복사·붙여넣기의 번거로움을 날려버릴 생산성 폭발 유틸리티입니다.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+        "title": "앤스로픽, 생물학 발견 검증을 위해 1억 달러 그랜트 풀다",
+        "summary": "Claude 에이전트들이 생성한 수만 개의 생물학 가설을 검증하기 위해 과학자들을 지원합니다.",
+        "content": "앤스로픽의 AI 에이전트들이 유전체 데이터를 분석해 수만 개의 신종 생물학적 가설을 만들어냈습니다. 이 대단한 발견들이 진짜인지 확인하기 위해 실제 과학자들에게 최대 1억 달러의 연구 그랜트를 쏜다고 하니, 과학계의 판도가 흔들릴 판입니다 🧬",
+        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
         "tags": [
           "Anthropic",
-          "Claude",
-          "Productivity"
+          "Deep",
+          "Dive"
         ]
       },
       {
-        "title": "No More Engine Support: Turning Any PyTorch Model into Fast LLM Inference",
-        "summary": "Article URL: https://arxiv.org/abs/2612.18018 Comments URL: https://news.ycombinator.com/item?id=50944667 Points: 2 # Comments: 0",
-        "content": "Article URL: https://arxiv.org/abs/2612.18018 Comments URL: https://news.ycombinator.com/item?id=50944667 Points: 2 # Comments: 0",
-        "link": "https://arxiv.org/abs/2612.18018",
+        "title": "브라우저에서 직접 돌리는 로컬 LLM, FerrisLM",
+        "summary": "오픈소스 브라우저 기반 로컬 LLM인 FerrisLM이 Hacker News에 등장했습니다.",
+        "content": "이제 서버를 거치지 않고 웹브라우저 안에서 직접 로컬 LLM을 구동할 수 있는 시대입니다. 가벼운 웹 환경에서 AI를 바로 테스트해보고 싶은 개발자들에게 아주 흥미로운 장난감이 될 것 같네요 🌐",
+        "link": "https://dmnk.co/ferrislm/app/",
         "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "HackerNews",
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "AI 에이전트 시대의 보안과 RAG의 진화",
+        "summary": "에이전트들이 대화창을 넘어 운영체제와 파일시스템을 넘나드는 위험성에 대한 경고",
+        "content": "에이전트가 똑똑해질수록 우리의 개인 정보와 파일 시스템에 접근하는 범위도 넓어지고 있습니다. 시그널(Signal) 같은 프라이버시 중심 앱들은 운영체제 레벨의 에이전트들이 데이터를 털어가는 '혈뇌장벽 붕괴' 현상을 경고하고 나섰습니다 🚨",
+        "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+        "source": "Hacker News (AI agents)",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "RAG",
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "CSR-RAG: An Efficient Retrieval System for Text-to-SQL on the Enterprise Scale",
+        "summary": "Article URL: https://arxiv.org/abs/2601.06564 Comments URL: https://news.ycombinator.com/item?id=50958943 Points: 1 # Comments: 0",
+        "content": "Article URL: https://arxiv.org/abs/2601.06564 Comments URL: https://news.ycombinator.com/item?id=50958943 Points: 1 # Comments: 0",
+        "link": "https://arxiv.org/abs/2601.06564",
+        "source": "Hacker News (RAG)",
         "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "tags": [
           "논문",
@@ -102,10 +89,22 @@
         ]
       },
       {
-        "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-        "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and…",
-        "content": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and task decomposition. The structural information needed for reasoning varies with both the graph topology and the query, making a single fixed decomposition strategy poorly suited to diverse tasks. To address this challenge, we propose RSIGraph, a recursively self-improving planner that refines explicit agent skills for graph partitioning through execution feedback. Specifically, the planner produces t…",
-        "link": "https://arxiv.org/abs/2612.25152",
+        "title": "VHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+        "summary": "Article URL: https://arxiv.org/abs/2612.20556 Comments URL: https://news.ycombinator.com/item?id=50950541 Points: 1 # Comments: 0",
+        "content": "Article URL: https://arxiv.org/abs/2612.20556 Comments URL: https://news.ycombinator.com/item?id=50950541 Points: 1 # Comments: 0",
+        "link": "https://arxiv.org/abs/2612.20556",
+        "source": "Hacker News (AI agents)",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+        "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth…",
+        "content": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects on recall. Methods: vigiTwin uses structured report data, contextual database frequencies and optional large language model extraction of demographic and source-context information. Subsequent classification is deterministic, assessing first non-independence, then same-case identity. In VigiBase, the WHO global database of adverse event reports, precision was assessed using 50 human-labelled pairs flagged by vigiMatch, and recall in three held-out du…",
+        "link": "https://arxiv.org/abs/2612.27260",
         "source": "arXiv cs.AI",
         "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "tags": [
@@ -114,35 +113,35 @@
         ]
       },
       {
-        "title": "Calibrating Agentic LLMs for Clinical Prediction",
-        "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimina…",
-        "content": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding treatment and prevention decision-making. In this work, we provide conditional theoretical analyses of how agentic LLM architectures, task knowledge, and tool use affect calibration performance in clinical prediction. Motivated by these analyses, we propose $C^2$Align, a Calibrated and Clinically Aligned framework, to optimize calibration while maintaining or even improving discrimination. $C^2$Al…",
-        "link": "https://arxiv.org/abs/2612.25160",
-        "source": "arXiv cs.AI",
-        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "tags": [
-          "논문",
-          "arXiv"
-        ]
-      },
-      {
-        "title": "An update on independent evaluators",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-        "source": "Anthropic News",
-        "og_image": "https://assets.claude.com/838f435f6184a6d5e3820c31a311c2567c0c8e35.jpg",
+        "title": "How we built Intelligent UI in ChatGPT",
+        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "content": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "link": "https://openai.com/index/how-we-built-intelligent-ui",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
         "tags": [
           "Deep",
           "Dive"
         ]
       },
       {
-        "title": "Preparing for the 2026 US midterms",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/2026-us-midterms",
-        "source": "Anthropic News",
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "content": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "content": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "link": "https://openai.com/business/customer-stories/qodo",
+        "source": "OpenAI News",
         "og_image": null,
         "tags": [
           "Deep",
@@ -150,10 +149,34 @@
         ]
       },
       {
-        "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "title": "Market beyond your means",
+        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "content": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "link": "https://openai.com/index/market-beyond-your-means",
+        "source": "OpenAI News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "From better models to faster inference with Etched",
+        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "content": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "link": "https://openai.com/index/faster-inference-with-etched",
+        "source": "OpenAI News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
         "summary": "",
         "content": "",
-        "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+        "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
         "source": "Hugging Face Blog",
         "og_image": null,
         "tags": [
@@ -162,10 +185,10 @@
         ]
       },
       {
-        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
         "summary": "",
         "content": "",
-        "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "link": "https://huggingface.co/blog/qwen4-harness-adapters",
         "source": "Hugging Face Blog",
         "og_image": null,
         "tags": [
@@ -174,10 +197,10 @@
         ]
       },
       {
-        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
         "summary": "",
         "content": "",
-        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
         "source": "Hugging Face Blog",
         "og_image": null,
         "tags": [
@@ -186,10 +209,10 @@
         ]
       },
       {
-        "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
         "summary": "",
         "content": "",
-        "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+        "link": "https://huggingface.co/blog/token-pooling",
         "source": "Hugging Face Blog",
         "og_image": null,
         "tags": [
@@ -198,34 +221,10 @@
         ]
       },
       {
-        "title": "SmolSwarm: learning to collaborate through self-distillation",
+        "title": "Decision Models in Hugging Face",
         "summary": "",
         "content": "",
-        "link": "https://huggingface.co/blog/smolswarm",
-        "source": "Hugging Face Blog",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Hugging Face Memo Series",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-        "source": "Hugging Face Blog",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+        "link": "https://huggingface.co/blog/decision",
         "source": "Hugging Face Blog",
         "og_image": null,
         "tags": [
@@ -236,60 +235,25 @@
     ],
     "watch_this": [
       {
-        "title": "Model Context Protocol Clearly Explained | MCP Beyond the Hype",
-        "channel": "codebasics",
-        "link": "https://www.youtube.com/watch?v=tzrwxLNHtRY",
-        "thumbnail": "https://i.ytimg.com/vi/tzrwxLNHtRY/mqdefault.jpg",
-        "description": "최근 AI 업계를 뒤흔들고 있는 Model Context Protocol(MCP)의 개념과 그 실체를 거품을 쫙 빼고 명확하게 파헤쳐봅니다."
+        "title": "Google Gemini 2.5 Flash Image (Nano Banana) - 20 Creative Use Cases",
+        "channel": "Astrovah",
+        "link": "https://www.youtube.com/watch?v=-tMERzjAvgw",
+        "thumbnail": "https://i.ytimg.com/vi/-tMERzjAvgw/mqdefault.jpg",
+        "description": "구글의 최신 이미지 생성 모델인 Gemini 2.5 Flash Image(Nano Banana)를 활용한 20가지 창의적인 유즈케이스를 만나보세요!"
       },
       {
-        "title": "What is MCP? Integrate AI Agents with Databases &amp; APIs",
-        "channel": "IBM Technology",
-        "link": "https://www.youtube.com/watch?v=eur8dUO9mvE",
-        "thumbnail": "https://i.ytimg.com/vi/eur8dUO9mvE/mqdefault.jpg",
-        "description": "IBM 기술 채널에서 설명하는 MCP! AI 에이전트가 데이터베이스 및 API와 어떻게 안전하게 통합되는지 핵심을 짚어줍니다."
+        "title": "Learn to Build with Gemini Nano-Banana (Gemini 2.5 Flash Image)",
+        "channel": "Google for Developers",
+        "link": "https://www.youtube.com/watch?v=UTdfxFyOQTI",
+        "thumbnail": "https://i.ytimg.com/vi/UTdfxFyOQTI/mqdefault.jpg",
+        "description": "구글 개발자 채널에서 직접 알려주는 Gemini Nano-Banana(Gemini 2.5 Flash Image) 활용 빌드 가이드입니다."
       },
       {
-        "title": "Model Context Protocol (MCP) Explained for Beginners: AI Flight Booking Demo!",
-        "channel": "KodeKloud",
-        "link": "https://www.youtube.com/watch?v=E2DEHOEbzks",
-        "thumbnail": "https://i.ytimg.com/vi/E2DEHOEbzks/mqdefault.jpg",
-        "description": "초보자도 이해하기 쉬운 MCP 설명과 함께, AI 항공권 예약 데모를 통해 실제로 어떻게 작동하는지 눈으로 직접 확인하세요."
-      },
-      {
-        "title": "MCP Tutorial: Build Your First MCP Server and Client from Scratch (Free Labs)",
-        "channel": "KodeKloud",
-        "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE",
-        "thumbnail": "https://i.ytimg.com/vi/RhTiAOGwbYE/mqdefault.jpg",
-        "description": "백지 상태에서 시작하는 나만의 첫 번째 MCP 서버와 클라이언트 구축 실습 튜토리얼입니다. 개발자라면 꼭 시청하세요!"
-      },
-      {
-        "title": "MCP In 26 Minutes (Model Context Protocol)",
-        "channel": "Tina Huang",
-        "link": "https://www.youtube.com/watch?v=kOhLoixrJXo",
-        "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/mqdefault.jpg",
-        "description": "단 26분 만에 마스터하는 Model Context Protocol 완벽 가이드. 티나 황이 전해주는 간결하고 명쾌한 테크 브리핑입니다."
-      },
-      {
-        "title": "MCP Explained in 2 Minutes (Model Context Protocol)",
-        "channel": "9x",
-        "link": "https://www.youtube.com/watch?v=taeX8tgpPRQ",
-        "thumbnail": "https://i.ytimg.com/vi/taeX8tgpPRQ/mqdefault.jpg",
-        "description": "시간이 없다고요? 딱 2분 만에 MCP의 핵심 개념과 트렌드를 압축해서 전달해 드립니다."
-      },
-      {
-        "title": "All You Need To Know About Model Context Protocol(MCP)",
-        "channel": "Krish Naik",
-        "link": "https://www.youtube.com/watch?v=-UQ6OZywZ2I",
-        "thumbnail": "https://i.ytimg.com/vi/-UQ6OZywZ2I/mqdefault.jpg",
-        "description": "크리시 나이과 함께 알아보는 MCP의 모든 것. AI 생태계의 새로운 표준으로 떠오르는 이유를 분석합니다."
-      },
-      {
-        "title": "How Model Context Protocol (MCP) actually works",
-        "channel": "Google Cloud Tech",
-        "link": "https://www.youtube.com/watch?v=cGuyrANVi4A",
-        "thumbnail": "https://i.ytimg.com/vi/cGuyrANVi4A/mqdefault.jpg",
-        "description": "구글 클라우드 테크가 알려주는 Model Context Protocol의 내부 동작 원리 대공개! 아키텍처가 궁금한 분들께 추천합니다."
+        "title": "【誰でも簡単】Gemini 2.5 Flash Image（Nano Banana）の使い方【Googleの画像生成AI】",
+        "channel": "Mappy Photo",
+        "link": "https://www.youtube.com/watch?v=7rJGTsyruIg",
+        "thumbnail": "https://i.ytimg.com/vi/7rJGTsyruIg/mqdefault.jpg",
+        "description": "누구나 쉽고 빠르게 따라 할 수 있는 구글 이미지 생성 AI, Gemini 2.5 Flash Image 사용법 총정리!"
       }
     ]
   }
