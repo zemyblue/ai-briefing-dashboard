@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "keywords": [
+    "AI에이전트",
+    "OpenAI",
+    "Anthropic",
+    "HuggingFace",
+    "프라이버시"
+  ],
+  "sections": {
+    "hype_check": [],
+    "tech_deep_dive": [
+      {
+        "title": "에이전트 시대의 인간 감독: OpenAI의 실험 추적",
+        "summary": "OpenAI가 AI 연구 중 Codex의 실험 설계와 인간의 감독 수준을 측정하기 시작했습니다.",
+        "content": "AI 에이전트가 스스로 실험을 설계하고 연구를 주도하는 시대가 왔습니다. OpenAI는 에이전트가 내리는 결정들을 연구진이 얼마나 정확하게 파악할 수 있는지 추적하며 안전망을 다지고 있습니다. 기술의 발전 속도가 무서울 정도네요 🚀",
+        "link": "https://openai.com/index/human-oversight-of-ai-research",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "OpenAI",
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "ChatGPT의 진화: 풀듀플렉스 비디오와 지능형 UI",
+        "summary": "GPT-Live-1.2를 통해 ChatGPT에 실시간 풀듀플렉스 비디오 기능이 탑재되었습니다.",
+        "content": "이제 ChatGPT가 듣고 말하는 것을 넘어, 카메라를 통해 사용자가 보여주는 화면을 실시간으로 보며 대화할 수 있게 되었습니다. 새로운 서버사이드 컴파일러와 클라이언트 런타임을 통해 UI 경험도 대폭 업그레이드되었네요 📺",
+        "link": "https://openai.com/index/introducing-gpt-live-1-2",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "OpenAI",
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "앤스로픽, 생물학 발견 검증을 위해 1억 달러 그랜트 풀다",
+        "summary": "Claude 에이전트들이 생성한 수만 개의 생물학 가설을 검증하기 위해 과학자들을 지원합니다.",
+        "content": "앤스로픽의 AI 에이전트들이 유전체 데이터를 분석해 수만 개의 신종 생물학적 가설을 만들어냈습니다. 이 대단한 발견들이 진짜인지 확인하기 위해 실제 과학자들에게 최대 1억 달러의 연구 그랜트를 쏜다고 하니, 과학계의 판도가 흔들릴 판입니다 🧬",
+        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+        "tags": [
+          "Anthropic",
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "브라우저에서 직접 돌리는 로컬 LLM, FerrisLM",
+        "summary": "오픈소스 브라우저 기반 로컬 LLM인 FerrisLM이 Hacker News에 등장했습니다.",
+        "content": "이제 서버를 거치지 않고 웹브라우저 안에서 직접 로컬 LLM을 구동할 수 있는 시대입니다. 가벼운 웹 환경에서 AI를 바로 테스트해보고 싶은 개발자들에게 아주 흥미로운 장난감이 될 것 같네요 🌐",
+        "link": "https://dmnk.co/ferrislm/app/",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "HackerNews",
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "AI 에이전트 시대의 보안과 RAG의 진화",
+        "summary": "에이전트들이 대화창을 넘어 운영체제와 파일시스템을 넘나드는 위험성에 대한 경고",
+        "content": "에이전트가 똑똑해질수록 우리의 개인 정보와 파일 시스템에 접근하는 범위도 넓어지고 있습니다. 시그널(Signal) 같은 프라이버시 중심 앱들은 운영체제 레벨의 에이전트들이 데이터를 털어가는 '혈뇌장벽 붕괴' 현상을 경고하고 나섰습니다 🚨",
+        "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+        "source": "Hacker News (AI agents)",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "RAG",
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "CSR-RAG: An Efficient Retrieval System for Text-to-SQL on the Enterprise Scale",
+        "summary": "Article URL: https://arxiv.org/abs/2601.06564 Comments URL: https://news.ycombinator.com/item?id=50958943 Points: 1 # Comments: 0",
+        "content": "Article URL: https://arxiv.org/abs/2601.06564 Comments URL: https://news.ycombinator.com/item?id=50958943 Points: 1 # Comments: 0",
+        "link": "https://arxiv.org/abs/2601.06564",
+        "source": "Hacker News (RAG)",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "VHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+        "summary": "Article URL: https://arxiv.org/abs/2612.20556 Comments URL: https://news.ycombinator.com/item?id=50950541 Points: 1 # Comments: 0",
+        "content": "Article URL: https://arxiv.org/abs/2612.20556 Comments URL: https://news.ycombinator.com/item?id=50950541 Points: 1 # Comments: 0",
+        "link": "https://arxiv.org/abs/2612.20556",
+        "source": "Hacker News (AI agents)",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+        "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth…",
+        "content": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects on recall. Methods: vigiTwin uses structured report data, contextual database frequencies and optional large language model extraction of demographic and source-context information. Subsequent classification is deterministic, assessing first non-independence, then same-case identity. In VigiBase, the WHO global database of adverse event reports, precision was assessed using 50 human-labelled pairs flagged by vigiMatch, and recall in three held-out du…",
+        "link": "https://arxiv.org/abs/2612.27260",
+        "source": "arXiv cs.AI",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "How we built Intelligent UI in ChatGPT",
+        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "content": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "link": "https://openai.com/index/how-we-built-intelligent-ui",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "content": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "content": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "link": "https://openai.com/business/customer-stories/qodo",
+        "source": "OpenAI News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Market beyond your means",
+        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "content": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "link": "https://openai.com/index/market-beyond-your-means",
+        "source": "OpenAI News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "From better models to faster inference with Etched",
+        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "content": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "link": "https://openai.com/index/faster-inference-with-etched",
+        "source": "OpenAI News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/token-pooling",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Decision Models in Hugging Face",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/decision",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      }
+    ],
+    "watch_this": [
+      {
+        "title": "Google Gemini 2.5 Flash Image (Nano Banana) - 20 Creative Use Cases",
+        "channel": "Astrovah",
+        "link": "https://www.youtube.com/watch?v=-tMERzjAvgw",
+        "thumbnail": "https://i.ytimg.com/vi/-tMERzjAvgw/mqdefault.jpg",
+        "description": "구글의 최신 이미지 생성 모델인 Gemini 2.5 Flash Image(Nano Banana)를 활용한 20가지 창의적인 유즈케이스를 만나보세요!"
+      },
+      {
+        "title": "Learn to Build with Gemini Nano-Banana (Gemini 2.5 Flash Image)",
+        "channel": "Google for Developers",
+        "link": "https://www.youtube.com/watch?v=UTdfxFyOQTI",
+        "thumbnail": "https://i.ytimg.com/vi/UTdfxFyOQTI/mqdefault.jpg",
+        "description": "구글 개발자 채널에서 직접 알려주는 Gemini Nano-Banana(Gemini 2.5 Flash Image) 활용 빌드 가이드입니다."
+      },
+      {
+        "title": "【誰でも簡単】Gemini 2.5 Flash Image（Nano Banana）の使い方【Googleの画像生成AI】",
+        "channel": "Mappy Photo",
+        "link": "https://www.youtube.com/watch?v=7rJGTsyruIg",
+        "thumbnail": "https://i.ytimg.com/vi/7rJGTsyruIg/mqdefault.jpg",
+        "description": "누구나 쉽고 빠르게 따라 할 수 있는 구글 이미지 생성 AI, Gemini 2.5 Flash Image 사용법 총정리!"
+      }
+    ]
+  }
+}
