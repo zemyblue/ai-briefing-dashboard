@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "keywords": [
+    "AI",
+    "테크",
+    "트렌드",
+    "오픈소스",
+    "클로드"
+  ],
+  "sections": {
+    "hype_check": [],
+    "tech_deep_dive": [
+      {
+        "title": "온디바이스 AI의 새로운 기준, Qwen 4",
+        "summary": "Hugging Face 블로그에 온디바이스 환경에서 작동하는 강력한 Qwen 4 인텔리전스가 상륙했습니다.",
+        "content": "가벼우면서도 강력한 성능을 자랑하는 Qwen 4가 공개되면서 기기 자체(On-device)에서 AI를 구동하는 시대가 한층 더 가까워졌습니다. 개발자들과 유저들 모두에게 환영받을 만한 최신 온디바이스 AI 모델의 진화를 확인해 보세요.",
+        "link": "https://huggingface.co/blog/qwen4",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+        "tags": [
+          "AI",
+          "OnDevice",
+          "Qwen"
+        ]
+      },
+      {
+        "title": "영어 점수가 다 말해주지 않는다? EVA-Bench 다국어 확장",
+        "summary": "영어 중심의 성능 평가를 넘어선 다국어 벤치마크 EVA-Bench의 새로운 리포트가 공개되었습니다.",
+        "content": "전 세계 다양한 언어 환경에서 AI 모델의 진짜 실력을 평가하기란 쉽지 않습니다. Hugging Face 블로그를 통해 소개된 다국어 EVA-Bench는 기존 영어 위주의 평가가 놓치고 있던 맹점을 예리하게 짚어냅니다.",
+        "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+        "tags": [
+          "Benchmark",
+          "Multilingual"
+        ]
+      },
+      {
+        "title": "오픈 ASR 리더보드에 합류한 Voice Code Bench",
+        "summary": "음성 인식 및 코딩 능력을 동시에 평가하는 Voice Code Bench가 오픈 ASR 리더보드에 가세했습니다.",
+        "content": "음성으로 코딩을 제어하고 이해하는 능력이 점점 중요해지는 시점입니다. Voice Code Bench의 합류로 개발자들은 음성 기반 모델의 성능을 더욱 투겁고 정확하게 비교할 수 있게 되었습니다.",
+        "link": "https://huggingface.co/blog/voice-code-bench",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
+        "tags": [
+          "ASR",
+          "VoiceCode",
+          "Leaderboard"
+        ]
+      },
+      {
+        "title": "2026년 가을: 허깅페이스 오픈소스 생태계 현주소",
+        "summary": "Hugging Face가 바라본 2026년 가을 오픈소스 AI 생태계의 트렌드와 현황을 총정리했습니다.",
+        "content": "오픈소스 AI는 매일같이 폭풍 성장 중입니다. 이번 리포트에서는 전 세계 커뮤니티와 개발자들이 만들어낸 2026년 하반기 생태계의 핵심 변화와 마일스톤을 짚어봅니다.",
+        "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
+        "tags": [
+          "OpenSource",
+          "HuggingFace"
+        ]
+      },
+      {
+        "title": "문서 변환의 끝판왕? Granite Docling V2 등장",
+        "summary": "IBM Granite가 선보인 콤팩트 비전-언어 모델로 문서 변환 작업을 엔드투엔드로 완벽하게 처리합니다.",
+        "content": "복잡하고 방대한 문서를 다루는 것은 AI에게도 골치 아픈 일입니다. Granite Docling V2는 가볍고 효율적인 비전-언어 모델 구조를 통해 문서 변환 및 이해를 완벽에 가깝게 지원합니다.",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+        "tags": [
+          "VisionLanguage",
+          "Document",
+          "IBM"
+        ]
+      },
+      {
+        "title": "이상한 나라의 엣지 AI (Edge AI in wonderland)",
+        "summary": "Arm과 허깅페이스가 함께 파헤친 엣지 AI의 매혹적인 세계로 여러분을 초대합니다.",
+        "content": "클라우드 서버를 거치지 않고 내 손 안의 기기에서 똑똑하게 동작하는 엣지 AI. 그 무한한 가능성과 기술적 난제들을 Arm의 시선으로 흥미롭게 풀어냈습니다.",
+        "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg",
+        "tags": [
+          "EdgeAI",
+          "Arm"
+        ]
+      },
+      {
+        "title": "전문가들을 한데 묶어주는 아마존의 HOPE 전략",
+        "summary": "고차 가지치기(Higher-Order Pruning) 기법을 통해 전문가 모델들의 결속력을 지키는 방법이 공개되었습니다.",
+        "content": "방대한 Mixture of Experts(MoE) 모델을 다룰 때 성능 저하 없이 효율성을 높이는 것은 핵심 과제입니다. 아마존이 제안하는 HOPE는 전문가(Expert)들의 파트너십을 안정적으로 유지하는 기발한 해법을 제시합니다.",
+        "link": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6ab2f79bd8000a811c648a32/xZT8tg4be3bgZIx2EQS_m.png",
+        "tags": [
+          "Amazon",
+          "MoE",
+          "Optimization"
+        ]
+      },
+      {
+        "title": "더 넓고 투명해진 CWE-bench v2",
+        "summary": "코드 보안 취약점 벤치마크인 CWE-bench가 더 강력한 커버리지와 투명성으로 업그레이드되었습니다.",
+        "content": "AI가 작성하거나 검토하는 코드의 보안은 타협할 수 없는 영역입니다. CWE-bench v2는 개발자들이 AI 코드의 취약점을 더욱 철저하고 투명하게 검증할 수 있도록 돕습니다.",
+        "link": "https://huggingface.co/blog/cwe-bench",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/cwe-bench/thumbnail.jpg",
+        "tags": [
+          "Security",
+          "CWE",
+          "Benchmark"
+        ]
+      },
+      {
+        "title": "LLM 스팸의 시대: 우리는 어디로 향하고 있는가",
+        "summary": "인공지능이 대량 생산해 내는 LLM 스팸 문제에 대한 해커뉴스 토론과 블로그 인사이트입니다.",
+        "content": "누구나 쉽게 글과 콘텐츠를 찍어낼 수 있게 되면서 인터넷은 LLM이 생성한 스팸으로 오염될 위기에 처했습니다. 이 기술적 부작용을 어떻게 헤쳐나갈지 개발자와 크리에이터들의 고민이 깊어집니다.",
+        "link": "https://sjer.red/blog/2026/llm-spam/",
+        "source": "Hacker News (LLM)",
+        "og_image": "https://sjer.red/blog/2026/llm-spam/index.png",
+        "tags": [
+          "LLMSpam",
+          "HackerNews"
+        ]
+      },
+      {
+        "title": "자율 LLM 에이전트로 여는 오픈월드 인공생명, OpenLife",
+        "summary": "오픈월드 환경에서 스스로 살아 움직이는 인공생명을 향한 연구가 발표되었습니다.",
+        "content": "자율주행이나 챗봇을 넘어, 이제 LLM 에이전트가 가상 생태계 속에서 스스로 판단하고 행동하는 인공생명(Artificial Life) 연구가 활발합니다. MIT 출판물을 통해 그 흥미로운 미래를 엿보세요.",
+        "link": "https://direct.mit.edu/isal/proceedings/isal2026/38/110/138198",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "ArtificialLife",
+          "LLMAgents"
+        ]
+      },
+      {
+        "title": "잠재 희소 어텐션으로 LLM 컨텍스트를 1,000만 토큰까지 확장하기",
+        "summary": "Prefrontal-AI가 공개한 잠재 희소 어텐션(Latent Sparse Attention) 기술로 엄청난 규모의 컨텍스트를 소화합니다.",
+        "content": "책 수십 권 분량인 10M 토큰의 방대한 컨텍스트를 LLM에 주입하는 것은 엄청난 컴퓨팅 자원을 요구합니다. 이 레포지토리는 메모리 효율을 극적으로 끌어올려 대규모 컨텍스트를 처리하는 기법을 공유합니다.",
+        "link": "https://github.com/Prefrontal-AI/latent-sparse-attention",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "ContextWindow",
+          "SparseAttention",
+          "GitHub"
+        ]
+      },
+      {
+        "title": "Show HN: AI 코드를 위한 SoC 승인 및 LLM 게이트웨이 인증, VeriLine",
+        "summary": "AI가 작성한 코드의 안전성과 하드웨어 승인을 검증하는 쇼케이스 프로젝트가 해커뉴스에 등장했습니다.",
+        "content": "AI가 짜준 코드를 프로덕션 환경에 그대로 올리기 찝찝하셨나요? VeriLine은 SoC 승인과 LLM 게이트웨이 어테스션을 통해 AI 코드를 안전하게 검증하고 승인해 주는 유용한 툴입니다.",
+        "link": "https://veriline.org",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "VeriLine",
+          "AICode",
+          "ShowHN"
+        ]
+      },
+      {
+        "title": "Show HN: LLM과 함께 즐기는 나만의 롤플레이 앱, First Person Tales",
+        "summary": "개발자가 직접 비개발자 관점에서 LLM의 한계를 깨부수며 만든 1인칭 역할극 앱입니다.",
+        "content": "기존 플랫폼들의 제한적인 롤플레이에 실망한 개발자가 이미지 생성, 번역 등 유용한 툴을 꾹꾹 눌러 담아 만든 미니멀 앱입니다. LLM의 강력한 도움을 받아 아이디어를 현실로 구현한 훈훈한 사례입니다.",
+        "link": "https://github.com/ElunGR/first-person-tales",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "Roleplay",
+          "LLMApp",
+          "ShowHN"
+        ]
+      },
+      {
+        "title": "LLM 세션이 너무 혼란스러워서 직접 만들었습니다, with-my-dashboards",
+        "summary": "넘쳐나는 LLM 대화 세션에 정신이 혼미해진 개발자가 직접 구축한 대시보드 도구입니다.",
+        "content": "매일같이 쌓이는 AI와의 채팅과 작업 세션들을 관리하기 힘들 때, 개발자는 코딩을 합니다. 나만의 데스크탑 환경에서 LLM 세션을 깔끔하게 정리하고 통제할 수 있는 실용적인 툴을 만나보세요.",
+        "link": "https://www.pangglow.com/files/blog/run-my-desktop.html?from=hn2",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "Dashboard",
+          "Productivity"
+        ]
+      },
+      {
+        "title": "AI가 더 좋아진 만큼, 대중의 반발도 거세졌던 2026년 결산",
+        "summary": "챗봇에서 에이전트로 진화한 AI의 명과 암, 그리고 끊이지 않는 백악관과 빅테크 논란을 더버지와 함께 돌아봅니다.",
+        "content": "2026년은 AI 모델이 비약적으로 똑똑해진 해이자, 데이터센터, 천문학적인 비용, 테크 CEO들의 정치적 행보로 인해 대중의 분노와 규제 압박이 극에 달한 해였습니다. 젠슨 황의 '코튼 시대' 패션부터 앤스로픽과 오픈AI의 비즈니스 전환까지, 한 해를 뜨겁게 달군 AI 가십과 전망을 심층 분석합니다.",
+        "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "source": "The Verge AI",
+        "og_image": null,
+        "tags": [
+          "TheVerge",
+          "YearInReview",
+          "AIBacklash"
+        ]
+      },
+      {
+        "title": "물론 AI는 GTA VI를 만들 수 없습니다",
+        "summary": "인간의 치밀한 장인정신과 창의성이 빚어낸 역대급 문화 콘텐츠 GTA VI를 통해 AI의 한계를 논합니다.",
+        "content": "역대급 흥행을 기록한 GTA VI는 인간 디자이너들이 플레이어의 동선을 예측하고 구석구석 심어둔 디테일의 승리입니다. AI 업계가 금방이라도 이를 대체할 수 있을 것처럼 호들갑을 떨지만, 진정한 창의성의 영역에서 인간의 위대함을 다시 한번 증명합니다.",
+        "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+        "source": "The Verge AI",
+        "og_image": null,
+        "tags": [
+          "GTA6",
+          "HumanCreativity",
+          "Gaming"
+        ]
+      },
+      {
+        "title": "챗봇의 진화: ChatGPT Skydive 음성 제어 기능이 윈도우에도 상륙!",
+        "summary": "맥OS 전용이었던 오프나이의 고속 컴퓨터 음성 제어 기능 'Skydive'가 이제 윈도우 데스크탑 앱에서도 지원됩니다.",
+        "content": "컴퓨터를 사람처럼 빠르게 조작할 수 있는 OpenAI의 Skydive 기능이 윈도우 앱으로 확장되었습니다. 플러스 및 비즈니스 스탠다드 구독자들도 잠시 동안 무료로 체험할 수 있는 기회가 열렸으니 지금 바로 마이크에 대고 컴퓨터를 부려보세요!",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "source": "The Verge AI",
+        "og_image": null,
+        "tags": [
+          "OpenAI",
+          "ChatGPT",
+          "Skydive",
+          "Windows"
+        ]
+      },
+      {
+        "title": "스타트업 삼키는 '역방향 인수합병'도 반독점 심사 받는다",
+        "summary": "FTC와 DOJ가 인재와 기술을 동시에 흡수하는 빅테크의 신종 인수 형태에 칼을 빼 들었습니다.",
+        "content": "AI 시대에 빅테크들이 스타트업의 핵심 인재와 기술만 쏙 빼먹는 이른바 '역방향 인수합병(Reverse Acquihires)'이 일상화되었습니다. 미 연방거래위원회(FTC)와 법무부(DOJ)가 이에 대한 엄격한 반독점 심사 지침을 발표하며 규제의 고삐를 바짝 조이고 있습니다.",
+        "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "source": "The Verge AI",
+        "og_image": null,
+        "tags": [
+          "Antitrust",
+          "FTC",
+          "DOJ",
+          "Acquihires"
+        ]
+      }
+    ],
+    "watch_this": [
+      {
+        "title": "Complete RAG Crash Course With Langchain In 2 Hours",
+        "channel": "Krish Naik",
+        "link": "https://www.youtube.com/watch?v=o126p1QN_RI",
+        "thumbnail": "https://i.ytimg.com/vi/o126p1QN_RI/mqdefault.jpg",
+        "description": "랑체인(Langchain)을 활용한 RAG(Retrieval-Augmented Generation) 시스템 구축의 모든 것을 2시간 만에 마스터하는 크러시 코스입니다."
+      },
+      {
+        "title": "How to Build RAG From Scratch in 50 Lines of Python - Full Tutorial",
+        "channel": "Tech With Tim",
+        "link": "https://www.youtube.com/watch?v=f9uAG3AQGWM",
+        "thumbnail": "https://i.ytimg.com/vi/f9uAG3AQGWM/mqdefault.jpg",
+        "description": "파이썬 단 50줄의 코드로 바닥부터 차근차근 RAG 시스템을 구현해 보는 초간단 전체 튜토리얼 영상입니다."
+      },
+      {
+        "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+        "channel": "freeCodeCamp.org",
+        "link": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+        "thumbnail": "https://i.ytimg.com/vi/sVcwVQRHIc8/mqdefault.jpg",
+        "description": "실제 LangChain 엔지니어가 직접 알려주는 파이썬 기반 RAG 기초 완벽 가이드로 AI 개발 역량을 높여보세요."
+      },
+      {
+        "title": "Simplest RAG Explanation with Working Code! Beginner Friendly Step-by-Step Example",
+        "channel": "Keerti Purswani",
+        "link": "https://www.youtube.com/watch?v=wzssm02u35I",
+        "thumbnail": "https://i.ytimg.com/vi/wzssm02u35I/mqdefault.jpg",
+        "description": "초보자도 눈높이에 딱 맞춘 작동하는 코드와 함께 가장 쉽게 이해할 수 있는 RAG 스텝 바이 스텝 예제입니다."
+      },
+      {
+        "title": "RAG Crash Course for Beginners",
+        "channel": "KodeKloud",
+        "link": "https://www.youtube.com/watch?v=swvzKSOEluc",
+        "thumbnail": "https://i.ytimg.com/vi/swvzKSOEluc/mqdefault.jpg",
+        "description": "AI 입문자들을 위해 RAG 개념과 핵심 작동 원리를 군더더기 없이 알차게 압축해서 전달하는 크러시 코스입니다."
+      },
+      {
+        "title": "RAG Crash Course: 5 Levels from Basic to Agentic RAG",
+        "channel": "AI with Hassan",
+        "link": "https://www.youtube.com/watch?v=hYYk9S_8UXg",
+        "thumbnail": "https://i.ytimg.com/vi/hYYk9S_8UXg/mqdefault.jpg",
+        "description": "기본적인 RAG부터 고도화된 에이전틱(Agentic) RAG까지 총 5가지 레벨로 나누어 체계적으로 파헤쳐 봅니다."
+      },
+      {
+        "title": "How to Build a RAG System That Actually Works",
+        "channel": "Better Stack",
+        "link": "https://www.youtube.com/watch?v=pvCabUerwss",
+        "thumbnail": "https://i.ytimg.com/vi/pvCabUerwss/mqdefault.jpg",
+        "description": "뜬구름 잡는 이론이 아니라, 실제 프로덕션 환경에서 제대로 작동하고 뚝심 있게 버티는 RAG 시스템 구축 노하우입니다."
+      },
+      {
+        "title": "RAG Explained For Beginners",
+        "channel": "KodeKloud",
+        "link": "https://www.youtube.com/watch?v=_HQ2H_0Ayy0",
+        "thumbnail": "https://i.ytimg.com/vi/_HQ2H_0Ayy0/mqdefault.jpg",
+        "description": "검색 증강 생성(RAG)이 도대체 무엇이고 왜 대세인지 왕초보도 이해하기 쉽게 찰떡 비유로 설명해 주는 영상입니다."
+      }
+    ]
+  }
+}
