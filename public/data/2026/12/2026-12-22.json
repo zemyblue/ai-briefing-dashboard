@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "keywords": [
+    "OpenAI",
+    "Anthropic",
+    "GPU",
+    "CUDA",
+    "AI규제"
+  ],
+  "sections": {
+    "hype_check": [],
+    "tech_deep_dive": [
+      {
+        "title": "OpenAI의 새로운 야심작, 'Voyager' 등장! 🚀",
+        "summary": "기업과 연구자들에게 AI 역량의 다음 도약을 제공하는 프로그램입니다.",
+        "content": "OpenAI가 오랜 난제를 해결하고 전례 없는 결과를 달성하기 위한 새로운 프로그램 'Voyager'를 공개했습니다. 기업과 연구원들이 최첨단 AI 기능을 직접 활용할 수 있도록 지원하며, 다양한 산업계의 기술적 한계를 뛰어넘을 것으로 기대됩니다. 과연 어떤 충격적인 협업 결과물이 나올지 벌써부터 흥미진진하네요!",
+        "link": "https://openai.com/index/voyager",
+        "source": "OpenAI News",
+        "og_image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+        "tags": [
+          "OpenAI",
+          "Voyager",
+          "AI역량"
+        ]
+      },
+      {
+        "title": "물리학계에 뛰어든 GPT-Ada, 우주 가속을 모델링하다 🌌",
+        "summary": "GPT-Ada가 물리학자들이 수십 년간 풀지 못한 난제를 해결하는 데 기여했습니다.",
+        "content": "최근 두 편의 프리프린트 논문에서 물리학자들은 OpenAI의 GPT-Ada가 가속 팽창하는 우주를 모델링하고 표준 모형을 실시간 시뮬레이션하는 데 큰 도움을 주었다고 밝혔습니다. 이제 AI는 단순한 챗봇을 넘어 과학의 최전선에서 인류의 지적 지평을 넓히고 있네요!",
+        "link": "https://openai.com/index/gpt-ada-physics",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+        "tags": [
+          "GPT-Ada",
+          "물리학",
+          "우주모형"
+        ]
+      },
+      {
+        "title": "2주 만에 게임 2개를 뚝딱? 게임 개발의 신세계 🎮",
+        "summary": "OpenAI가 GPT-Ada를 활용해 단 2주 만에 두 개의 게임을 제작했습니다.",
+        "content": "영화 제작자들과 함께 'CRITTERZ'를 각색하고 'Bite Size Town'을 바닥부터 구축해 낸 사연이 공개되었습니다. AI가 게임 개발의 프로세스를 얼마나 단축시키고 혁신할 수 있는지 보여주는 완벽한 사례로, 인디 게임 개발자들 긴장해야 할 소식입니다!",
+        "link": "https://openai.com/index/next-generation-game-development",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "게임개발",
+          "GPT-Ada",
+          "인공지능"
+        ]
+      },
+      {
+        "title": "Hebbia, GPT-6.3 Astra로 업무 속도 40% 단축 ⚡",
+        "summary": "딜 팀이 숫자를 맞추는 시간을 줄이고 의미를 분석하는 데 집중하게 되었습니다.",
+        "content": "Hebbia는 최신 GPT-6.3 Astra 모델을 도입하여 복잡한 데이터와 숫자를 맞추는 단계를 40%나 줄였습니다. 이제 지루한 단순 반복 업무는 AI에게 맡기고, 인간은 더 고차원적인 고민을 할 수 있는 시대가 성큼 다가왔습니다.",
+        "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "Hebbia",
+          "GPT-6.3",
+          "업무자동화"
+        ]
+      },
+      {
+        "title": "OpenAI, 사이버 보안 모델 'GPT-6.2 Cyber' 전격 공개 🔒",
+        "summary": "취약점 연구와 바이너리 리버스 엔지니어링을 위한 최신 사이버 보안 모델입니다.",
+        "content": "Daybreak Red를 통해 조기 액세스할 수 있는 GPT-6.2 Cyber는 보안 전문가들이 시스템의 취약점을 빠르게 분석하고 방어할 수 있도록 돕습니다. AI가 창과 방패의 싸움에서 어떤 역할을 하게 될지 주목되는 대목입니다.",
+        "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "사이버보안",
+          "GPT-6.2",
+          "해킹방어"
+        ]
+      },
+      {
+        "title": "Anthropic과 OpenAI의 이례적인 공동 성명, 양자 암호화 대비 🚨",
+        "summary": "두 AI 거물이 미 정부의 포스트 양자 표준 전환 촉구에 지지 성명을 발표했습니다.",
+        "content": "Anthropic과 OpenAI는 미공개 모델을 테스트하는 과정에서 발견한 암호화 취약점들을 계기로 공동 성명을 발표했습니다. 다가오는 양자 컴퓨팅 시대에 발맞추어 보안 표준을 빠르게 전환해야 한다는 목소리가 업계를 관통하고 있습니다.",
+        "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+        "tags": [
+          "양자암호",
+          "Anthropic",
+          "OpenAI"
+        ]
+      },
+      {
+        "title": "Anthropic, AI 연구에 대한 논란의 제한 조치 도입 🛑",
+        "summary": "차세대 모델부터 사전 학습(Pretraining) 관련 연구 지원을 차단하기 시작했습니다.",
+        "content": "Anthropic은 Claude Opus 5.6과 Claude Sonnet 5.6을 출시하면서, AI 개발의 초기 단계인 사전 학습 영역에서 자사 모델이 연구를 돕지 못하도록 강력한 안전장치를 걸겠다고 발표했습니다. 안전을 위한 과감한 조치일까요, 아니면 혁신을 가로막는 규제일까요?",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Anthropic",
+          "Claude",
+          "AI규제"
+        ]
+      },
+      {
+        "title": "노트북과 폰에서 최대 4.5배 빨라진 LFM3 🚀",
+        "summary": "DFlash2 drafters를 통해 온디바이스 AI의 속도가 극적으로 향상되었습니다.",
+        "content": "Hugging Face 블로그를 통해 LiquidAI의 LFM3 모델이 모바일 기기와 노트북 환경에서 얼마나 강력해졌는지 소개되었습니다. 이제 클라우드에 접속하지 않고도 내 손안에서 번개 같은 속도로 AI를 구동할 수 있습니다.",
+        "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+        "tags": [
+          "HuggingFace",
+          "온디바이스AI",
+          "LFM3"
+        ]
+      },
+      {
+        "title": "Mistral Large 4 가 Hugging Face에 상륙했다! 'Le Chonk' 🐾",
+        "summary": "오픈소스 AI계의 강자 Mistral의 새로운 라인업을 만나보세요.",
+        "content": "Hugging Face에 환영받으며 등장한 Mistral Large 4, 일명 'Le Chonk'가 오픈소스 커뮤니티를 뜨겁게 달구고 있습니다. 더욱 강력해진 성능과 효율성으로 무장한 이 모델이 개발자들에게 또 어떤 선물을 안겨줄지 기대됩니다.",
+        "link": "https://huggingface.co/blog/mistral-large4",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/ml4/thumbnail.png",
+        "tags": [
+          "Mistral",
+          "HuggingFace",
+          "오픈소스"
+        ]
+      },
+      {
+        "title": "엔비디아 스캔들 여파, 미 의회의 강력한 칩 수출 통제 법안 통과 🏛️",
+        "summary": "하원에서 331-0 전원 찬성으로 대중국 칩 수출 규제 패키지가 통과되었습니다.",
+        "content": "엔비디아 관련 보안 스캔들이 터진 직후, 미 의회는 AI OVERWATCH 법안, MATCH 법안, 칩 보안법 등을 패키지로 묶어 대통령의 책상으로 보냈습니다. 기술 패권을 둘러싼 정치권의 압박이 최고조에 달하고 있습니다.",
+        "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "엔비디아",
+          "칩수출규제",
+          "미국의회"
+        ]
+      },
+      {
+        "title": "마이크로소프트 CEO 사티아 나델라, AI 랩들의 이중적 태도 직격탄 💥",
+        "summary": "보안 위기를 자초해 놓고 이를 이용해 돈을 벌고 있다고 맹비난했습니다.",
+        "content": "사티아 나델라는 개인 블로그를 통해 일부 AI 연구실들이 스스로 사이버 보안 위기를 만들어 놓고는 이를 해결한다는 명목으로 다시 수익을 창출하는 행태를 강하게 비판했습니다. 업계 내부의 뼈 때리는 쓴소리가 큰 파장을 일으키고 있습니다.",
+        "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "source": "TechCrunch AI",
+        "og_image": null,
+        "tags": [
+          "사티아나델라",
+          "마이크로소프트",
+          "사이버보안"
+        ]
+      },
+      {
+        "title": "구글 딥마인드 연구원, 급격한 AI 발전 속도에 우려 표명하며 사직 🚪",
+        "summary": "기존 안전 메커니즘이 무력화될 수 있다며 정부의 강력한 개입을 촉구했습니다.",
+        "content": "구글 딥마인드의 해석 가능성 연구원 Neel Nanda가 AI의 폭주를 우려하며 회사를 떠났습니다. 통제 불가능한 속도로 질주하는 프런티어 AI 개발에 경종을 울리며, 규제 기관의 개입이 시급하다고 목소리를 높였습니다.",
+        "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "source": "TechCrunch AI",
+        "og_image": null,
+        "tags": [
+          "구글딥마인드",
+          "AI안전",
+          "퇴사소식"
+        ]
+      }
+    ],
+    "watch_this": [
+      {
+        "title": "Mastering LLM Inference Optimization From Theory to Cost Effective Deployment: Mark Moyou",
+        "channel": "AI Engineer",
+        "link": "https://www.youtube.com/watch?v=9tvJ_GYJA-o",
+        "thumbnail": "https://i.ytimg.com/vi/9tvJ_GYJA-o/mqdefault.jpg",
+        "description": "LLM 추론 최적화의 이론부터 비용 효율적인 배포까지 완벽하게 마스터할 수 있는 마크 모유의 심층 강연입니다."
+      },
+      {
+        "title": "what is kernel optimization #cuda #ai #llm #machinelearning #education",
+        "channel": "First Principles ML",
+        "link": "https://www.youtube.com/watch?v=KkRylAvsjOQ",
+        "thumbnail": "https://i.ytimg.com/vi/KkRylAvsjOQ/mqdefault.jpg",
+        "description": "AI와 LLM 성능 극복의 핵심, 커널 최적화(Kernel Optimization)가 무엇인지 직관적으로 이해해 보세요."
+      },
+      {
+        "title": "What Is a CUDA Kernel? (And How It Affects Your LLM API Bills)",
+        "channel": "The Half Stack Girl",
+        "link": "https://www.youtube.com/watch?v=IjJvmxRq_2k",
+        "thumbnail": "https://i.ytimg.com/vi/IjJvmxRq_2k/mqdefault.jpg",
+        "description": "쿠다 커널(CUDA Kernel)이 도대체 무엇이며, 왜 내 LLM API 청구서 금액을 폭등시키는지 명쾌하게 설명합니다."
+      },
+      {
+        "title": "Nvidia CUDA in 100 Seconds",
+        "channel": "Fireship",
+        "link": "https://www.youtube.com/watch?v=pPStdjuYzSI",
+        "thumbnail": "https://i.ytimg.com/vi/pPStdjuYzSI/mqdefault.jpg",
+        "description": "파이어쉽 특유의 초고속 편집으로 단 100초 만에 엔비디아 CUDA의 핵심을 훑어보는 영상입니다."
+      },
+      {
+        "title": "Understanding the LLM Inference Workload - Mark Moyou, NVIDIA",
+        "channel": "PyTorch Foundation",
+        "link": "https://www.youtube.com/watch?v=z2M8gKGYws4",
+        "thumbnail": "https://i.ytimg.com/vi/z2M8gKGYws4/mqdefault.jpg",
+        "description": "파이토치 재단에서 진행된 엔비디아 마크 모유의 LLM 추론 워크로드 심층 분석 세션입니다."
+      },
+      {
+        "title": "Maximize LLM Inference Performance + Auto-Profile/Optimize PyTorch/CUDA Code",
+        "channel": "AI Performance Engineering",
+        "link": "https://www.youtube.com/watch?v=SBPlOUww57I",
+        "thumbnail": "https://i.ytimg.com/vi/SBPlOUww57I/mqdefault.jpg",
+        "description": "파이토치와 CUDA 코드를 자동으로 프로파일링하고 최적화하여 LLM 추론 성능을 극한까지 끌어올리는 법!"
+      },
+      {
+        "title": "DeepSeek&#39;s GPU optimization tricks | Lex Fridman Podcast",
+        "channel": "Lex Clips",
+        "link": "https://www.youtube.com/watch?v=aAfanTeRn84",
+        "thumbnail": "https://i.ytimg.com/vi/aAfanTeRn84/mqdefault.jpg",
+        "description": "렉스 프리드먼 팟캐스트에서 다룬 딥시크(DeepSeek)만의 기발한 GPU 최적화 트릭 클립 영상입니다."
+      },
+      {
+        "title": "How the vLLM inference engine works?",
+        "channel": "KodeKloud",
+        "link": "https://www.youtube.com/watch?v=5Y_JM6C9xOA",
+        "thumbnail": "https://i.ytimg.com/vi/5Y_JM6C9xOA/mqdefault.jpg",
+        "description": "현대 LLM 서비스의 필수품인 vLLM 추론 엔진이 내부적으로 어떻게 동작하는지 알기 쉽게 파헤쳐 봅니다."
+      }
+    ]
+  }
+}
