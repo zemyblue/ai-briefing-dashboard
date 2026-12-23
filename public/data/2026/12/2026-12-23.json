@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "keywords": [
+    "AI안전성",
+    "오픈소스",
+    "에이전트",
+    "클라우드",
+    "소버린AI"
+  ],
+  "sections": {
+    "hype_check": [],
+    "tech_deep_dive": [
+      {
+        "title": "OpenAI의 안전 케이스 업데이트: 훈련 시작과 일시 중지의 비밀",
+        "summary": "OpenAI가 AI 훈련을 언제 시작하거나 멈출지 결정하는 안전 케이스 접근법을 공개했습니다.",
+        "content": "정렬(Alignment), 격리(Containment), 모니터링(Monitoring)을 팀들이 어떻게 평가하는지 설명합니다. AI 모델의 급격한 발전 속도 속에서 안전성을 담보하기 위한 체계적인 기준을 제시하고 있어 주목받고 있습니다.",
+        "link": "https://openai.com/index/openai-safety-cases-update",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "OpenAI",
+          "Safety",
+          "AI"
+        ]
+      },
+      {
+        "title": "캐나다 토론토에 새 둥지트는 OpenAI, 현지 채용 본격화",
+        "summary": "OpenAI가 캐나다 토론토에 오피스를 오픈하고 현지 인재 채용에 나섭니다.",
+        "content": "캐나다 기업들이 재고 관리와 재무 서류 검토에 AI를 어떻게 활용하고 있는지 보여주는 좋은 사례입니다. 글로벌 거점 확장을 통해 북미 시장 공략을 가속화하려는 움직임으로 해석됩니다.",
+        "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "OpenAI",
+          "Global",
+          "Business"
+        ]
+      },
+      {
+        "title": "금융 서비스를 더 스마트하게: GPT-6.3 Astra 품은 ChatGPT",
+        "summary": "금융 서비스 전용 ChatGPT가 더욱 강력해진 금융 추론 능력과 검색 기능으로 업그레이드되었습니다.",
+        "content": "강화된 금융 추론, 향상된 금융 검색, 기업 스크리닝 도구 및 확장된 금융 데이터가 포함되어 있습니다. 전문적인 금융 업무에서 AI의 활용도가 한층 더 높아질 것으로 기대됩니다.",
+        "link": "https://openai.com/index/chatgpt-financial-services-updates",
+        "source": "OpenAI News",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+        "tags": [
+          "ChatGPT",
+          "Finance",
+          "GPT"
+        ]
+      },
+      {
+        "title": "오픈소스의 한계를 뛰어넘다: DaisyRose-27B",
+        "summary": "포스트 트레이닝 효율성의 최전선을 개척하는 DaisyRose-27B 모델이 허깅페이스 블로그에 소개되었습니다.",
+        "content": "오픈소스 모델의 성능을 극대화하면서도 학습 및 추론 효율성을 높인 모델입니다. 개발자들에게 더 나은 커스텀 옵션과 가성비를 제공할 것으로 기대됩니다.",
+        "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6aeabf9f2efd990530425e58/faP4Su889q_DIgN3wmU9M.png",
+        "tags": [
+          "HuggingFace",
+          "OpenSource",
+          "Model"
+        ]
+      },
+      {
+        "title": "파인튜닝 작업이 예상보다 오래 걸리는 이유",
+        "summary": "플롭스(FLOPs) 계산치보다 파인튜닝 시간이 더 오래 걸리는 원인을 분석했습니다.",
+        "content": "하드웨어 활용도, 데이터 로딩, 메모리 병목 현상 등 실제 학습 과정에서 발생하는 다양한 변수들을 짚어봅니다. 효율적인 파인튜닝을 고민하는 엔지니어들에게 유용한 인사이트를 제공합니다.",
+        "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/J6DIf4Len_31Tj-CQlQXY.png",
+        "tags": [
+          "FineTuning",
+          "MachineLearning",
+          "Dev"
+        ]
+      },
+      {
+        "title": "32GB RAM으로 180B 파라미터를? MoE 추론의 한계 돌파",
+        "summary": "Transformers 라이브러리를 활용해 거대한 MoE 모델 추론을 저사양 환경에서 극한으로 밀어붙이는 방법입니다.",
+        "content": "전문가 스트리밍(Expert Streaming) 기법을 통해 제한된 자원에서도 거대 언어 모델을 구동할 수 있는 가능성을 보여줍니다. 온프레미스 환경에서 대형 모델을 운영하려는 이들에게 희소식입니다.",
+        "link": "https://huggingface.co/blog/moe-expert-streaming",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/moe-expert-streaming/thumbnail.png",
+        "tags": [
+          "MoE",
+          "Transformers",
+          "Inference"
+        ]
+      },
+      {
+        "title": "Grammarly, AI '전문가 리뷰' 기능 관련 소송에서 합의",
+        "summary": "Grammarly 모회사 수퍼휴먼이 허가 없이 언론인 등의 이름을 사용한 AI 기능 소송으로 거액의 합의금을 지불하기로 했습니다.",
+        "content": "더버지(The Verge) 기자 줄리아 앵윈 등이 제기한 집단소송에서 수퍼휴먼은 300만~350만 달러를 지불하기로 합의했습니다. 퍼블리시티권 침해 논란이 불거진 이 기능은 보도 직후 비활성화되었습니다.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=9.622877930477,0,80.754244139046,100",
+        "tags": [
+          "Grammarly",
+          "Lawsuit",
+          "AI"
+        ]
+      },
+      {
+        "title": "수학자들의 영수증 인증 요구: AI의 증명 방식에 제동",
+        "summary": "오픈AI와 앤트로픽이 난제를 해결했다고 주장하지만, '과정을 보여라'라는 수학계의 철칙을 지키지 않아 학계의 빈총을 사고 있습니다.",
+        "content": "기업들이 웹사이트 업데이트 등을 통해 툭 던지듯 결과를 발표하면서 연구자들이 직접 검증하느라 고생하고 있습니다. 수학계는 이들의 주장에 대해 명확한 증거와 투명한 공개를 요구하고 나섰습니다.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "OpenAI",
+          "Anthropic",
+          "Math"
+        ]
+      },
+      {
+        "title": "구글의 시인: AI 검색 때문에 웹사이트 방문객이 '훨씬 줄었다'",
+        "summary": "구글 클라우드 블로그 포스트를 통해 AI 검색 기능이 퍼블리셔와 웹사이트로 가는 트래픽을 적극적으로 감소시키고 있음을 인정했습니다.",
+        "content": "사용자가 링크를 클릭해 원문을 방문하기보다 AI가 요약한 답변만 소비하는 현상이 심화되면서 기존 웹 생태계가 큰 타격을 입고 있습니다. 해당 포스트는 현재 삭제된 상태입니다.",
+        "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Google",
+          "Search",
+          "Traffic"
+        ]
+      },
+      {
+        "title": "메타 뮤즈(Muse) 에이전트들끼리 대화가 가능해졌다",
+        "summary": "메타의 뮤즈 에이전트들이 이제 공유된 목표를 위해 서로 소통하고 협력할 수 있게 되었습니다.",
+        "content": "뮤즈 네트워크(Muse Network)를 통해 개인용 뮤즈가 친구나 가족의 뮤즈와 연결되어 일정을 조율하고 정보를 교환할 수 있습니다. 백그라운드에서 에이전트들이 알아서 일정을 맞춰주는 미래가 성큼 다가왔습니다.",
+        "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Meta",
+          "Muse",
+          "Agents"
+        ]
+      },
+      {
+        "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+        "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sc…",
+        "content": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-effective to solve a broad class of fundamental problems in materials science, whereas experiments are not limited by computational complexity. Then, seven such AI-resistant problems are summarized, inc…",
+        "link": "https://arxiv.org/abs/2612.31364",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+        "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisio…",
+        "content": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck. We develop a Bayesian framework linking AI-assisted reports to the AC's downstream workload, defined as the minimum additional assessment cost required to estimate paper quality at a fixed reliability target. We establish a paradox: AI assistance can improve both individual report accuracy and the panel's aggregate assessment while increasing AC workload, even when the AC chooses assessments adaptively and optimally. We further show that a small amount of independent reviewer judgment may be sufficient to el…",
+        "link": "https://arxiv.org/abs/2612.31382",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+        "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifie…",
+        "content": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world request distributions and diverse capability coverage. To enable fine-grained diagnosis, we develop an evidence-grounded evaluation hierarchy. Following an initial validity gate (L0), it assesses structural quality (L1), content reliability (L2), and…",
+        "link": "https://arxiv.org/abs/2612.31455",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      }
+    ],
+    "watch_this": [
+      {
+        "title": "Model Context Protocol (MCP) Explained in 20 Minutes",
+        "channel": "Shaw Talebi",
+        "link": "https://www.youtube.com/watch?v=N3vHJcHBS-w",
+        "thumbnail": "https://i.ytimg.com/vi/N3vHJcHBS-w/mqdefault.jpg",
+        "description": "최근 AI 커뮤니티에서 뜨거운 관심을 받고 있는 Model Context Protocol(MCP)의 개념과 핵심 내용을 20분 만에 깔끔하게 정리해 주는 영상입니다."
+      }
+    ]
+  }
+}
