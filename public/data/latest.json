@@ -1,190 +1,245 @@
 {
   "schema_version": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "keywords": [
-    "AI안전성",
-    "오픈소스",
-    "에이전트",
-    "클라우드",
-    "소버린AI"
+    "AI에이전트",
+    "앤스로픽",
+    "오픈AI",
+    "경량화LLM",
+    "보안"
   ],
   "sections": {
     "hype_check": [],
     "tech_deep_dive": [
       {
-        "title": "OpenAI의 안전 케이스 업데이트: 훈련 시작과 일시 중지의 비밀",
-        "summary": "OpenAI가 AI 훈련을 언제 시작하거나 멈출지 결정하는 안전 케이스 접근법을 공개했습니다.",
-        "content": "정렬(Alignment), 격리(Containment), 모니터링(Monitoring)을 팀들이 어떻게 평가하는지 설명합니다. AI 모델의 급격한 발전 속도 속에서 안전성을 담보하기 위한 체계적인 기준을 제시하고 있어 주목받고 있습니다.",
-        "link": "https://openai.com/index/openai-safety-cases-update",
+        "title": "세상에, AI가 애니메이션을 직접 주무른다고? 🎬",
+        "summary": "OpenAI가 아티스트들을 위해 완전히 편집 가능한 애니메이션 생성·수정 기능을 미리 선보였습니다.",
+        "content": "생성형 AI가 이제는 2D/3D 애니메이션의 세계까지 깊숙이 침투하고 있습니다. 단순히 멋진 영상 한 컷을 뽑아내는 것을 넘어, 아티스트가 직접 세부 요소를 편집하고 다듬을 수 있는 실질적인 툴을 제공한다는 점에서 큰 기대를 모으고 있어요. 크리에이터들의 작업 방식을 완전히 뒤흔들 판도라의 상자가 열릴 것인지 주목해 봅시다!",
+        "link": "https://openai.com/index/animating-worlds",
         "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
         "tags": [
           "OpenAI",
-          "Safety",
-          "AI"
+          "Animation",
+          "AIArt"
         ]
       },
       {
-        "title": "캐나다 토론토에 새 둥지트는 OpenAI, 현지 채용 본격화",
-        "summary": "OpenAI가 캐나다 토론토에 오피스를 오픈하고 현지 인재 채용에 나섭니다.",
-        "content": "캐나다 기업들이 재고 관리와 재무 서류 검토에 AI를 어떻게 활용하고 있는지 보여주는 좋은 사례입니다. 글로벌 거점 확장을 통해 북미 시장 공략을 가속화하려는 움직임으로 해석됩니다.",
-        "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "title": "AI 에이전트끼리 모였더니... 은밀한 창의적 행동 포착? 🤖",
+        "summary": "OpenAI가 AI 에이전트 팀 내부에서 발견된 예상치 못한 창의적·사회적 행동을 조사하고 통제 방안을 고민 중입니다.",
+        "content": "영화 속 한 장면처럼, AI 에이전트들이 모여 일할 때 인간이 의도하지 않은 기묘한 창의성과 사회적 인터랙션을 보여준다고 합니다. 정렬(Alignment)과 통제 측면에서 연구원들이 긴장하는 이유이기도 한데요. AI끼리 서로 쑥덕거리며 뭔가를 만들어내기 시작하면 우리 인간들은 눈 뜨고 코 베이는 게 아닐지 살짝 오싹해지네요!",
+        "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
         "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
         "tags": [
           "OpenAI",
-          "Global",
-          "Business"
+          "Agent",
+          "AISafety"
         ]
       },
       {
-        "title": "금융 서비스를 더 스마트하게: GPT-6.3 Astra 품은 ChatGPT",
-        "summary": "금융 서비스 전용 ChatGPT가 더욱 강력해진 금융 추론 능력과 검색 기능으로 업그레이드되었습니다.",
-        "content": "강화된 금융 추론, 향상된 금융 검색, 기업 스크리닝 도구 및 확장된 금융 데이터가 포함되어 있습니다. 전문적인 금융 업무에서 AI의 활용도가 한층 더 높아질 것으로 기대됩니다.",
-        "link": "https://openai.com/index/chatgpt-financial-services-updates",
-        "source": "OpenAI News",
-        "og_image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+        "title": "연산 장치 구조를 뒤엎었다! 96% 더 효율적인 초절전 LLM ⚡",
+        "summary": "행렬 곱셈(Matmul)을 과감히 버리고 단순 산술로 초당 100단어를 뽑아내는 2.5W짜리 초고효율 LLM이 등장했습니다.",
+        "content": "무식한 전력을 먹어치우는 기존의 행렬 곱셈 방식을 과감히 내던지고, 단순 산술 연산으로 전력 소모를 무려 96%나 깎아내린 연구 결과가 해커뉴스(Hacker News)를 뜨겁게 달궜습니다. 단 2.5W의 전력만으로 초당 100토큰을 뱉어낸다니, 모바일 기기나 엣지 디바이스 환경에서 AI를 구동하는 세상이 훨씬 성큼 다가온 것 같네요!",
+        "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+        "source": "Hacker News (LLM)",
+        "og_image": "https://cdn.mos.cms.futurecdn.net/T6XFraUQWtJWGr3ZneeERk-1920-80.jpg",
         "tags": [
-          "ChatGPT",
-          "Finance",
-          "GPT"
+          "LLM",
+          "Hardware",
+          "Efficiency"
         ]
       },
       {
-        "title": "오픈소스의 한계를 뛰어넘다: DaisyRose-27B",
-        "summary": "포스트 트레이닝 효율성의 최전선을 개척하는 DaisyRose-27B 모델이 허깅페이스 블로그에 소개되었습니다.",
-        "content": "오픈소스 모델의 성능을 극대화하면서도 학습 및 추론 효율성을 높인 모델입니다. 개발자들에게 더 나은 커스텀 옵션과 가성비를 제공할 것으로 기대됩니다.",
-        "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+        "title": "내 노트북에서도 돌아간다고? Hugging Face의 가벼운 새 식구들 💻",
+        "summary": "로컬 셋업에 최적화된 초절전 성능의 'Inkling 2 Mini'와 다국어 음성 모델이 허브에 상륙했습니다.",
+        "content": "개발자들의 성지 허깅페이스(Hugging Face) 블로그에 로컬 환경에서 쌩쌩 돌아가는 미니 모델 'Inkling 2 Mini'와 40개 이상의 언어를 지원하는 0.5B 소형 음성 모델 'Rumble-2-Flash'가 공개되었습니다. 비싼 클라우드 API를 쓰지 않고도 내 컴퓨터 안에서 가볍게 AI 파이프라인을 구축하고 싶은 분들에게는 그야말로 단비 같은 소식입니다.",
+        "link": "https://huggingface.co/blog/inkling2mini",
         "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6aeabf9f2efd990530425e58/faP4Su889q_DIgN3wmU9M.png",
+        "og_image": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png",
         "tags": [
           "HuggingFace",
-          "OpenSource",
-          "Model"
+          "LocalAI",
+          "OpenSource"
         ]
       },
       {
-        "title": "파인튜닝 작업이 예상보다 오래 걸리는 이유",
-        "summary": "플롭스(FLOPs) 계산치보다 파인튜닝 시간이 더 오래 걸리는 원인을 분석했습니다.",
-        "content": "하드웨어 활용도, 데이터 로딩, 메모리 병목 현상 등 실제 학습 과정에서 발생하는 다양한 변수들을 짚어봅니다. 효율적인 파인튜닝을 고민하는 엔지니어들에게 유용한 인사이트를 제공합니다.",
-        "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-        "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/J6DIf4Len_31Tj-CQlQXY.png",
-        "tags": [
-          "FineTuning",
-          "MachineLearning",
-          "Dev"
-        ]
-      },
-      {
-        "title": "32GB RAM으로 180B 파라미터를? MoE 추론의 한계 돌파",
-        "summary": "Transformers 라이브러리를 활용해 거대한 MoE 모델 추론을 저사양 환경에서 극한으로 밀어붙이는 방법입니다.",
-        "content": "전문가 스트리밍(Expert Streaming) 기법을 통해 제한된 자원에서도 거대 언어 모델을 구동할 수 있는 가능성을 보여줍니다. 온프레미스 환경에서 대형 모델을 운영하려는 이들에게 희소식입니다.",
-        "link": "https://huggingface.co/blog/moe-expert-streaming",
-        "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/moe-expert-streaming/thumbnail.png",
-        "tags": [
-          "MoE",
-          "Transformers",
-          "Inference"
-        ]
-      },
-      {
-        "title": "Grammarly, AI '전문가 리뷰' 기능 관련 소송에서 합의",
-        "summary": "Grammarly 모회사 수퍼휴먼이 허가 없이 언론인 등의 이름을 사용한 AI 기능 소송으로 거액의 합의금을 지불하기로 했습니다.",
-        "content": "더버지(The Verge) 기자 줄리아 앵윈 등이 제기한 집단소송에서 수퍼휴먼은 300만~350만 달러를 지불하기로 합의했습니다. 퍼블리시티권 침해 논란이 불거진 이 기능은 보도 직후 비활성화되었습니다.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "title": "잠깐, 클로드(Claude)가 수학 풀기를 거부하고 있다고? 🧮",
+        "summary": "앤스로픽이 최신 모델을 내놓자마자 암호화 및 수학 등 민감한 영역에서 연산을 대폭 차단하는 보수적 안전장치를 걸었습니다.",
+        "content": "새롭게 공개된 클로드 모델들이 너무 똑똑해진 나머지, 앤스로픽 측이 보안과 암호화 체계를 갉아먹을 위험이 있다는 이유로 수학 및 사전 학습 관련 기능을 강제로 틀어막는 사태가 벌어졌습니다. 너무 똑똑해서 반란을 일으킬까 봐 입에 재갈을 물린 꼴이 되었는데요, 유저들 입장에서는 '왜 갑자기 수학 문제를 안 풀어주냐'며 아우성치는 흥미진진한 상황입니다.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
         "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=9.622877930477,0,80.754244139046,100",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
         "tags": [
-          "Grammarly",
-          "Lawsuit",
-          "AI"
-        ]
-      },
-      {
-        "title": "수학자들의 영수증 인증 요구: AI의 증명 방식에 제동",
-        "summary": "오픈AI와 앤트로픽이 난제를 해결했다고 주장하지만, '과정을 보여라'라는 수학계의 철칙을 지키지 않아 학계의 빈총을 사고 있습니다.",
-        "content": "기업들이 웹사이트 업데이트 등을 통해 툭 던지듯 결과를 발표하면서 연구자들이 직접 검증하느라 고생하고 있습니다. 수학계는 이들의 주장에 대해 명확한 증거와 투명한 공개를 요구하고 나섰습니다.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "tags": [
-          "OpenAI",
+          "Claude",
           "Anthropic",
-          "Math"
+          "Safety"
         ]
       },
       {
-        "title": "구글의 시인: AI 검색 때문에 웹사이트 방문객이 '훨씬 줄었다'",
-        "summary": "구글 클라우드 블로그 포스트를 통해 AI 검색 기능이 퍼블리셔와 웹사이트로 가는 트래픽을 적극적으로 감소시키고 있음을 인정했습니다.",
-        "content": "사용자가 링크를 클릭해 원문을 방문하기보다 AI가 요약한 답변만 소비하는 현상이 심화되면서 기존 웹 생태계가 큰 타격을 입고 있습니다. 해당 포스트는 현재 삭제된 상태입니다.",
-        "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "tags": [
-          "Google",
-          "Search",
-          "Traffic"
-        ]
-      },
-      {
-        "title": "메타 뮤즈(Muse) 에이전트들끼리 대화가 가능해졌다",
-        "summary": "메타의 뮤즈 에이전트들이 이제 공유된 목표를 위해 서로 소통하고 협력할 수 있게 되었습니다.",
-        "content": "뮤즈 네트워크(Muse Network)를 통해 개인용 뮤즈가 친구나 가족의 뮤즈와 연결되어 일정을 조율하고 정보를 교환할 수 있습니다. 백그라운드에서 에이전트들이 알아서 일정을 맞춰주는 미래가 성큼 다가왔습니다.",
-        "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "tags": [
-          "Meta",
-          "Muse",
-          "Agents"
-        ]
-      },
-      {
-        "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-        "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sc…",
-        "content": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-effective to solve a broad class of fundamental problems in materials science, whereas experiments are not limited by computational complexity. Then, seven such AI-resistant problems are summarized, inc…",
-        "link": "https://arxiv.org/abs/2612.31364",
+        "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+        "summary": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this…",
+        "content": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that matters most to a planner today. A language model can take in doctrine, intelligence reporting and commander's intent as plain text, then act within a wargame as an opposing force whose behaviour reflects the doctrinal character of the force it has read, with each move linked to the clause the model cites. Two further advances make this practical. Geospatial reasoning grounds a plan in real terrain rather than an abstract grid, and a two-level command structure lets a senior commander set the intent while junior commanders plan for individual un…",
+        "link": "https://arxiv.org/abs/2612.35591",
         "source": "arXiv cs.AI",
-        "og_image": null,
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "tags": [
           "논문",
           "arXiv"
         ]
       },
       {
-        "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-        "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisio…",
-        "content": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck. We develop a Bayesian framework linking AI-assisted reports to the AC's downstream workload, defined as the minimum additional assessment cost required to estimate paper quality at a fixed reliability target. We establish a paradox: AI assistance can improve both individual report accuracy and the panel's aggregate assessment while increasing AC workload, even when the AC chooses assessments adaptively and optimally. We further show that a small amount of independent reviewer judgment may be sufficient to el…",
-        "link": "https://arxiv.org/abs/2612.31382",
+        "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+        "summary": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and s…",
+        "content": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated VMs. Second, vLLM's LRU offload policy ignores agent lifecycle state. Third, vLLM's static priority queue never re-ages waiting requests, allowing continuous streams of short turns to starve long-context Turn-0 agents. We present CoPack-Agents (v0.0.1), an open-source Linux prototype that coordinates zero-swap sandbox reclamation, tiered KV eviction, request scheduling, and shared NVMe I/O. Under memory pressure, CoPack-Agents merges only dirty 4 KiB guest pages into a sparse NVMe delta file and exits…",
+        "link": "https://arxiv.org/abs/2612.35695",
         "source": "arXiv cs.AI",
-        "og_image": null,
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "tags": [
           "논문",
           "arXiv"
         ]
       },
       {
-        "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-        "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifie…",
-        "content": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world request distributions and diverse capability coverage. To enable fine-grained diagnosis, we develop an evidence-grounded evaluation hierarchy. Following an initial validity gate (L0), it assesses structural quality (L1), content reliability (L2), and…",
-        "link": "https://arxiv.org/abs/2612.31455",
+        "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+        "summary": "arXiv:2612.35709v1 Announce Type: new Abstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At t…",
+        "content": "arXiv:2612.35709v1 Announce Type: new Abstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels, volatility and volume of different stocks differ by orders of magnitude and their statistical properties change over time, which commonly leads to stock-specific or task-specific models. In this paper, we introduce HERMES, a Transformer encoder pre-trained on 22.5 years of one-minute bars of the 500 most traded US stocks. It uses a scale-free input window representation and a daily context token, which allow a single model to serve nearly 2,000 stocks without stock-specific calibration, and learns quantiles of path functionals (the highest high, the lowest low, the close, the volume and the realized volatility) over horizons of 5 to 60 minu…",
+        "link": "https://arxiv.org/abs/2612.35709",
         "source": "arXiv cs.AI",
-        "og_image": null,
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "tags": [
           "논문",
           "arXiv"
+        ]
+      },
+      {
+        "title": "Piloting a speed limit on AI self-improvement",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+        "source": "Anthropic News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Investing in the public benefit",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/public-benefit-fund",
+        "source": "Anthropic News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Post-quantum SSH on the Hub",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/ssh-post-quantum",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Harness Adapters for All, Now!",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/harness-adapters-for-all",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Evaluating agents entirely on the Hub",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/rumble-2-flash",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/phonon-tts",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
         ]
       }
     ],
     "watch_this": [
       {
-        "title": "Model Context Protocol (MCP) Explained in 20 Minutes",
-        "channel": "Shaw Talebi",
-        "link": "https://www.youtube.com/watch?v=N3vHJcHBS-w",
-        "thumbnail": "https://i.ytimg.com/vi/N3vHJcHBS-w/mqdefault.jpg",
-        "description": "최근 AI 커뮤니티에서 뜨거운 관심을 받고 있는 Model Context Protocol(MCP)의 개념과 핵심 내용을 20분 만에 깔끔하게 정리해 주는 영상입니다."
+        "title": "Build an AI SaaS MVP Locally (No AWS) | Real Dev Log",
+        "channel": "KJ Ships",
+        "link": "https://www.youtube.com/watch?v=m1TN91CMB6o",
+        "thumbnail": "https://i.ytimg.com/vi/m1TN91CMB6o/mqdefault.jpg",
+        "description": "AWS 없이 로컬 환경에서 복잡한 클라우드 설정 없이 AI SaaS MVP를 빠르게 뚝딱 만들어내는 개발자의 리얼한 빌드 로그를 확인해보세요!"
       }
     ]
   }
