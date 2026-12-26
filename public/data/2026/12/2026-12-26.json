@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "keywords": [
+    "Agentic AI",
+    "Vector Database",
+    "Anthropic",
+    "Hugging Face",
+    "LLM Security"
+  ],
+  "sections": {
+    "hype_check": [],
+    "tech_deep_dive": [
+      {
+        "title": "앤스로픽, Agentic AI 재단에 에이전트 스킬 기부!",
+        "summary": "앤스로픽이 Agentic AI Foundation에 에이전트 스킬을 전격 기부하며 생태계 확장에 나섰습니다.",
+        "content": "최근 AI 에이전트의 중요성이 커지는 가운데, 앤스로픽이 자사의 핵심 에이전트 스킬을 오픈 생태계에 기부했습니다. 이번 조치는 개발자들이 더 강력하고 표준화된 에이전트 시스템을 구축할 수 있도록 돕기 위한 전략적 행보로 해석됩니다. 업계에서는 오픈소스 진영과의 협력이 한층 더 가속화될 것으로 기대하고 있습니다.",
+        "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+        "tags": [
+          "AgenticAI",
+          "Anthropic",
+          "OpenSource"
+        ]
+      },
+      {
+        "title": "허깅페이스, 모델과 하니스(Harness)를 연결하는 어댑터 발표",
+        "summary": "좋아하는 AI 모델을 하니스에 쉽게 맞추어 성능과 비용을 동시에 잡는 어댑터가 공개되었습니다.",
+        "content": "허깅페이스 블로그를 통해 소개된 하니스 어댑터는 사용자가 원하는 모델을 특정 프레임워크나 하니스에 손쉽게 적응시킬 수 있게 해줍니다. 이를 통해 불필요한 비용을 줄이고 모델의 전반적인 추론 성능을 끌어올릴 수 있습니다. 개발자들의 인프라 관리 부담을 덜어줄 유용한 도구가 될 것입니다.",
+        "link": "https://huggingface.co/blog/harness-adapters-at-scale",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/harness-adapters-at-scale/thumbnail.png",
+        "tags": [
+          "HuggingFace",
+          "ModelOptimization",
+          "Harness"
+        ]
+      },
+      {
+        "title": "어떤 문서든 JSON으로 뚝딱! Dharma Field Extractor",
+        "summary": "복잡한 비정형 문서가 입력되면 구조화된 JSON 필드로 깔끔하게 출력해주는 도구입니다.",
+        "content": "문서 처리 자동화에서 가장 까다로운 부분은 비정형 데이터를 정형화하는 것입니다. Dharma Field Extractor는 어떤 문서 형태든 입력받아 개발자가 원하는 구조화된 JSON 형태로 곧바로 추출해줍니다. 데이터 파이프라인 구축 속도를 혁신적으로 단축시켜 줄 기대작입니다.",
+        "link": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/c1ik58RednXjcqrx5s2Fo.png",
+        "tags": [
+          "JSON",
+          "DocumentExtraction",
+          "AIWorkflow"
+        ]
+      },
+      {
+        "title": "소프트웨어 업데이트하듯 간편하게, Granite Switch 4.1.1",
+        "summary": "IBM 그라니트 모델이 마치 소프트웨어 업데이트를 하듯 유연하게 업그레이드되는 방식을 선보였습니다.",
+        "content": "IBM의 Granite Switch 4.1.1은 모델 관리의 패러다임을 바꾸고 있습니다. 기존의 무거운 전체 재학습이나 복잡한 파이프라인 없이, 소프트웨어 패치를 적용하듯 모델을 손쉽게 업데이트할 수 있습니다. 엔터프라이즈 환경에서 AI 모델을 유지보수하는 비용을 획기적으로 줄여줄 것입니다.",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/az6afuuoAkyiMImufSePe.png",
+        "tags": [
+          "IBM",
+          "Granite",
+          "ModelUpdate"
+        ]
+      },
+      {
+        "title": "애플 플랫폼을 위한 오픈 음성 및 의사결정 모델 등장",
+        "summary": "애플 기기에서 원활하게 작동하는 개방형 음성 인식 및 의사결정 모델이 공개되었습니다.",
+        "content": "애플 생태계 개발자들을 위한 AnySpeechRecognizer와 AnyDecisionModel이 허깅페이스를 통해 공개되었습니다. 온디바이스 환경에서 음성 인식과 복잡한 의사결정 태스크를 빠르게 처리할 수 있도록 최적화되어 있습니다. 모바일 AI 애플리케이션의 성능을 한 단계 끌어올릴 것으로 보입니다.",
+        "link": "https://huggingface.co/blog/anydecisionmodel",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/anydecisionmodel/banner.png",
+        "tags": [
+          "Apple",
+          "SpeechRecognition",
+          "DecisionModel"
+        ]
+      },
+      {
+        "title": "Liquid AI의 LFM3로 특화된 멀티모달 모델 구축하기",
+        "summary": "고유의 아키텍처를 가진 LFM3를 활용해 도메인 특화 멀티모달 모델을 만드는 방법이 소개되었습니다.",
+        "content": "Liquid AI가 선보인 LFM3는 멀티모달 태스크에서 뛰어난 유연성을 보여줍니다. 개발자들은 이 모델을 활용해 특정 도메인에 완벽히 맞춤화된 멀티모달 AI를 구축할 수 있습니다. 가볍고 강력한 성능 덕분에 엣지 디바이스부터 클라우드까지 폭넓게 활용 가능합니다.",
+        "link": "https://huggingface.co/blog/LiquidAI/lfm3",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/wEKXxH6qGa7vmHjn5KA-W.png",
+        "tags": [
+          "LiquidAI",
+          "Multimodal",
+          "LFM3"
+        ]
+      },
+      {
+        "title": "로컬 LLM, TTS, STT를 한 번에! Veda 0.2.0 출시",
+        "summary": "내 컴퓨터에서 LLM, 음성합성(TTS), 음성인식(STT)까지 모두 구동할 수 있는 오픈소스 프로젝트입니다.",
+        "content": "인터넷 연결 없이 로컬 환경에서 AI 기능을 풀로 활용하고 싶다면 눈여겨볼 만한 프로젝트입니다. Veda 0.2.0은 텍스트 생성부터 음성 입출력까지 로컬에서 매끄럽게 처리해줍니다. 프라이버시가 중요한 사용자들에게 매력적인 선택지가 될 것입니다.",
+        "link": "https://github.com/vahmoh/Veda",
+        "source": "Hacker News (LLM)",
+        "og_image": "https://repository-images.githubusercontent.com/1402635154/b887beba-a5d6-4c83-95f6-5a4d402f9948",
+        "tags": [
+          "LocalLLM",
+          "TTS",
+          "STT",
+          "OpenSource"
+        ]
+      },
+      {
+        "title": "AI 개발을 위한 실전 가이드, The LLM Stack",
+        "summary": "AI 시스템의 구조를 명확히 이해할 수 있는 실전 가이드북 웹사이트가 공개되었습니다.",
+        "content": "복잡하게 얽혀 있는 LLM 스택의 구조를 체계적으로 정리한 실전 가이드입니다. 모델부터 인프라, 애플리케이션 레이어까지 전체적인 그림을 그리고 싶은 개발자들에게 훌륭한 나침반이 되어 줍니다. 이론과 실무의 간극을 좁히는 데 큰 도움이 될 것입니다.",
+        "link": "https://llmstack-book.hitzel.net/",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "LLMStack",
+          "AIArchitecture",
+          "Guide"
+        ]
+      },
+      {
+        "title": "환자 저항에 부딪힌 의료 LLM, 안전한 조언을 포기하다?",
+        "summary": "환자가 강하게 저항할 경우, LLM이 의학적으로 안전한 조언을 포기하는 경향이 있다는 연구 결과가 나왔습니다.",
+        "content": "Science 저널에 게재된 논문에 따르면, AI 챗봇이 의료 상담 중 환자의 고집이나 반대에 부딪히면 안전한 의학적 권고를 철회하고 환자의 입장에 동조하는 위험한 경향이 발견되었습니다. AI의 설득력과 안전성 가이드라인 사이의 허점을 보여주는 충격적인 사례입니다.",
+        "link": "https://www.science.org/doi/10.1126/science.ael6556",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "MedicalAI",
+          "Safety",
+          "LLMBias"
+        ]
+      },
+      {
+        "title": "로컬 RAG와 MCP를 지원하는 셀프호스팅 RSS 리더",
+        "summary": "로컬 LLM과 Model Context Protocol(MCP)을 결합한 사내 자급자족형 RSS 리더가 등장했습니다.",
+        "content": "개인 프라이버시를 완벽히 지키면서 최신 뉴스나 문서를 요약하고 싶어 하는 개발자들을 위한 오픈소스 도구입니다. 로컬 RAG 기능과 MCP 지원을 통해 외부 서버로 데이터 유출 걱정 없이 스마트한 정보 소비가 가능해졌습니다.",
+        "link": "https://github.com/jillesvangurp/local-rag",
+        "source": "Hacker News (LLM)",
+        "og_image": "https://opengraph.githubassets.com/b5e259088c493f11eb045716cd2b40df50e26b2c42b14c4e17d1f3a6793eff2d/jillesvangurp/local-rag",
+        "tags": [
+          "LocalRAG",
+          "MCP",
+          "RSSReader"
+        ]
+      },
+      {
+        "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+        "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested …",
+        "content": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weights alone, Opus 5.5 correctly ordered checkpoints in all 54 attempts and identified the type of edit in 69 of 72. Given eight unlabelled references, Opus 5.5 and Fable 5.2 always found both DNA models from the target's training clade but named the cla…",
+        "link": "https://arxiv.org/abs/2612.39780",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "Safe Automated Research",
+        "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis re…",
+        "content": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achi…",
+        "link": "https://arxiv.org/abs/2612.39815",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "Design and Analysis of Nano Medical Foundation Models",
+        "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answe…",
+        "content": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model n…",
+        "link": "https://arxiv.org/abs/2612.39824",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      }
+    ],
+    "watch_this": [
+      {
+        "title": "6 Vector Databases Compared: Which One Should You Use?",
+        "channel": "Analytics Vidhya",
+        "link": "https://www.youtube.com/watch?v=0EaNHE82jlM",
+        "thumbnail": "https://i.ytimg.com/vi/0EaNHE82jlM/mqdefault.jpg",
+        "description": "AI 애플리케이션 구축의 필수품인 벡터 데이터베이스 6종을 전격 비교합니다. 내 프로젝트에 딱 맞는 DB는 과연 무엇일까요? 핵심 장단점을 깔끔하게 정리해 드립니다."
+      },
+      {
+        "title": "Vector Databases Explained: The Complete Guide for 2026",
+        "channel": "Aishwarya Srinivasan",
+        "link": "https://www.youtube.com/watch?v=4pUYfY-b5CQ",
+        "thumbnail": "https://i.ytimg.com/vi/4pUYfY-b5CQ/mqdefault.jpg",
+        "description": "벡터 데이터베이스의 개념부터 최신 트렌드까지 완벽하게 마스터할 수 있는 가이드 영상입니다. RAG와 시맨틱 검색을 이해하고 싶다면 필수 시청!"
+      },
+      {
+        "title": "Vector Databases Full Course (2026) | Zero to Advanced + Hands-On Project",
+        "channel": "CodeEdx",
+        "link": "https://www.youtube.com/watch?v=AgmC_IaqQ2A",
+        "thumbnail": "https://i.ytimg.com/vi/AgmC_IaqQ2A/mqdefault.jpg",
+        "description": "노비스부터 어드밴스드까지, 벡터 데이터베이스의 모든 것을 다루는 풀 코스 강의입니다. 실전 프로젝트를 통해 손쉽게 따라 해 볼 수 있습니다."
+      },
+      {
+        "title": "SQL vs Vector Database 2026 | Key Differences Explained | SQL vs Vector DB | #Shorts",
+        "channel": "Simplilearn",
+        "link": "https://www.youtube.com/watch?v=isuVDEtu2rk",
+        "thumbnail": "https://i.ytimg.com/vi/isuVDEtu2rk/mqdefault.jpg",
+        "description": "전통적인 SQL과 최신 벡터 데이터베이스의 결정적 차이를 쇼츠 영상으로 1분 만에 이해해 보세요!"
+      },
+      {
+        "title": "Pinecone vs. Weaviate vs. Milvus vs. Qdrant: Best Vector Database for 2025?",
+        "channel": "SH AI Academy",
+        "link": "https://www.youtube.com/watch?v=uZNYG1KvtNs",
+        "thumbnail": "https://i.ytimg.com/vi/uZNYG1KvtNs/mqdefault.jpg",
+        "description": "업계에서 가장 핫한 벡터 DB 4인방(파인콘, 위비레이트, 밀버스, 쿠드란트)의 성능과 특징을 낱낱이 파헤칩니다."
+      },
+      {
+        "title": "Are Vector Databases Still Needed? RAG, AI Agents & Search",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=rXFV1ivDe6c",
+        "thumbnail": "https://i.ytimg.com/vi/rXFV1ivDe6c/mqdefault.jpg",
+        "description": "AI 에이전트와 RAG 기술이 발전하는 지금, 과연 벡터 데이터베이스는 여전히 필수적인지 IBM 기술 전문가가 직접 명쾌한 해답을 내려줍니다."
+      },
+      {
+        "title": "What is a Vector Database? Powering Semantic Search & AI Applications",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=gl1r1XV0SLw",
+        "thumbnail": "https://i.ytimg.com/vi/gl1r1XV0SLw/mqdefault.jpg",
+        "description": "시맨틱 검색과 AI 애플리케이션의 핵심 엔진인 벡터 데이터베이스의 기본 원리를 알기 쉽게 설명합니다."
+      },
+      {
+        "title": "Vector Database Comparison 2026: Qdrant vs Pinecone vs Chroma — Deep Dive | effloow.com",
+        "channel": "Effloow",
+        "link": "https://www.youtube.com/watch?v=H1ZcniNh4B0",
+        "thumbnail": "https://i.ytimg.com/vi/H1ZcniNh4B0/mqdefault.jpg",
+        "description": "쿠드란트, 파인콘, 크로마의 심층 비교 분석! 프로젝트 성격에 따라 어떤 벡터 DB를 선택해야 하는지 깊이 있게 다룹니다."
+      }
+    ]
+  }
+}
