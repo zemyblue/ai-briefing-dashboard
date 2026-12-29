@@ -59,6 +59,13 @@ jobs:
             exit 1
           fi
 
+      # PR 은 열자마자 합쳐지므로 검사는 여기서 먼저 한다. 실패하면 PR 을 열지 않는다
+      - name: Lint and build with new data
+        run: |
+          npm run lint
+          npm run build
+          test -d out
+
       - name: Create Pull Request
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
