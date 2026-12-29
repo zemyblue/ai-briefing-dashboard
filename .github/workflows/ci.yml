@@ -4,6 +4,9 @@ on:
   pull_request:
     branches:
       - main
+    # 매일 만드는 브리핑은 데이터만 바뀌고, daily-briefing.yml 이 PR 을 열기 전에 같은 검사를 한다
+    paths-ignore:
+      - 'public/data/**'
   push:
     branches:
       - main
