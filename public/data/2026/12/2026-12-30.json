@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "keywords": [
+    "AI",
+    "Anthropic",
+    "Meta",
+    "HuggingFace",
+    "TechTrends"
+  ],
+  "sections": {
+    "hype_check": [],
+    "tech_deep_dive": [
+      {
+        "title": "앤스로픽, 기업공개(IPO)를 향한 로드쇼 시동 걸었다! 🚀",
+        "summary": "AI 업계의 거물 앤스로픽이 본격적인 IPO 로드쇼에 돌입했습니다.",
+        "content": "최근 생성형 AI 시장에서 눈부신 활약을 보여주고 있는 앤스로픽이 기업공개(IPO)를 위한 로드쇼를 공식 시작했습니다. 과연 증시 입성을 통해 얼마나 막대한 자금을 끌어모을 수 있을지 테크계의 이목이 집중되고 있습니다. 투자자들의 심장을 요동치게 만들 빅 이벤트가 다가오고 있네요!",
+        "link": "https://www.anthropic.com/news/roadshow-launch",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+        "tags": [
+          "IPO",
+          "Anthropic",
+          "StockMarket"
+        ]
+      },
+      {
+        "title": "아마존 Trainium3로 달리는 LTX-2.5 비디오 생성",
+        "summary": "허깅페이스 블로그에서 소개된 Trainium3 기반의 고성능 비디오 생성 테크닉입니다.",
+        "content": "아마존의 최신 칩셋 Trainium3 위에서 구동되는 LTX-2.5를 통해 놀라운 비디오 생성 능력을 선보입니다. 이제 영상 제작의 판도가 어떻게 바뀔지 기술적인 깊이와 트렌드를 동시에 잡아보세요. 속도와 품질 두 마리 토끼를 다 잡을 수 있을지 기대가 큽니다.",
+        "link": "https://huggingface.co/blog/video-trainium3",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
+        "tags": [
+          "Trainium3",
+          "VideoGeneration",
+          "HuggingFace"
+        ]
+      },
+      {
+        "title": "에이전트 평가(Agentic Eval) 구축하고 유지하는 법",
+        "summary": "AI 에이전트의 성능을 똑똑하게 평가하는 가이드가 허깅페이스에 떴습니다.",
+        "content": "AI 에이전트가 점점 똑해지면서 '얘가 일을 제대로 하고 있나?' 검증하는 것도 일이 되었습니다. 허깅페이스 블로그가 제안하는 에이전틱 평가 구축법을 통해 여러분의 에이전트를 올바른 길로 인도해 보세요. 개발자라면 놓칠 수 없는 알짜배기 팁들이 가득합니다.",
+        "link": "https://huggingface.co/blog/agentic-evals",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/agentic-evals/thumbnail.png",
+        "tags": [
+          "AgenticEval",
+          "AI",
+          "HuggingFace"
+        ]
+      },
+      {
+        "title": "메타 AI 수장의 뼈 때리는 발언? \"인간은 너무 멍청하다\"",
+        "summary": "메타의 AI 최고 책임자가 비공개 행사에서 던진 충격적인 발언이 유출되었습니다.",
+        "content": "메타의 AI 수장 알렉산드르 왕이 비공개 자리에서 AI가 결국 인간의 비즈니스 능력을 완전히 압도할 것이며, 인간은 바보 같다는 취지의 발언을 해 논란이자 화제가 되고 있습니다. 대외적으로는 훈훈한 소통을 강조하던 메타의 속마음이었을까요? 가십과 충격이 공존하는 테크계의 매운맛 소식입니다.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+        "tags": [
+          "Meta",
+          "AlexandrWang",
+          "Drama"
+        ]
+      },
+      {
+        "title": "플레이스테이션, 지난 몇 달간 내 개인 데이터로 AI 학습시켰다고?",
+        "summary": "소니의 기습적인 프라이버시 정책 업데이트로 게이머들이 발칵 뒤집혔습니다.",
+        "content": "소니가 플레이스테이션 이용자들의 개인 데이터를 은근슬쩍 AI 및 머신러닝 모델 학습에 활용해 온 사실이 뒤늦게 밝혀졌습니다. 9월 말부터 적용된 변경 사항이 크리스마스 시즌을 지나서야 알려지면서 유저들의 원성이 자자합니다. 내 트로피 기록이 AI를 키우고 있었다니 묘한 기분이네요!",
+        "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "PlayStation",
+          "Sony",
+          "Privacy"
+        ]
+      },
+      {
+        "title": "클로드 오피스 스위트, 직장의 '슬롭화(Slopification)' 신호탄인가?",
+        "summary": "클로드 안에 문서, 스프레드시트, 슬라이드가 통째로 들어왔습니다.",
+        "content": "앤스로픽의 클로드 내부에 오피스 문서 도구들이 쏙쏙 들어오면서 편리함이 극대화되었습니다. 하지만 일각에서는 AI가 찍어내는 양산형 컨텐츠와 서류들로 직장 환경이 물드는 '슬롭화'의 시발점이 되는 것이 아니냐는 우려 섞인 시선도 보내고 있습니다. 편리함과 저품질 홍수 사이의 줄다리기가 시작됩니다.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=2.5956566701138%2C0%2C94.808686659772%2C100&w=1200",
+        "tags": [
+          "Claude",
+          "Anthropic",
+          "OfficeSuite"
+        ]
+      },
+      {
+        "title": "From Favor to Influence: Reciprocity in LLM Decision-Making",
+        "summary": "Article URL: https://arxiv.org/abs/2612.43661 Comments URL: https://news.ycombinator.com/item?id=51105863 Points: 1 # Comments: 0",
+        "content": "Article URL: https://arxiv.org/abs/2612.43661 Comments URL: https://news.ycombinator.com/item?id=51105863 Points: 1 # Comments: 0",
+        "link": "https://arxiv.org/abs/2612.43661",
+        "source": "Hacker News (LLM)",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+        "summary": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readou…",
+        "content": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations before downstream layers. Its score combines channel-mean $\\Delta$, selective-update energy, and proximity to the final autoregressive readout, while a calibration-only KL sweep selects the earliest behaviorally safe pruning layer. At 10% FLOP reduction on Mamba-1 2.8B, ReBound reaches 68.0% average lm-evaluation-harness accuracy, only 0.62 points below baseline, and raises WikiText-103 continuation perplexity by only 0.61%. A complete seven-way score ablation shows that the full $\\Delta+E+P$ score is best, and calibration generalizes acro…",
+        "link": "https://arxiv.org/abs/2612.41482",
+        "source": "arXiv cs.AI",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "Penelope Chess: Two Paths to Victory",
+        "summary": "arXiv:2612.41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-c…",
+        "content": "arXiv:2612.41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king. In addition to ordinary checkmate, a player wins by legally reuniting their own king and queen on adjacent squares, an outcome called Kissmate. This paper specifies the original rules and a relaxed alternative for entry into captivity, and reports a preliminary computational study of 4,300 games (2,150 matched pairs) using a fixed-depth alpha-beta engine. Under the original rules, 80.33% of games ended in Kissmate, 6.47% in checkmate, and 13.21% in draws; White scored 48.93%, counting a draw as half a point. The relaxed rule produced 79.58% Kissmates, 6.05% checkmates, and 14…",
+        "link": "https://arxiv.org/abs/2612.41516",
+        "source": "arXiv cs.AI",
+        "og_image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6484ca4d5ff9a3d2ee52a83b/6KFZDHIJkxpICiErHLqAw.gif",
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/3d-lora-finetuning",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/qvac/botpsy",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/hub-gcp-marketplace",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Palette: teaching a small model to build decks in your design language",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs",
+        "summary": "Article URL: https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference Comments URL: https://news.ycombinator.com/item?id=51114330 Points: 2 # Comments: 0",
+        "content": "Article URL: https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference Comments URL: https://news.ycombinator.com/item?id=51114330 Points: 2 # Comments: 0",
+        "link": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "A Journey into Kernel Exploit Development in the LLM Era",
+        "summary": "Article URL: https://phrack.org/issues/73/a-journey-into-kernel-exploit-development-in-the-llm-era Comments URL: https://news.ycombinator.com/item?id=51108550 Points: 2 # Comments: 0",
+        "content": "Article URL: https://phrack.org/issues/73/a-journey-into-kernel-exploit-development-in-the-llm-era Comments URL: https://news.ycombinator.com/item?id=51108550 Points: 2 # Comments: 0",
+        "link": "https://phrack.org/issues/73/a-journey-into-kernel-exploit-development-in-the-llm-era",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Show HN: Aperture – A zero-LLM gate for AI agent PRs (catches weakened tests)",
+        "summary": "Article URL: https://github.com/Hankaws/aperture Comments URL: https://news.ycombinator.com/item?id=51106859 Points: 1 # Comments: 0",
+        "content": "Article URL: https://github.com/Hankaws/aperture Comments URL: https://news.ycombinator.com/item?id=51106859 Points: 1 # Comments: 0",
+        "link": "https://github.com/Hankaws/aperture",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      }
+    ],
+    "watch_this": [
+      {
+        "title": "My Real AI Coding Workflow (build anything)",
+        "channel": "Tech With Tim",
+        "link": "https://www.youtube.com/watch?v=gpOfsGW1xRk",
+        "thumbnail": "https://i.ytimg.com/vi/gpOfsGW1xRk/mqdefault.jpg",
+        "description": "유튜브 인기 채널 Tech With Tim이 공개하는 실전 AI 코딩 워크플로우! 무엇이든 만들 수 있게 해주는 그만의 비밀 무기와 꿀팁들을 영상에서 확인해보세요. 개발자라면 절대 놓칠 수 없는 알짜배기 노하우가 가득합니다."
+      }
+    ]
+  }
+}
