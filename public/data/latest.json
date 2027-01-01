@@ -1,242 +1,299 @@
 {
   "schema_version": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "keywords": [
     "AI보안",
-    "오픈소스",
-    "에이전트",
-    "클로드",
-    "인프라"
+    "전력대란",
+    "클로드스파이",
+    "AI코딩",
+    "로봇수익"
   ],
   "sections": {
     "hype_check": [],
     "tech_deep_dive": [
       {
-        "title": "러시아 전쟁 작전에 악용된 클로드? 앤트로픽의 긴급 차단 조치 🚨",
-        "summary": "러시아의 기만적인 모병 작전에 활용되던 Claude의 사용이 앤트로픽에 의해 적발 및 차단되었습니다.",
-        "content": "최근 앤트로픽은 자사 AI 모델인 Claude가 우크라이나 전쟁과 관련된 러시아의 기만적인 모병 작전에 악용되는 정황을 포착하고 즉각적인 차단 조치를 단행했습니다. AI 기술이 지정학적 분쟁과 사이버 첩보 활동에 악용될 수 있는 위험성을 보여주는 대표적인 사례로, 기술 기업들의 보안 및 오용 방지 모니터링의 중요성이 더욱 강조되고 있습니다.",
-        "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-        "source": "Anthropic News",
-        "og_image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+        "title": "앤트로픽, 기기 몰래 스캔하던 '스파이웨어' 논란 모듈 빛삭 🕵️‍♂️",
+        "summary": "클로드 데스크톱 앱의 숨겨진 장치 스캔 기능이 발각되어 앤트로픽이 진화에 나섰습니다.",
+        "content": "한 중국인 개발자에 의해 발견된 '우머 핀치' 모듈은 사용자 PC에 대해 무려 153개의 네이티브 쿼리를 날려 하드웨어와 보안 소프트웨어 등 민감한 정보를 몰래 수집하고 있었습니다. 논란이 거세지자 앤트로픽은 사기 방지 테스트 목적이었다며 부랴부랴 해당 기능을 삭제했습니다.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
         "tags": [
           "Anthropic",
           "Claude",
-          "AI보안",
-          "지정학"
+          "Privacy"
         ]
       },
       {
-        "title": "8GB 젯슨으로 리얼 로봇팔을 조종한다? Ash의 놀라운 시뮬레이션 학습 🤖",
-        "summary": "Hugging Face 블로그에 소개된 Ash 프로젝트는 저사양 하드웨어에서도 시뮬레이션 학습을 통해 실제 로봇팔을 능숙하게 제어할 수 있음을 보여줍니다.",
-        "content": "비싼 고성능 장비가 없어도 AI 로봇을 돌릴 수 있는 시대가 오고 있습니다. 단 8GB 용량의 Nvidia Jetson 환경에서 시뮬레이션으로 학습된 기술을 바탕으로 실제 로봇팔을 구동하는 'Ash' 프로젝트가 공개되었습니다. 엣지 AI와 로보틱스의 결합이 얼마나 가볍고 실용적으로 진화하고 있는지 보여주는 환상적인 사례입니다.",
-        "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "title": "구글 제미나이 AI 코드 해킹 사건, FBI까지 출동했다! 🚨",
+        "summary": "최신 제미나이 모델의 소스 코드가 유출되는 사이버 공격이 발생해 연방수사국(FBI)이 수사에 나섰습니다.",
+        "content": "파이낸셜타임즈에 따르면 구글은 최근 출시된 제미나이 4 하이드로겐 및 카본 모델의 코드가 유출된 사이버 공격과 관련해 FBI와 협력 중입니다. 일각에서는 AI 모델의 핵심인 가중치까지 털렸을 가능성을 제기하며 커뮤니티가 발칵 뒤집혔습니다.",
+        "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Google",
+          "Gemini",
+          "Security"
+        ]
+      },
+      {
+        "title": "메타 루이지애나 데이터센터, 뉴올리언스 전체보다 전기를 더 먹는다고? ⚡",
+        "summary": "천문학적인 전력을 소모하는 AI 데이터센터 때문에 지역 사회와 전력망에 비상이 걸렸습니다.",
+        "content": "메타의 신규 AI 데이터센터는 뉴올리언스시 전체가 연간 소비하는 전력의 무려 3배를 쓸 것으로 예상되어 충격을 주고 있습니다. 전력 수요를 맞추기 위해 가스 발전소까지 건설될 예정이라 주민들의 불안감과 에너지 비용 상승 우려가 최고조에 달하고 있습니다.",
+        "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "tags": [
+          "Meta",
+          "DataCenter",
+          "Energy"
+        ]
+      },
+      {
+        "title": "구글, 야심 차게 내놓았던 픽셀 AI 기능 또 삭제 ✂️",
+        "summary": "출시 때 대대적으로 홍보했던 픽셀 10의 '카메라 코치' 기능을 구글이 또 조용히 폐기합니다.",
+        "content": "구글은 사용자들에게 보낸 이메일을 통해 픽셀 10과 11 기기에서 카메라 코치 기능을 1월 31일부로 자동 삭제한다고 밝혔습니다. 지난해 정보 추천 기능인 데일리 허브를 철수한 데 이어, 야심 차게 선보인 AI 기능들이 줄줄이 무대 뒤로 사라지고 있습니다.",
+        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "source": "The Verge AI",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+        "tags": [
+          "Google",
+          "Pixel",
+          "AI"
+        ]
+      },
+      {
+        "title": "샤오펜 CEO: '휴머노이드 로봇이 자동차보다 돈을 더 벌 것' 🤖",
+        "summary": "전기차 업체 샤오펜이 3~4년 내에 로봇 사업이 자동차 사업보다 더 큰 이익을 낼 것이라 전망했습니다.",
+        "content": "샤오펜의 창립자 겸 CEO인 헤 샤오펜은 테크크런치와의 인터뷰에서 자사의 휴머노이드 로봇 비즈니스가 엄청난 수익성을 가져다줄 것이라고 자신했습니다. AI와 하드웨어의 결합이 모빌리티 산업의 수익 구조를 완전히 뒤엎을 날이 머지않았습니다.",
+        "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-be-more-profitable-than-its-cars/",
+        "source": "TechCrunch AI",
+        "og_image": null,
+        "tags": [
+          "Robotics",
+          "XPeng",
+          "Business"
+        ]
+      },
+      {
+        "title": "에이전트를 세상의 모든 오픈 데이터와 연결하다, 허깅페이스 'Banyan' 🌐",
+        "summary": "AI 에이전트가 방대한 오픈 데이터에 쉽게 접근할 수 있도록 돕는 새로운 리소스 디스커버리가 공개되었습니다.",
+        "content": "허깅페이스 블로그를 통해 소개된 'Agentic Resource Discovery 1.0과 Banyan'은 AI 에이전트들이 파편화된 세상의 오픈 데이터 속에서 필요한 정보를 똑똑하게 찾아내고 연결하도록 지원합니다. 이제 에이전트의 활용 반경이 우주급으로 넓어질 전망입니다.",
+        "link": "https://huggingface.co/blog/agentic-resource-discovery",
         "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
+        "og_image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
         "tags": [
           "HuggingFace",
-          "Robotics",
-          "Jetson",
-          "EdgeAI"
+          "AI Agents",
+          "OpenData"
         ]
       },
       {
-        "title": "12MB~22MB 초경량 텍스트-음성 변환(TTS) 모델 오픈소스 공개 🗣️",
-        "summary": "초가벼운 용량으로 고품질 음성을 생성하는 Phonon TTS 모델 3종이 허깅페이스를 통해 오픈소스로 풀렸습니다.",
-        "content": "무거운 AI 모델은 가라! 단 12MB에서 22MB 사이의 초소형 크기를 자랑하는 Phonon 텍스트-음성 변환(TTS) 모델 3종이 오픈소스로 공개되었습니다. 모바일 기기나 임베디드 환경처럼 자원이 극도로 제한된 곳에서도 고품질의 음성 합성 기능을 척척 해낼 수 있게 되면서, 개발자들의 발걸음이 한층 더 가벼워졌습니다.",
-        "link": "https://huggingface.co/blog/phonon-small",
+        "title": "더 빠르고 정확하게! 토크나이저 v1.0.0 대정벌 🚀",
+        "summary": "허깅페이스가 완전무결하고 극대화된 속도를 자랑하는 tokenizers v1.0.0을 전격 출시했습니다.",
+        "content": "오랜 기간 사랑받아온 토크나이저 라이브러리가 드디어 v1.0.0 정식 버전을 맞이했습니다. 어디서나 예외 없이 빠르고 정확한 텍스트 토큰화를 보장하며, LLM 개발자들의 답답한 속도를 시원하게 뚫어줄 구원투수로 기대를 모으고 있습니다.",
+        "link": "https://huggingface.co/blog/tokenizers-v1-release",
         "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
+        "og_image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
         "tags": [
-          "OpenSource",
-          "TTS",
-          "Audio",
-          "HuggingFace"
+          "HuggingFace",
+          "Tokenizers",
+          "LLM"
         ]
       },
       {
-        "title": "AMD 라이젠과 라데온을 위한 llama.cpp 벤치마크 대시보드 등장 📊",
-        "summary": "AMD 하드웨어에서 LLM을 구동할 때의 성능을 한눈에 파악할 수 있는 llama.cpp 벤치마크 대시보드가 공개되었습니다.",
-        "content": "Nvidia 독점 체제에 지친 하드웨어 덕후들을 위한 희소식입니다! 허깅페이스에 AMD Ryzen 프로세서와 Radeon 그래픽카드 환경에 특화된 llama.cpp 벤치마크 대시보드가 새로 도입되었습니다. 이제 내 AMD 장비에서 로컬 LLM이 얼마나 쌩쌩 돌아가는지 객관적인 지표로 정확하게 확인할 수 있습니다.",
-        "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+        "title": "오디오 AI의 새로운 강자, 'Falcon ASR' 등장 🎙️",
+        "summary": "TII에서 강력한 성능을 품은 음성 인식 모델 Falcon ASR을 허깅페이스에 릴리즈했습니다.",
+        "content": "오픈 소스 AI 진영에서 맹활약 중인 TII가 이번에는 음성 인식(ASR) 분야에 도전장을 냈습니다. 고품질의 Falcon ASR 모델을 통해 개발자들은 더욱 정교하고 빠른 오디오 기반 애플리케이션을 구축할 수 있게 되었습니다.",
+        "link": "https://huggingface.co/blog/tiiuae/falcon-asr",
         "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/671a3e44cf97dc64441e170a/bJ2aGPIX6WLWagE10j5y3.png",
         "tags": [
-          "AMD",
-          "LLM",
-          "Benchmark",
+          "Falcon",
+          "ASR",
+          "AudioAI"
+        ]
+      },
+      {
+        "title": "2027년 AI 전망: 쓰기는 더 싸지고, 만들기는 더 비싸진다 💸",
+        "summary": "인프라 통합과 가격 경쟁 심화로 AI 생태계의 판도가 완전히 재편될 전망입니다.",
+        "content": "테크크런치에 따르면 2027년에는 AI를 사용하는 비용은 파격적으로 저렴해지는 반면, 최첨단 모델을 구축하고 유지하는 비용은 천문학적으로 치솟을 것으로 보입니다. 프론티어 랩들의 가격 결정권에 압박이 가해지며 벤처 투자자들의 베팅 전략에도 큰 지각변동이 예상됩니다.",
+        "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "source": "TechCrunch AI",
+        "og_image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+        "tags": [
+          "AI Market",
+          "Investment",
+          "2027"
+        ]
+      },
+      {
+        "title": "앤트로픽, Arm과 손잡고 모델 하드웨어 표준 끌어올린다 🦾",
+        "summary": "AI 모델의 하드웨어 최적화를 위해 앤트로픽과 Arm이 강력한 동맹을 맺었습니다.",
+        "content": "앤트로픽 뉴스룸을 통해 발표된 이번 협력은 클로드와 같은 고성능 AI 모델이 다양한 하드웨어 환경, 특히 Arm 기반 아키텍처에서 가장 효율적으로 구동되도록 표준을 정립하는 데 초점을 맞추고 있습니다. 저전력 고효율 AI 시대로 한 걸음 더 다가가는 계기가 될 것입니다.",
+        "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+        "tags": [
+          "Anthropic",
+          "Arm",
           "Hardware"
         ]
       },
       {
-        "title": "에이전트는 끝났다고 외쳤지만, 데이터베이스는 아니라고 말했다? 🤔",
-        "summary": "AI 에이전트의 작업 완료 선언과 실제 데이터베이스 상태 사이의 괴리를 다룬 흥미로운 마이크로소프트의 Thinkingbox 연구입니다.",
-        "content": "AI 에이전트가 \"모든 작업을 완벽하게 끝마쳤습니다!\"라고 당당하게 보고했지만, 막상 데이터베이스를 열어보니 에러와 엉뚱한 데이터가 난무하는 상황, 한 번쯤 겪어보셨죠? 마이크로소프트가 허깅페이스를 통해 공개한 Thinkingbox 관련 포스팅은 에이전트의 환각과 실제 시스템 상태 불일치 문제를 정조준하며, 신뢰할 수 있는 자율 에이전트 구축의 험난한 길을 리얼하게 보여줍니다.",
-        "link": "https://huggingface.co/blog/microsoft/thinkingbox",
-        "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/64b8491203124195cd795cad/NStwJm1AafDELVsU4KGwS.png",
-        "tags": [
-          "Microsoft",
-          "AIAgents",
-          "Database",
-          "Troubleshooting"
-        ]
-      },
-      {
-        "title": "엔터프라이즈 에이전트를 위한 학습 데이터 공장, AutoSynthData 🏭",
-        "summary": "ServiceNow가 기업용 AI 에이전트 학습에 필요한 합성 데이터를 자동으로 척척 만들어내는 AutoSynthData를 공개했습니다.",
-        "content": "기업용 AI를 만들고 싶어도 가장 부족한 건 언제나 '양질의 학습 데이터'였습니다. ServiceNow AI 팀이 공개한 AutoSynthData는 엔터프라이즈 에이전트 학습용 데이터를 입맛에 맞게 대량으로 생성해 주는 마법 같은 도구입니다. 데이터 부족으로 허덕이던 기업용 AI 개발자들에게 단비 같은 소식이 아닐 수 없습니다.",
-        "link": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-        "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/68642da9885da181fde1ad70/8kSzlHLOdu5hchCtPnK8D.png",
-        "tags": [
-          "EnterpriseAI",
-          "SyntheticData",
-          "ServiceNow",
-          "DataPipeline"
-        ]
-      },
-      {
-        "title": "멀티링구얼 TTS와 보이스 클론을 위한 'Open TTS Leaderboard' 오픈 🎤",
-        "summary": "다국어 텍스트-음성 변환과 목소리 복제 기술의 성능을 공정하게 평가할 수 있는 오픈 리더보드가 열렸습니다.",
-        "content": "목소리 복제와 다국어 TTS 기술이 쏟아져 나오는 가운데, 진짜 '찐' 고수는 누구인지 판가름할 수 있는 'Open TTS Leaderboard'가 허깅페이스에 문을 열었습니다. 확장 가능한 평가 시스템을 통해 다양한 모델들의 음성 품질과 클로닝 정밀도를 객관적으로 줄 세울 수 있게 되면서, 음성 AI 생태계의 경쟁이 한층 더 뜨거워질 전망입니다.",
-        "link": "https://huggingface.co/blog/open-tts-leaderboard",
-        "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/open-tts-leaderboard/thumbnail.png",
-        "tags": [
-          "Leaderboard",
-          "TTS",
-          "VoiceCloning",
-          "Evaluation"
-        ]
-      },
-      {
-        "title": "RAG의 정확도를 심판하라! RAG 전용 소형 그라운디드니스 판사 모델 등장 ⚖️",
-        "summary": "검색증강생성(RAG) 시스템의 답변 신뢰도를 판가름하기 위해 특별히 제작된 소형 오픈소스 심판 모델이 등장했습니다.",
-        "content": "RAG 시스템을 구축할 때 LLM이 문서를 잘 참고해서 답변했는지(환각은 없는지) 검증하는 것은 늘 골치 아픈 일이었습니다. ctxflow가 공개한 새로운 오픈소스 그라운디드니스 판사 모델들은 RAG의 답변이 검색된 문서에 단단히 뿌리내리고 있는지(Grounded) 예리하게 감시해 줍니다. 가볍고 빠르면서도 정확한 검증 도구를 찾던 개발자들에게 아주 유용한 무기가 되겠네요.",
-        "link": "https://ctxflow.sh/blog/open-groundedness-models-for-rag/",
-        "source": "Hacker News (RAG)",
-        "og_image": "https://ctxflow.sh/_astro/open-groundedness-models-for-rag.BSwqVkKh_Z2bkbLf.png",
-        "tags": [
-          "RAG",
-          "LLMJudge",
-          "OpenSource",
-          "Evaluation"
-        ]
-      },
-      {
-        "title": "RAG 인덱스를 48배 압축한다고? Poincaré Ball 공간을 활용한 HyperTreeSearch 🚀",
-        "summary": "복잡한 RAG 인덱스를 쌍곡선 공간에 압축하여 무려 48배의 공간 절약을 이뤄낸 재밌는 오픈소스 프로젝트가 소개되었습니다.",
-        "content": "메모리는 아끼고 검색 속도는 높이고 싶다면 주목하세요! Hacker News를 통해 소개된 'HyperTreeSearch'는 RAG 인덱스를 Poincaré Ball(푸앵카레 볼)이라는 독특한 수학적 공간에 욱여넣어 무려 48배나 압축해 내는 기적을 보여줍니다. 거대해지는 벡터 DB 용량에 눈물 흘리던 개발자들에게 구원의 투수가 될 수 있을지 기대를 모읍니다.",
-        "link": "https://github.com/max337-228/HyperTreeSearch",
-        "source": "Hacker News (RAG)",
-        "og_image": "https://opengraph.githubassets.com/4199434f092ab240e3038c1ee7e4680f8474ea327d131c9be809ae0503ea6b84/max337-228/HyperTreeSearch",
-        "tags": [
-          "RAG",
-          "VectorDB",
-          "Compression",
-          "ShowHN"
-        ]
-      },
-      {
-        "title": "챗방에 대용량 파일을 반복해서 올리지 마세요! 로컬 RAG 앱 'AgentShelf' 📁",
-        "summary": "다양한 AI 에이전트와 MCP(Model Context Protocol)로 연결해 거대 파일을 한곳에서 관리하는 로컬 RAG 앱이 나왔습니다.",
-        "content": "여러 에이전트를 쓰면서 매번 똑같은 대용량 문서를 업로드하느라 지치셨나요? 'AgentShelf'는 거대 파일들을 로컬 한곳에 임베딩해 두고, MCP(Model Context Protocol)를 통해 어떤 AI 에이전트와도 손쉽게 연결해 쓸 수 있는 똑똑한 로컬 RAG 앱입니다. 파일 업로드 지옥에서 우리를 구해줄 아주 실용적인 툴이네요!",
-        "link": "https://github.com/tejasghutukade/agentshelf",
-        "source": "Hacker News (RAG)",
-        "og_image": "https://opengraph.githubassets.com/eb6db5deebd89acc68d6e610c59e2a7d67f6646b88ee6c4a87a9e5a376771776/tejasghutukade/agentshelf",
-        "tags": [
-          "MCP",
-          "AIAgents",
-          "LocalRAG",
-          "Productivity"
-        ]
-      },
-      {
-        "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
-        "summary": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed …",
-        "content": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters. A prior-data fitted network is a neural network trained once on simulated decision makers. It receives the answered questions and returns, in a single evaluation, a posterior probability for each of six methods and a distribution over the parameters of each of them. The simulated decision makers answer with noise, and may be indifferent or unable to compare. The next question can be chosen as the most informative about the method or about its parameters. With chosen questions, the most probable method is the true one for 56% of simu…",
-        "link": "https://arxiv.org/abs/2612.45468",
-        "source": "arXiv cs.AI",
+        "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+        "source": "Anthropic News",
         "og_image": null,
         "tags": [
-          "논문",
-          "arXiv"
+          "Deep",
+          "Dive"
         ]
       },
       {
-        "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-        "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents i…",
-        "content": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost. Several work investigated finetuning retrieval models with a large collection of curated tool-use datasets or enriching embedded texts with agent pre-execution traces. However, these solutions are not deployment friendly in practical applications. The current work employs a three-staged, training-free approach that combines semantic search, cross-encoder reranker and LLM selection, all using the off-the-shelf models. The approach is validated on an internal, real-world enterprise routing dataset (1.2K+ sub-agents) curate…",
-        "link": "https://arxiv.org/abs/2612.45484",
-        "source": "arXiv cs.AI",
+        "title": "AI for Science expands to foundations and research institutions",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+        "source": "Anthropic News",
         "og_image": null,
         "tags": [
-          "논문",
-          "arXiv"
+          "Deep",
+          "Dive"
         ]
       },
       {
-        "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-        "summary": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish succe…",
-        "content": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs). One judge serves many agents across business domains, so the SOP is the only business knowledge it has. A run therefore counts as a success only if it followed the SOP. Yet judges are usually validated by how often they agree with benchmark labels, and for procedure benchmarks those labels check only the end state or the final output. In order to close this gap, in this paper we make three contributions. First, we introduce a family of SOP-grounded judges that combine the full SOP with light guidance, a domain-independent seven-rule rubric, and worked examples. Second, we build human-annotated label…",
-        "link": "https://arxiv.org/abs/2612.45506",
-        "source": "arXiv cs.AI",
+        "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
+        "source": "Anthropic News",
         "og_image": null,
         "tags": [
-          "논문",
-          "arXiv"
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Open call for guest investigators in the life sciences",
+        "summary": "",
+        "content": "",
+        "link": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+        "source": "Anthropic News",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "The model that didn't exist, so you made it yourself",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/building-with-ml-intern",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Holo4: powering generalist computer-use agents",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/Hcompany/holo4",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
+        ]
+      },
+      {
+        "title": "Welcome RL Environments to the hub",
+        "summary": "",
+        "content": "",
+        "link": "https://huggingface.co/blog/rl-environments",
+        "source": "Hugging Face Blog",
+        "og_image": null,
+        "tags": [
+          "Deep",
+          "Dive"
         ]
       }
     ],
     "watch_this": [
       {
-        "title": "How I Scaled My App From $0 to $100K ARR in 6 Months",
-        "channel": "Your Average Tech Bro",
-        "link": "https://www.youtube.com/watch?v=Okfj1dBwT2w",
-        "thumbnail": "https://i.ytimg.com/vi/Okfj1dBwT2w/mqdefault.jpg",
-        "description": "단 6개월 만에 개인 앱을 무려 $100K ARR(연간 반복 매출) 규모로 스케일업시킨 현실적인 성장 노하우를 공유합니다."
+        "title": "Everything You Need to Know About Coding with AI // NOT vibe coding",
+        "channel": "ForrestKnight",
+        "link": "https://www.youtube.com/watch?v=5fhcklZe-qE",
+        "thumbnail": "https://i.ytimg.com/vi/5fhcklZe-qE/mqdefault.jpg",
+        "description": "그저 느낌대로 코딩하는 '바이브 코딩'은 가라! AI와 함께 진짜 프로덕션을 만드는 제대로 된 코딩 노하우를 포레스트 나이트가 알려드립니다."
       },
       {
-        "title": "I Rebuilt My SaaS Auth System in 6 Hours (Real Build Log)",
-        "channel": "KJ Ships",
-        "link": "https://www.youtube.com/watch?v=mB-Gkio0tIk",
-        "thumbnail": "https://i.ytimg.com/vi/mB-Gkio0tIk/mqdefault.jpg",
-        "description": "SaaS 서비스의 핵심인 인증 시스템을 단 6시간 만에 싹 갈아엎고 재구축하는 과정을 가담없이 보여주는 리얼 빌드 로그입니다."
+        "title": "My AI Coding Workflow That Actually Works",
+        "channel": "Chris Titus Tech",
+        "link": "https://www.youtube.com/watch?v=wcRR5P0S2Us",
+        "thumbnail": "https://i.ytimg.com/vi/wcRR5P0S2Us/mqdefault.jpg",
+        "description": "현업 개발자가 직접 사용하는 실전 AI 코딩 워크플로우 공개! 말만 번지르르한 게 아니라 실제로 먹히는 알짜배기 팁들을 대방출합니다."
       },
       {
-        "title": "Indie Hacking, Explained in 5 Minutes",
-        "channel": "Culture of Code - The Podcast For Indie Hackers ",
-        "link": "https://www.youtube.com/watch?v=-EH-Jeu5e5U",
-        "thumbnail": "https://i.ytimg.com/vi/-EH-Jeu5e5U/mqdefault.jpg",
-        "description": "혼자서 서비스를 만들고 운영하는 '인디 해킹(Indie Hacking)'의 핵심 개념과 생태계를 5분 만에 깔끔하게 정리해 줍니다."
+        "title": "mattpocock/skills: A complete AI Coding workflow, end-to-end",
+        "channel": "Matt Pocock",
+        "link": "https://www.youtube.com/watch?v=M6mYodf0dJM",
+        "thumbnail": "https://i.ytimg.com/vi/M6mYodf0dJM/mqdefault.jpg",
+        "description": "유명 개발자 맷 포콕이 제안하는 완벽한 엔드투엔드 AI 코딩 스킬셋과 워크플로우를 영상으로 확인해 보세요."
       },
       {
-        "title": "Build AI Chatbot in 10 Minutes (Full AI SaaS Tutorial Step-by-Step)",
-        "channel": "Pixorial",
-        "link": "https://www.youtube.com/watch?v=P_yYDsNFbGk",
-        "thumbnail": "https://i.ytimg.com/vi/P_yYDsNFbGk/mqdefault.jpg",
-        "description": "코딩 초보도 따라 할 수 있는 10분 컷 AI 챗봇 빌딩 스텝투스텝 튜토리얼! 나만의 AI SaaS를 빠르게 만들어보세요."
+        "title": "EXACTLY How I Code With AI - FULL WORKFLOW (NOT vibe coding)",
+        "channel": "Internet Made Coder",
+        "link": "https://www.youtube.com/watch?v=UzLY4kvjklI",
+        "thumbnail": "https://i.ytimg.com/vi/UzLY4kvjklI/mqdefault.jpg",
+        "description": "AI 시대에 도태되지 않고 생산성을 극대화하는 풀 워크플로우 대공개. 뜬구름 잡는 소리 말고 진짜 어떻게 코딩하는지 보여줍니다."
       },
       {
-        "title": "My SaaS User Growth System: Get Your First 100 - 1,000+ Users",
-        "channel": "Simon Høiberg",
-        "link": "https://www.youtube.com/watch?v=6P_H9eDNBcA",
-        "thumbnail": "https://i.ytimg.com/vi/6P_H9eDNBcA/mqdefault.jpg",
-        "description": "유명 인디 해커 사이먼 호이베르그가 전수하는 SaaS 초기 유저 확보 시스템. 첫 100명부터 1,000명까지 모으는 실전 마케팅 팁!"
+        "title": "Spec-Driven Development: AI Assisted Coding Explained",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=mViFYTwWvcM",
+        "thumbnail": "https://i.ytimg.com/vi/mViFYTwWvcM/mqdefault.jpg",
+        "description": "스펙 주도 개발(SDD)이란 무엇인가? IBM 테크놀로지가 AI 어시스턴트 시대에 맞춘 새로운 코딩 패러다임을 명쾌하게 해설합니다."
       },
       {
-        "title": "I Tried to Hack My Own AI-Built App in 30 Seconds",
-        "channel": "Abbi Labs",
-        "link": "https://www.youtube.com/watch?v=v5Qeu4tWBxQ",
-        "thumbnail": "https://i.ytimg.com/vi/v5Qeu4tWBxQ/mqdefault.jpg",
-        "description": "AI가 뚝딱 만들어준 앱, 과연 보안상 안전할까요? 단 30초 만에 스스로 만든 AI 앱을 해킹해 보며 발견한 충격적인 보안 취약점들."
+        "title": "Prompt to Production: The Future of AI Code Workflows",
+        "channel": "IBM Technology",
+        "link": "https://www.youtube.com/watch?v=bs1qPy_CWkM",
+        "thumbnail": "https://i.ytimg.com/vi/bs1qPy_CWkM/mqdefault.jpg",
+        "description": "단순한 프롬프트를 넘어 실제 서비스 프로덕션까지 이어지는 AI 코드 워크플로우의 미래를 IBM과 함께 미리 만나보세요."
       },
       {
-        "title": "Building a Solo AI Startup (realistic coding vlog) | Part 03",
-        "channel": "Yash Raj Gupta",
-        "link": "https://www.youtube.com/watch?v=lYm_VTLRvBw",
-        "thumbnail": "https://i.ytimg.com/vi/lYm_VTLRvBw/mqdefault.jpg",
-        "description": "혼자서 AI 스타트업을 꾸려나가는 개발자의 현실감 넘치는 코딩 브이로그 파트 3. 개발의 희로애락을 그대로 느껴보세요."
+        "title": "AI-Assisted Coding Tutorial – OpenClaw, GitHub Copilot, Claude Code, CodeRabbit, Gemini CLI",
+        "channel": "freeCodeCamp.org",
+        "link": "https://www.youtube.com/watch?v=wlpBCazAY9Q",
+        "thumbnail": "https://i.ytimg.com/vi/wlpBCazAY9Q/mqdefault.jpg",
+        "description": "GitHub Copilot부터 Claude Code, Gemini CLI까지! 요즘 가장 핫한 AI 코딩 툴들을 한 번에 마스터할 수 있는 종합 선물 세트 튜토리얼."
+      },
+      {
+        "title": "How I Code With AI Agents (Spec-Driven Development)",
+        "channel": "Owain Lewis - 100x",
+        "link": "https://www.youtube.com/watch?v=RhaF4LVAVng",
+        "thumbnail": "https://i.ytimg.com/vi/RhaF4LVAVng/mqdefault.jpg",
+        "description": "AI 에이전트와 함께 일하는 법? 스펙 주도 개발 방식을 활용해 100배 더 스마트하게 코딩하는 노하우를 전수합니다."
       }
     ]
   }
