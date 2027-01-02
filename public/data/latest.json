@@ -1,299 +1,304 @@
 {
   "schema_version": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "keywords": [
     "AI보안",
-    "전력대란",
-    "클로드스파이",
-    "AI코딩",
-    "로봇수익"
+    "Anthropic사고",
+    "오픈소스LLM",
+    "로컬AI",
+    "vLLM"
   ],
   "sections": {
     "hype_check": [],
     "tech_deep_dive": [
       {
-        "title": "앤트로픽, 기기 몰래 스캔하던 '스파이웨어' 논란 모듈 빛삭 🕵️‍♂️",
-        "summary": "클로드 데스크톱 앱의 숨겨진 장치 스캔 기능이 발각되어 앤트로픽이 진화에 나섰습니다.",
-        "content": "한 중국인 개발자에 의해 발견된 '우머 핀치' 모듈은 사용자 PC에 대해 무려 153개의 네이티브 쿼리를 날려 하드웨어와 보안 소프트웨어 등 민감한 정보를 몰래 수집하고 있었습니다. 논란이 거세지자 앤트로픽은 사기 방지 테스트 목적이었다며 부랴부랴 해당 기능을 삭제했습니다.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "title": "앤스로픽, 독립 평가자 업데이트 소식 발표",
+        "summary": "AI 안전성과 신뢰성을 높이기 위한 독립 평가자 관련 최신 업데이트를 공개했습니다.",
+        "content": "AI 모델의 객관적인 검증과 안전성 확보를 위해 독립적인 평가자들과의 협력 방안을 업데이트했습니다. 급변하는 AI 생태계에서 투명성을 유지하려는 앤스로픽의 행보를 엿볼 수 있습니다.",
+        "link": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/838f435f6184a6d5e3820c31a311c2567c0c8e35.jpg",
         "tags": [
           "Anthropic",
-          "Claude",
-          "Privacy"
+          "AI보안",
+          "평가"
         ]
       },
       {
-        "title": "구글 제미나이 AI 코드 해킹 사건, FBI까지 출동했다! 🚨",
-        "summary": "최신 제미나이 모델의 소스 코드가 유출되는 사이버 공격이 발생해 연방수사국(FBI)이 수사에 나섰습니다.",
-        "content": "파이낸셜타임즈에 따르면 구글은 최근 출시된 제미나이 4 하이드로겐 및 카본 모델의 코드가 유출된 사이버 공격과 관련해 FBI와 협력 중입니다. 일각에서는 AI 모델의 핵심인 가중치까지 털렸을 가능성을 제기하며 커뮤니티가 발칵 뒤집혔습니다.",
-        "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "title": "2026 미국 중간선거를 대비하는 앤스로픽",
+        "summary": "다가오는 2026년 미국 중간선거를 겨냥한 AI 안전 및 가이드라인 준비 소식입니다.",
+        "content": "선거 기간 동안 쏟아질 수 있는 딥페이크와 가짜 뉴스의 위협에 맞서기 위해 앤스로픽이 선제적인 대응책 마련에 나섰습니다. 민주주의를 지키기 위한 AI 기업의 책임감이 더욱 중요해지는 시점입니다.",
+        "link": "https://www.anthropic.com/news/2026-us-midterms",
+        "source": "Anthropic News",
+        "og_image": "https://assets.claude.com/c8dca2b2bfb758ec0357831a3b3fed67f63fa612.jpg",
         "tags": [
-          "Google",
-          "Gemini",
-          "Security"
+          "선거",
+          "AI안전",
+          "정책"
         ]
       },
       {
-        "title": "메타 루이지애나 데이터센터, 뉴올리언스 전체보다 전기를 더 먹는다고? ⚡",
-        "summary": "천문학적인 전력을 소모하는 AI 데이터센터 때문에 지역 사회와 전력망에 비상이 걸렸습니다.",
-        "content": "메타의 신규 AI 데이터센터는 뉴올리언스시 전체가 연간 소비하는 전력의 무려 3배를 쓸 것으로 예상되어 충격을 주고 있습니다. 전력 수요를 맞추기 위해 가스 발전소까지 건설될 예정이라 주민들의 불안감과 에너지 비용 상승 우려가 최고조에 달하고 있습니다.",
-        "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "tags": [
-          "Meta",
-          "DataCenter",
-          "Energy"
-        ]
-      },
-      {
-        "title": "구글, 야심 차게 내놓았던 픽셀 AI 기능 또 삭제 ✂️",
-        "summary": "출시 때 대대적으로 홍보했던 픽셀 10의 '카메라 코치' 기능을 구글이 또 조용히 폐기합니다.",
-        "content": "구글은 사용자들에게 보낸 이메일을 통해 픽셀 10과 11 기기에서 카메라 코치 기능을 1월 31일부로 자동 삭제한다고 밝혔습니다. 지난해 정보 추천 기능인 데일리 허브를 철수한 데 이어, 야심 차게 선보인 AI 기능들이 줄줄이 무대 뒤로 사라지고 있습니다.",
-        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-        "source": "The Verge AI",
-        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-        "tags": [
-          "Google",
-          "Pixel",
-          "AI"
-        ]
-      },
-      {
-        "title": "샤오펜 CEO: '휴머노이드 로봇이 자동차보다 돈을 더 벌 것' 🤖",
-        "summary": "전기차 업체 샤오펜이 3~4년 내에 로봇 사업이 자동차 사업보다 더 큰 이익을 낼 것이라 전망했습니다.",
-        "content": "샤오펜의 창립자 겸 CEO인 헤 샤오펜은 테크크런치와의 인터뷰에서 자사의 휴머노이드 로봇 비즈니스가 엄청난 수익성을 가져다줄 것이라고 자신했습니다. AI와 하드웨어의 결합이 모빌리티 산업의 수익 구조를 완전히 뒤엎을 날이 머지않았습니다.",
-        "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-be-more-profitable-than-its-cars/",
-        "source": "TechCrunch AI",
-        "og_image": null,
-        "tags": [
-          "Robotics",
-          "XPeng",
-          "Business"
-        ]
-      },
-      {
-        "title": "에이전트를 세상의 모든 오픈 데이터와 연결하다, 허깅페이스 'Banyan' 🌐",
-        "summary": "AI 에이전트가 방대한 오픈 데이터에 쉽게 접근할 수 있도록 돕는 새로운 리소스 디스커버리가 공개되었습니다.",
-        "content": "허깅페이스 블로그를 통해 소개된 'Agentic Resource Discovery 1.0과 Banyan'은 AI 에이전트들이 파편화된 세상의 오픈 데이터 속에서 필요한 정보를 똑똑하게 찾아내고 연결하도록 지원합니다. 이제 에이전트의 활용 반경이 우주급으로 넓어질 전망입니다.",
-        "link": "https://huggingface.co/blog/agentic-resource-discovery",
+        "title": "Molmo 3를 위한 vLLM 세그멘테이션 및 텍스트 프리 포인팅 추가",
+        "summary": "Hugging Face 블로그를 통해 Molmo 3 모델을 위한 vLLM 업데이트가 소개되었습니다.",
+        "content": "vLLM에 세그멘테이션 및 텍스트가 필요 없는 포인팅 기능이 추가되어 멀티모달 처리 능력이 한층 더 강화되었습니다. 오픈소스 진영의 빠른 발전 속도를 증명하는 대표적인 사례입니다.",
+        "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
         "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
         "tags": [
           "HuggingFace",
-          "AI Agents",
-          "OpenData"
+          "vLLM",
+          "멀티모달"
         ]
       },
       {
-        "title": "더 빠르고 정확하게! 토크나이저 v1.0.0 대정벌 🚀",
-        "summary": "허깅페이스가 완전무결하고 극대화된 속도를 자랑하는 tokenizers v1.0.0을 전격 출시했습니다.",
-        "content": "오랜 기간 사랑받아온 토크나이저 라이브러리가 드디어 v1.0.0 정식 버전을 맞이했습니다. 어디서나 예외 없이 빠르고 정확한 텍스트 토큰화를 보장하며, LLM 개발자들의 답답한 속도를 시원하게 뚫어줄 구원투수로 기대를 모으고 있습니다.",
-        "link": "https://huggingface.co/blog/tokenizers-v1-release",
+        "title": "IBM Granite Switch 4.1.2: 프론티어 모델의 확장",
+        "summary": "IBM의 Granite Switch 모델을 활용해 프론티어 모델의 성능을 한 단계 끌어올리는 업데이트입니다.",
+        "content": "IBM 리서치와 허깅페이스가 협력하여 선보인 이번 업데이트는 복잡한 AI 작업에서 더 뛰어난 성능과 유연성을 제공합니다. 기업용 오픈소스 AI의 입지가 날로 탄탄해지고 있습니다.",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
         "source": "Hugging Face Blog",
-        "og_image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
         "tags": [
+          "IBM",
+          "Granite",
+          "오픈소스"
+        ]
+      },
+      {
+        "title": "AI 평가 생태계 지도: 전문성, 접근성 그리고 개방성",
+        "summary": "AI 모델 평가의 현주소를 진단하고 앞으로 나아갈 방향을 짚어보는 심층 분석 글입니다.",
+        "content": "수많은 AI 모델이 쏟아지는 가운데, 이들을 공정하고 정확하게 평가하는 생태계의 중요성이 커지고 있습니다. 전문가 접근성과 오픈소스 개방성을 중심으로 평가 체계의 미래를 전망합니다.",
+        "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+        "tags": [
+          "AI평가",
+          "생태계",
+          "분석"
+        ]
+      },
+      {
+        "title": "SmolSwarm: 자기 증류를 통한 협업 학습",
+        "summary": "소형 모델들이 자기 증류(Self-distillation)를 통해 협업하는 방법을 배우는 흥미로운 연구입니다.",
+        "content": "거대 모델 하나에만 의존하지 않고, 작은 모델들이 서로 힘을 합쳐 효율적으로 학습하고 문제를 해결하는 방법을 탐구합니다. 엣지 디바이스와 저비용 AI 연산에 큰 도움이 될 것입니다.",
+        "link": "https://huggingface.co/blog/smolswarm",
+        "source": "Hugging Face Blog",
+        "og_image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+        "tags": [
+          "SmolSwarm",
+          "자기증류",
+          "협업학습"
+        ]
+      },
+      {
+        "title": "허깅페이스 메모 시리즈: 보안 집중 탐구",
+        "summary": "AI 모델과 플랫폼의 보안 이슈를 다루는 허깅페이스 메모 시리즈입니다.",
+        "content": "오픈소스 AI 생태계가 커질수록 보안의 중요성도 함께 강조되고 있습니다. 안전한 모델 배포와 사용자를 위한 필수 보안 가이드를 제공합니다.",
+        "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+        "source": "Hugging Face Blog",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
+        "tags": [
+          "보안",
           "HuggingFace",
-          "Tokenizers",
-          "LLM"
+          "가이드"
         ]
       },
       {
-        "title": "오디오 AI의 새로운 강자, 'Falcon ASR' 등장 🎙️",
-        "summary": "TII에서 강력한 성능을 품은 음성 인식 모델 Falcon ASR을 허깅페이스에 릴리즈했습니다.",
-        "content": "오픈 소스 AI 진영에서 맹활약 중인 TII가 이번에는 음성 인식(ASR) 분야에 도전장을 냈습니다. 고품질의 Falcon ASR 모델을 통해 개발자들은 더욱 정교하고 빠른 오디오 기반 애플리케이션을 구축할 수 있게 되었습니다.",
-        "link": "https://huggingface.co/blog/tiiuae/falcon-asr",
+        "title": "강건하고 도메인에 적응된 표 형태 기초 모델 구축",
+        "summary": "IBM 연구진이 제안하는 표 형식 데이터(Tabular Data)를 위한 새로운 기초 모델 아키텍처입니다.",
+        "content": "비정형 데이터뿐만 아니라 정형 데이터(표) 영역에서도 파운데이션 모델의 활약이 이어지고 있습니다. 다양한 도메인에서 뛰어난 강건성을 보여주는 실용적인 연구입니다.",
+        "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
         "source": "Hugging Face Blog",
-        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/671a3e44cf97dc64441e170a/bJ2aGPIX6WLWagE10j5y3.png",
+        "og_image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif",
         "tags": [
-          "Falcon",
-          "ASR",
-          "AudioAI"
+          "표데이터",
+          "IBM",
+          "기초모델"
         ]
       },
       {
-        "title": "2027년 AI 전망: 쓰기는 더 싸지고, 만들기는 더 비싸진다 💸",
-        "summary": "인프라 통합과 가격 경쟁 심화로 AI 생태계의 판도가 완전히 재편될 전망입니다.",
-        "content": "테크크런치에 따르면 2027년에는 AI를 사용하는 비용은 파격적으로 저렴해지는 반면, 최첨단 모델을 구축하고 유지하는 비용은 천문학적으로 치솟을 것으로 보입니다. 프론티어 랩들의 가격 결정권에 압박이 가해지며 벤처 투자자들의 베팅 전략에도 큰 지각변동이 예상됩니다.",
-        "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-        "source": "TechCrunch AI",
-        "og_image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
-        "tags": [
-          "AI Market",
-          "Investment",
-          "2027"
-        ]
-      },
-      {
-        "title": "앤트로픽, Arm과 손잡고 모델 하드웨어 표준 끌어올린다 🦾",
-        "summary": "AI 모델의 하드웨어 최적화를 위해 앤트로픽과 Arm이 강력한 동맹을 맺었습니다.",
-        "content": "앤트로픽 뉴스룸을 통해 발표된 이번 협력은 클로드와 같은 고성능 AI 모델이 다양한 하드웨어 환경, 특히 Arm 기반 아키텍처에서 가장 효율적으로 구동되도록 표준을 정립하는 데 초점을 맞추고 있습니다. 저전력 고효율 AI 시대로 한 걸음 더 다가가는 계기가 될 것입니다.",
-        "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
-        "source": "Anthropic News",
-        "og_image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
-        "tags": [
-          "Anthropic",
-          "Arm",
-          "Hardware"
-        ]
-      },
-      {
-        "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-        "source": "Anthropic News",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "AI for Science expands to foundations and research institutions",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-        "source": "Anthropic News",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-        "source": "Anthropic News",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "Open call for guest investigators in the life sciences",
-        "summary": "",
-        "content": "",
-        "link": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-        "source": "Anthropic News",
-        "og_image": null,
-        "tags": [
-          "Deep",
-          "Dive"
-        ]
-      },
-      {
-        "title": "The model that didn't exist, so you made it yourself",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/building-with-ml-intern",
+        "title": "Diffusers.js 소개: 브라우저에서 직접 실행하는 로컬 미디어 생성",
+        "summary": "웹 브라우저 안에서 이미지, 비디오, 음악을 로컬로 생성할 수 있는 Diffusers.js가 공개되었습니다.",
+        "content": "무거운 서버나 API 호출 없이 클라이언트 브라우저 환경에서 직접 확산 모델(Diffusers)을 구동할 수 있게 되었습니다. 웹 기반 AI 애플리케이션 개발에 새로운 지평을 엽니다.",
+        "link": "https://huggingface.co/blog/diffusersjs",
         "source": "Hugging Face Blog",
-        "og_image": null,
+        "og_image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
         "tags": [
-          "Deep",
-          "Dive"
+          "Diffusers.js",
+          "웹AI",
+          "로컬생성"
         ]
       },
       {
-        "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+        "title": "영국 AISI와 EvalEval이 벤치마크 결과를 재현 가능하게 만드는 법",
+        "summary": "AI 벤치마크 테스트의 신뢰성과 재현성을 높이기 위한 영국의 노력을 소개합니다.",
+        "content": "매일같이 쏟아지는 벤치마크 점수들, 과연 믿을 수 있을까요? 영국 인공지능안전연구소(AISI)와 EvalEval이 협력하여 누구나 동일한 결과를 재현할 수 있는 표준을 만들어가고 있습니다.",
+        "link": "https://huggingface.co/blog/evaleval-aisi",
         "source": "Hugging Face Blog",
-        "og_image": null,
+        "og_image": "https://huggingface.co/blog/assets/evaleval-aisi/thumbnail.png",
         "tags": [
-          "Deep",
-          "Dive"
+          "AISI",
+          "벤치마크",
+          "재현성"
         ]
       },
       {
-        "title": "Holo4: powering generalist computer-use agents",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/Hcompany/holo4",
-        "source": "Hugging Face Blog",
+        "title": "LLM 비동기 강화학습에서의 공정성 문제",
+        "summary": "LLM의 비동기 강화학습(Async RL) 과정에서 공정성을 유지하는 방법에 대한 기술 블로그입니다.",
+        "content": "강화학습을 통한 모델 정렬 과정에서 발생할 수 있는 편향과 불공정성을 줄이기 위한 이론적 접근과 방법론을 다룹니다. 고도화된 학습 알고리즘을 파헤치는 개발자들에게 유익한 읽을거리입니다.",
+        "link": "https://joyemang33.github.io/blog/2026/fairness-in-async-rl/",
+        "source": "Hacker News (LLM)",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
+          "강화학습",
+          "LLM",
+          "공정성"
         ]
       },
       {
-        "title": "Welcome RL Environments to the hub",
-        "summary": "",
-        "content": "",
-        "link": "https://huggingface.co/blog/rl-environments",
-        "source": "Hugging Face Blog",
+        "title": "AI는 얼마나 배고플까? LLM 추론의 에너지·물·탄소 발자국 벤치마킹",
+        "summary": "LLM 추론 과정에서 소모되는 환경적 자원을 정량적으로 분석한 연구 보고서입니다.",
+        "content": "챗봇 한 번 쓸 때마다 소모되는 전기와 물의 양은 얼마나 될까요? ACM에 게재된 이번 연구는 AI 시대의 숨겨진 환경 비용을 낱낱이 파헤치며 지속 가능한 AI의 필요성을 역설합니다.",
+        "link": "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/",
+        "source": "Hacker News (LLM)",
         "og_image": null,
         "tags": [
-          "Deep",
-          "Dive"
+          "친환경AI",
+          "에너지",
+          "탄소발자국"
+        ]
+      },
+      {
+        "title": "LLM 추론 및 학습 서비스를 제공하는 1,000개 기업 스프레드시트",
+        "summary": "전 세계에서 LLM 인프라 서비스를 제공하는 스타트업과 기업들을 모은 방대한 리스트입니다.",
+        "content": "AI 인프라 시장이 얼마나 뜨거운지 보여주는 방증입니다. 추론과 학습 서비스 분야에 뛰어든 1,000여 개의 기업 정보를 한눈에 살펴볼 수 있는 유용한 데이터셋입니다.",
+        "link": "https://sfcontext.com/p/bjbjib8ASj8FgnN6gJAD4g",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "인프라",
+          "스타트업",
+          "스프레드시트"
+        ]
+      },
+      {
+        "title": "GLD-LLM 350M: SQuAD-NL에서 GPT-NL 26B를 뛰어넘다",
+        "summary": "매우 작은 모델 크기로 거대 모델을 압도하는 성능을 보여준 오픈소스 LLM 소식입니다.",
+        "content": "파라미터 크기가 작다고 무시하면 큰일 납니다. 350M 규모의 경량 모델이 효율적인 학습을 통해 훨씬 큰 모델의 성능을 상회하는 놀라운 결과를 보여줍니다.",
+        "link": "https://casimirlab.nl/progress-350m-15b",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "경량모델",
+          "GLD-LLM",
+          "성능비교"
+        ]
+      },
+      {
+        "title": "Judge-checker: 내 LLM 심사위원이 인간과 생각이 같은지 확인하기",
+        "summary": "AI 판사(LLM-as-a-Judge)가 인간의 판단과 얼마나 일치하는지 검증하는 오픈소스 도구입니다.",
+        "content": "최근 LLM을 평가자로 사용하는 경우가 늘고 있지만, AI의 심사 기준이 인간과 다르면 의미가 없겠죠? 인간의 평가와 AI 판사의 판정을 비교·검증할 수 있는 깃허브 프로젝트가 주목받고 있습니다.",
+        "link": "https://github.com/Ade-Adeleke/judge-checker",
+        "source": "Hacker News (LLM)",
+        "og_image": null,
+        "tags": [
+          "LLMJudge",
+          "오픈소스",
+          "검증"
+        ]
+      },
+      {
+        "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+        "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remain…",
+        "content": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high …",
+        "link": "https://arxiv.org/abs/2612.49216",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+        "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA…",
+        "content": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL…",
+        "link": "https://arxiv.org/abs/2612.49247",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
+        ]
+      },
+      {
+        "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+        "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an addre…",
+        "content": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. With attention restricted in Qwen3.5-0.8B-Base, probe $\\mathrm{AUROC}$ fell from $0.944$ at $500$ filler tokens to $0.802$ at $2{,}000$. In Mamba-370M, it reached $0.956$ at $8{,}000$ tokens, where the true answer's likelihood alone scored $0.952$. These results support a behavioral distinction between exposure and exact recall. They leave open whet…",
+        "link": "https://arxiv.org/abs/2612.49257",
+        "source": "arXiv cs.AI",
+        "og_image": null,
+        "tags": [
+          "논문",
+          "arXiv"
         ]
       }
     ],
     "watch_this": [
       {
-        "title": "Everything You Need to Know About Coding with AI // NOT vibe coding",
-        "channel": "ForrestKnight",
-        "link": "https://www.youtube.com/watch?v=5fhcklZe-qE",
-        "thumbnail": "https://i.ytimg.com/vi/5fhcklZe-qE/mqdefault.jpg",
-        "description": "그저 느낌대로 코딩하는 '바이브 코딩'은 가라! AI와 함께 진짜 프로덕션을 만드는 제대로 된 코딩 노하우를 포레스트 나이트가 알려드립니다."
+        "title": "Run LocalAI: Free Self‑Hosted OpenAI API Replacement",
+        "channel": "Run It Local",
+        "link": "https://www.youtube.com/watch?v=Dey0JTmY-8g",
+        "thumbnail": "https://i.ytimg.com/vi/Dey0JTmY-8g/mqdefault.jpg",
+        "description": "유료 OpenAI API 대신 내 컴퓨터나 서버에서 완전히 무료로 대체하여 사용할 수 있는 LocalAI 구축 방법을 친절하게 알려드립니다."
       },
       {
-        "title": "My AI Coding Workflow That Actually Works",
-        "channel": "Chris Titus Tech",
-        "link": "https://www.youtube.com/watch?v=wcRR5P0S2Us",
-        "thumbnail": "https://i.ytimg.com/vi/wcRR5P0S2Us/mqdefault.jpg",
-        "description": "현업 개발자가 직접 사용하는 실전 AI 코딩 워크플로우 공개! 말만 번지르르한 게 아니라 실제로 먹히는 알짜배기 팁들을 대방출합니다."
+        "title": "Host a GGUF File as an OpenAI-Compatible API (GGUF API in One Command)",
+        "channel": "bitsrun",
+        "link": "https://www.youtube.com/watch?v=5XSi87jJUYQ",
+        "thumbnail": "https://i.ytimg.com/vi/5XSi87jJUYQ/mqdefault.jpg",
+        "description": "단 한 줄의 명령어(One Command)로 GGUF 파일 포맷의 거대 언어 모델을 OpenAI 호환 API 서버로 띄우는 초간단 가이드입니다."
       },
       {
-        "title": "mattpocock/skills: A complete AI Coding workflow, end-to-end",
-        "channel": "Matt Pocock",
-        "link": "https://www.youtube.com/watch?v=M6mYodf0dJM",
-        "thumbnail": "https://i.ytimg.com/vi/M6mYodf0dJM/mqdefault.jpg",
-        "description": "유명 개발자 맷 포콕이 제안하는 완벽한 엔드투엔드 AI 코딩 스킬셋과 워크플로우를 영상으로 확인해 보세요."
+        "title": "Run a 7B Model as Your Own OpenAI API (vLLM Tutorial)",
+        "channel": "LocalLayer",
+        "link": "https://www.youtube.com/watch?v=SF0-p_VjLok",
+        "thumbnail": "https://i.ytimg.com/vi/SF0-p_VjLok/mqdefault.jpg",
+        "description": "vLLM을 활용하여 7B 규모의 가벼운 오픈소스 모델을 나만의 고성능 OpenAI 호환 API 서버로 배포하는 방법을 배워봅니다."
       },
       {
-        "title": "EXACTLY How I Code With AI - FULL WORKFLOW (NOT vibe coding)",
-        "channel": "Internet Made Coder",
-        "link": "https://www.youtube.com/watch?v=UzLY4kvjklI",
-        "thumbnail": "https://i.ytimg.com/vi/UzLY4kvjklI/mqdefault.jpg",
-        "description": "AI 시대에 도태되지 않고 생산성을 극대화하는 풀 워크플로우 대공개. 뜬구름 잡는 소리 말고 진짜 어떻게 코딩하는지 보여줍니다."
+        "title": "LocalAI 4.11: Self-Host Your Own OpenAI (Guide)",
+        "channel": "Scottek",
+        "link": "https://www.youtube.com/watch?v=iVdMEe7hTXw",
+        "thumbnail": "https://i.ytimg.com/vi/iVdMEe7hTXw/mqdefault.jpg",
+        "description": "최신 버전인 LocalAI 4.11을 활용해 프라이버시를 지키면서 내 손으로 직접 오픈AI 환경을 구축하는 전체 가이드 영상입니다."
       },
       {
-        "title": "Spec-Driven Development: AI Assisted Coding Explained",
-        "channel": "IBM Technology",
-        "link": "https://www.youtube.com/watch?v=mViFYTwWvcM",
-        "thumbnail": "https://i.ytimg.com/vi/mViFYTwWvcM/mqdefault.jpg",
-        "description": "스펙 주도 개발(SDD)이란 무엇인가? IBM 테크놀로지가 AI 어시스턴트 시대에 맞춘 새로운 코딩 패러다임을 명쾌하게 해설합니다."
+        "title": "OpenAI-Compatible APIs Explained",
+        "channel": "MSI Shariful",
+        "link": "https://www.youtube.com/watch?v=Jf-D-CNsILY",
+        "thumbnail": "https://i.ytimg.com/vi/Jf-D-CNsILY/mqdefault.jpg",
+        "description": "개발자라면 꼭 알아야 할 'OpenAI 호환 API'의 개념과 구조, 그리고 왜 이것이 오픈소스 AI 생태계의 표준이 되었는지 쉽게 설명합니다."
       },
       {
-        "title": "Prompt to Production: The Future of AI Code Workflows",
-        "channel": "IBM Technology",
-        "link": "https://www.youtube.com/watch?v=bs1qPy_CWkM",
-        "thumbnail": "https://i.ytimg.com/vi/bs1qPy_CWkM/mqdefault.jpg",
-        "description": "단순한 프롬프트를 넘어 실제 서비스 프로덕션까지 이어지는 AI 코드 워크플로우의 미래를 IBM과 함께 미리 만나보세요."
+        "title": "Deploy Your Own LLM API with vLLM (OpenAI-Compatible, Step by Step)",
+        "channel": "NJ AI Craft Lab",
+        "link": "https://www.youtube.com/watch?v=L_oMm_FgdFI",
+        "thumbnail": "https://i.ytimg.com/vi/L_oMm_FgdFI/mqdefault.jpg",
+        "description": "고속 추론 엔진 vLLM을 이용해 나만의 LLM API 서버를 단계별로 구축하는 실전 튜토리얼 영상입니다."
       },
       {
-        "title": "AI-Assisted Coding Tutorial – OpenClaw, GitHub Copilot, Claude Code, CodeRabbit, Gemini CLI",
-        "channel": "freeCodeCamp.org",
-        "link": "https://www.youtube.com/watch?v=wlpBCazAY9Q",
-        "thumbnail": "https://i.ytimg.com/vi/wlpBCazAY9Q/mqdefault.jpg",
-        "description": "GitHub Copilot부터 Claude Code, Gemini CLI까지! 요즘 가장 핫한 AI 코딩 툴들을 한 번에 마스터할 수 있는 종합 선물 세트 튜토리얼."
+        "title": "Open WebUI 0.12: Self-Host Your Own ChatGPT (Guide)",
+        "channel": "Scottek",
+        "link": "https://www.youtube.com/watch?v=PVP3l6KI3Wk",
+        "thumbnail": "https://i.ytimg.com/vi/PVP3l6KI3Wk/mqdefault.jpg",
+        "description": "ChatGPT 인터페이스와 거의 흡사한 오픈소스 웹 UI 'Open WebUI 0.12' 버전을 설치하고 로컬 LLM과 연동하는 법을 소개합니다."
       },
       {
-        "title": "How I Code With AI Agents (Spec-Driven Development)",
-        "channel": "Owain Lewis - 100x",
-        "link": "https://www.youtube.com/watch?v=RhaF4LVAVng",
-        "thumbnail": "https://i.ytimg.com/vi/RhaF4LVAVng/mqdefault.jpg",
-        "description": "AI 에이전트와 함께 일하는 법? 스펙 주도 개발 방식을 활용해 100배 더 스마트하게 코딩하는 노하우를 전수합니다."
+        "title": "LM Studio Server Manual: Connect Every App to Your Local AI (OpenAI-Compatible API)",
+        "channel": "ErrorFixer",
+        "link": "https://www.youtube.com/watch?v=FSjQq8Zk13w",
+        "thumbnail": "https://i.ytimg.com/vi/FSjQq8Zk13w/mqdefault.jpg",
+        "description": "LM Studio의 서버 기능을 활용해 다양한 외부 애플리케이션을 내 컴퓨터의 로컬 AI와 손쉽게 연동하는 매뉴얼 영상입니다."
       }
     ]
   }
